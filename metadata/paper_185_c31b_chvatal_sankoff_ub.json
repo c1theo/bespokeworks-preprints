@@ -1,0 +1,16 @@
+{
+  "paper_number": 185,
+  "paper_id": "paper_185_c31b_chvatal_sankoff_ub",
+  "title": "Four-Letter lcsuf Length-2 Chain Coupling and Convex Budget-Splitting for the DNA Chvatal-Sankoff Constant: C_31b < 677442958670394/10^15",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_185_c31b_chvatal_sankoff_ub.pdf",
+  "pdf_bytes": 319319,
+  "pdf_sha256": "1be5cc86b9f604b5ac365c0cc80a0db0c241413df3725e7d0f909e6b155cfd5d",
+  "repository_url": "https://github.com/c1theo/c31b-chvatal-sankoff-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the strict exact rational upper bound C_31b < 677442958670394/10^15 = 0.677442958670394 (certified enclosure [0.6774429586703933, 0.6774429586703934]) on the four-letter (DNA) Chvatal-Sankoff constant, strictly improving [Son2026-31b-ub] (< 677442958670551/10^15) by >= 1.566e-13 (over 40x the preceding step) and widening the m=6 max-flow slack by 88x (>= 2.16508e-3). Building on [NW2026-31b]'s cited positive integer witness on [Son2026h]'s S**^{red}_{7,7} automaton (h=7, b=13, z=1617/10000, lambda=2762742772/10^10), we prove the exact 4-letter lcsuf length-2 chain factor kappa_2^(4) = (1 - 6z^2 + 3z^3)/(1 - 3z)^2 with global worst-case bound S_2(e_0, e_1)/z^{|e_0|+|e_1|} <= S_2(empty, empty) (W(12->7) = r^5 kappa_1^4 kappa_2) and introduce convex budget-splitting on d=-6 (lam1=187/500, beta0=313/500, alpha_6_c=88733538116179/427901258169500) with closed-form KL divergence Delta in [0.0007655871216856, 0.0007655871216857]. Certified under python3 -B -O -I -S -W error by two algorithmically orthogonal AST-audited zero-float, zero-ast.Div, zero-assert pure-stdlib Python 3 verifiers (0 shared non-main defs; 526 and 508 Covering Lemma tests incl. explicit p=12->7; 26/26 hostile"
+}

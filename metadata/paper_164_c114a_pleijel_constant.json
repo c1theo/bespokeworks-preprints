@@ -1,0 +1,16 @@
+{
+  "paper_number": 164,
+  "paper_id": "paper_164_c114a_pleijel_constant",
+  "title": "Zero-Float Certified Upper Bound for the Pleijel Constant of the Square (C_114 < 8645083/12500000 = 0.69160664)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_164_c114a_pleijel_constant.pdf",
+  "pdf_bytes": 380795,
+  "pdf_sha256": "80f5840eaef6fc0e32f2479e6ad0550a1a01397eea9c098e25d53a1d55c97698",
+  "repository_url": "https://github.com/c1theo/c114a-pleijel-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Rigorous universal planar Pleijel upper bound C_114 = Pl(Q) < 8645083/12500000 = 0.69160664, achieving a gain exceeding 5.3636e-5 below Pleijel's constant 4/j_0^2 (>17,878x Bourgain 2015 IMRN). Combines Wiener Dirichlet-regularity and nested-hole injection, a hole-aware multi-component Sz.-Nagy / Osserman inradius-perimeter inequality, 1D Polya-Szego Sturm-Liouville reduction certified by 288 exact rational Picone polynomial witnesses, and a continuous Blind (1969) Lagrange packing dual, independently verified without floating-point arithmetic by two orthogonal pure-stdlib Python 3 checkers."
+}

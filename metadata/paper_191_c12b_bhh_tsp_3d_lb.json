@@ -1,0 +1,16 @@
+{
+  "paper_number": 191,
+  "paper_id": "paper_191_c12b_bhh_tsp_3d_lb",
+  "title": "Zero-Float Certified Lower Bound for the Three-Dimensional Beardwood-Halton-Hammersley TSP Constant (C_12b > 6671/10000 = 0.6671)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_191_c12b_bhh_tsp_3d_lb.pdf",
+  "pdf_bytes": 463643,
+  "pdf_sha256": "42e04fd3c481a003e3cbdd69d16c380a2078a7dd9763f638238b2c678b0c4c01",
+  "repository_url": "https://github.com/c1theo/c12b-bhh-tsp-3d-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Rigorous computer-assisted proof of C_12b > 6671/10000 = 0.6671 for the 3D Beardwood-Halton-Hammersley Euclidean TSP constant via the Edge-Disjoint 1-NN-Anchored Triple Theorem (4.61x higher Poisson disjoint-triangle density than closed triples), independently certified by two algorithmically orthogonal 100% zero-float integer-interval verifiers (pure C99 dyadic 2^-52 V1: 0.6671782303; pure C++20 decimal 10^-15 V2: 0.6671138321)."
+}

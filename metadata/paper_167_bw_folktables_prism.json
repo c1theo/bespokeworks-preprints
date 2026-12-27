@@ -1,0 +1,16 @@
+{
+  "paper_number": 167,
+  "paper_id": "paper_167_bw_folktables_prism",
+  "title": "BW-FOLKTABLES-PRISM: Multi-Family Distribution-Shift Stacking, Density-Ratio TBCR Conformal Control, and Source-Only Subgroup Fairness Across 60 Official US Census ACS Deployments",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_167_bw_folktables_prism.pdf",
+  "pdf_bytes": 744553,
+  "pdf_sha256": "47f2769dbbfe2cb0a1edfedd79e4489b907326de72b6ae04adabfcb7299b0910",
+  "repository_url": "https://github.com/c1theo/BW-FOLKTABLES-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Commercial-safe distribution-shift stacking, covariate-shift conformal control, and subgroup fairness architecture BW-FOLKTABLES-PRISM evaluated across ALL 5 official NeurIPS 2021 Folktables US Census ACS tasks (ACSIncome, ACSEmployment, ACSPublicCoverage, ACSMobility, ACSTravelTime) and 60 authentic unseen deployments (50 zero-shot geographic shifts CA 2018 -> NY, TX, FL, IL, OH, WA, MA, GA, PA, MI plus 10 four-year temporal shifts 2014 -> 2018 on CA and NY = 1,187,766 authentic US Census person evaluations; all 13/13 raw official ACS PUMS CSVs SHA-256 pinned; $0.00 paid cloud spend, ZERO TabPFN v2.5). Geographic identifier codes (ST, PUMA, POWPUMA) are explicitly excluded from predictive features and from the unsupervised density-ratio estimator. Fuses 5 commercial-safe tabular families (Spline_LogReg, LightGBM, CatBoost, XGBoost, and CUDA ResNet_PLE_PyTorch) via strictly inside-source nested 5-fold OOF Log-Loss simplex stacking + strictly unsupervised covariate-shift density-ratio weighting w(x) = p_tgt(x)/p_src(x) (fitted using ONLY unlabeled target covariates, ZERO target labels!) powering label-free weighted Platt recalibration, exact Tibshirani-Barber-Candes-Ramdas (NeurIPS "
+}

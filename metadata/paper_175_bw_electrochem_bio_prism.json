@@ -1,0 +1,16 @@
+{
+  "paper_number": 175,
+  "paper_id": "paper_175_bw_electrochem_bio_prism",
+  "title": "BW-ELECTROCHEM-BIO-PRISM: Conservation-Law Residual Anchoring and Mondrian Conformal Safety-Margin Envelopes Across Six Electrochemistry, Membrane Desalination, Hemodynamics, Electrophysiology, Bioprocess, and Biomechanics Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_175_bw_electrochem_bio_prism.pdf",
+  "pdf_bytes": 1042113,
+  "pdf_sha256": "b85487b6f58d3b8327060e74e7614e82a296f350a7e962051eb7a37e9e96b24a",
+  "repository_url": "https://github.com/c1theo/BW-ELECTROCHEM-BIO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room electrochemistry, membrane desalination, arterial hemodynamics, excitable-membrane electrophysiology, biofilm bioprocessing, and hyperelastic soft-tissue biomechanics surrogate framework BW-ELECTROCHEM-BIO-PRISM (OP-22B-Mondrian, Physical Engineering Pillar #20 Vicennial Capstone, Milestone Paper #175) uniting (i) analytical bio-electrochemical priors (0D uniform-CCL Tafel voltage, uncharged Solution-Diffusion permeate salinity, 0D linear Windkessel tension, passive RC membrane depolarization, completely-penetrated Monod biofilm flux, and linear Hookean Lame hoop stretch), (ii) dimensionless invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) per-stratum Mondrian one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 3 upper-critical and 3 lower-critical regimes. All 6/6 live conservation/variational laws verify <= 1.38e-12 (all 1,140 dataset solves <= 2.465e-11). Evaluated across 360 unseen cases/model x 8 models = 2,880 evals "
+}

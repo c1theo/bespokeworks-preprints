@@ -1,0 +1,16 @@
+{
+  "paper_number": 200,
+  "paper_id": "paper_200_bw_tsseg_prism",
+  "title": "BW-TSSEG-PRISM: Native C++20/OpenMP Multi-Scale ClaSP, Amplitude-Preserving Subsequence Geometry, Spectral-Hilbert Profiles, and Recurrent-Regime Triad Coordinate Polishing with Conformal Boundary Uncertainty Across All 75 Official TSSB Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_200_bw_tsseg_prism.pdf",
+  "pdf_bytes": 906693,
+  "pdf_sha256": "786921671bddeb16e2ef24eb84d77d58b069ec4809c8aa5080c56583bbca96c0",
+  "repository_url": "https://github.com/c1theo/BW-TSSEG-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Historic Bicentennial Milestone Preprint #200 (Time-Series Decathlon Capstone Pillar #10): clean-room native C++20/OpenMP multi-view unsupervised time-series segmentation engine evaluated strictly blindly across all 75/75 canonical official TSSB benchmarks (359,497 points, 190 true change points). Ranks unanimous #1/10 on all 6 metrics: Mean Covering = 82.53%, Median Covering = 97.33%, Official F1-1% = 80.49%, Strict CP F1-1% = 63.83%, CP Count MAE = 0.77, and Friedman Rank = 3.39 (p=6.43e-62), with 90.12%/94.77% LOO split-conformal boundary coverage, exact 0.000000e+00 hostile mutation drift, and 0.00 white-noise false alarms."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 190,
+  "paper_id": "paper_190_bw_rarevent_prism",
+  "title": "BW-RAREVENT-PRISM: Beta-Calibrated Simplex Stacking, Asymmetric-Cost Decision Rules, and Minority-Class Mondrian Conformal Triage Across Six Official Extreme-Imbalance Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_190_bw_rarevent_prism.pdf",
+  "pdf_bytes": 840618,
+  "pdf_sha256": "ef9162cb1e517a35e4d59b2882184241b6f29393f791c3318d977dc1233adbc7",
+  "repository_url": "https://github.com/c1theo/BW-RAREVENT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Commercial-safe extreme-imbalance rare-event detection, asymmetric-cost calibration, and minority-class conformal triage architecture BW-RAREVENT-PRISM evaluated across 6 official SHA-256 pinned OpenML/UCI benchmarks spanning 0.173% to 6.124% positive prevalence (creditcard 284,807 txns 0.173%, aps_failure 76,000 trucks 1.809% official 50:1 cost, polish_bankruptcy 10,503 firms 4.713%, mammography 11,183 rows 2.325%, coil2000 9,822 policies 5.966%, thyroid_sick 3,772 patients 6.124% = 396,087 real records, 3,439 rare events, 30 stratified folds; $0.00 paid cloud spend, ZERO TabPFN v2.5). Fuses 5 commercial-safe core families (Spline_LogReg, LightGBM, CatBoost, XGBoost, and CUDA Focal_ResNet_PLE) via strictly inside-fit_loc nested 3-fold OOF Log-Loss simplex stacking + Kull et al. (AISTATS 2017) Beta Probability Calibration, keeping the 20% cal_loc split 100% disjoint and exchangeable for exact Minority-Class Mondrian Split-Conformal Rare-Event Triage (alpha in {0.10, 0.05}). Across all 30 folds and 10 arms (incl. SMOTE_LightGBM, ClassWeight_XGBoost, Abl_EqualAvg, and Abl_Uncalibrated_Stack), BW_RAREVENT_PRISM is UNANIMOUS #1 of 10 on Expected Asymmetric Business Cost Savings (C_FN:C"
+}

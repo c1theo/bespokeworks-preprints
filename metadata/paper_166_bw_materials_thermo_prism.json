@@ -1,0 +1,16 @@
+{
+  "paper_number": 166,
+  "paper_id": "paper_166_bw_materials_thermo_prism",
+  "title": "BW-MATERIALS-THERMO-PRISM: Conservation-Law Residual Anchoring and Mondrian Conformal Safety-Margin Envelopes Across Six Materials Science, Fracture, Thermoelectric, and Semiconductor Device Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_166_bw_materials_thermo_prism.pdf",
+  "pdf_bytes": 1026851,
+  "pdf_sha256": "88d9a9285d6b58d757be240c64eab9b93f203ccf275f91281ad3013337d08e7f",
+  "repository_url": "https://github.com/c1theo/BW-MATERIALS-THERMO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room materials science, fracture mechanics, phase-change metallurgy, thermoelectric, and semiconductor device surrogate framework BW-MATERIALS-THERMO-PRISM (OP-22B-Mondrian, Physical Engineering Pillar #18, Paper #166) uniting (i) analytical materials/device priors (Neumann similarity Stefan solidification, infinite-plate Paris law, constant-property linear Ioffe thermoelectric balance, constant-stress Kachanov rupture life, abrupt-junction depletion field, and constant-D error-function carburizing depth), (ii) dimensionless invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) per-stratum Mondrian one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 4 lower-critical and 2 upper-critical regimes. All 6/6 live conservation laws verify <= 9.44e-11 (all 1,140 dataset solves <= 1.237e-10). Evaluated across 360 unseen cases/model x 8 models = 2,880 evals (173.07s local CPU, $0.00 cloud spend), achieves an UNANIMOUS 6/6 discipline sweep an"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 187,
+  "paper_id": "paper_187_bw_gearbox_prism",
+  "title": "BW-GEARBOX-PRISM: Order-Normalized Cyclostationary Physics, Hilbert-Envelope SE-ResNet, and Mondrian Conformal Triage Under Cross-Load Speed Shift and Severe Sensor Stress",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_187_bw_gearbox_prism.pdf",
+  "pdf_bytes": 917971,
+  "pdf_sha256": "0d263b2b97897224772c8c5db440946009ffcde1baa74540144e5a8096de686e",
+  "repository_url": "https://github.com/c1theo/BW-GEARBOX-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Industrial PHM Octathlon Pillar #8 (Paper #187, CC-BY-4.0). BW-GEARBOX-PRISM evaluates zero-label cross-operating-condition fault diagnosis across all 20 verbatim official Southeast University (SEU) Drivetrain Dynamic Simulator (DDS) CSVs (10 SEU Gearbox + 10 SEU Bearing, 8 channels at 5,120 Hz, 20Hz-0V <-> 30Hz-2V, 10,000 unseen-regime evaluations/model across Protocol A Clean and Protocol B Severe 0 dB Noise + 20% Channel Dropout without retraining). Fusing 396-D strictly per-window-isolated Dual-Domain Order-Normalized Cyclostationary, Hilbert-Envelope & Structural-Resonance Physics with a PyTorch RTX 4060 16-Channel Multi-Scale OrderEnvelope-SE-ResNet (inside-source stress augmentation + zero-label AdaBN), zero-label UDA-Z feature alignment, nested 3-fold block-embargoed 5-family stacking, and source-calibrated Mondrian-LAC triage, BW-GEARBOX-PRISM ranks UNANIMOUS #1/9 across Combined 2-Protocol Mean Macro-F1 (72.37%: Clean 76.01% / Stress 68.73%), Combined Log-Loss (1.3935), and Combined ECE (0.1926), sweeping all 8/8 rivals on 10,000-sample paired Wilcoxon NLL (p <= 6.55e-85). Independently OP-16 verified with exact 0.000e+00 offline float64 NPZ replay drift, bit-exact 0.0000"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 186,
+  "paper_id": "paper_186_bw_2dbpp_prism",
+  "title": "BW-2DBPP-PRISM: Clean-Room Native C++20/OpenMP Exact Integer Dual-Feasible Function Bounds, Skyline Valley-MRV 1-Bin Branch-and-Bound, and Cooperative Bin-Elimination LNS Across All 500 Official Berkey-Wang and Martello-Vigo 2D Bin-Packing Benchmarks",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_186_bw_2dbpp_prism.pdf",
+  "pdf_bytes": 625158,
+  "pdf_sha256": "efd3250bce1045ffe5331e9fe1a05d2a03e49c857ff6e54520d3f293df10c31f",
+  "repository_url": "https://github.com/c1theo/BW-2DBPP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP 2D Orthogonal Fixed-Orientation Bin Packing (2D-BPP|O|F) solver evaluated across all 500 canonical benchmarks (Berkey & Wang 1987 Classes I-VI + Martello & Vigo 1998 Classes VII-X, 30,000 total rectangles). Fuses exact 128-bit integer 2D Fekete-Schepers Dual-Feasible Function (DFF) product lattice bounds and incompatibility-clique bounds, dual-representation MaxRects and Normal/Transposed Skyline packers, exact Skyline Valley-MRV single-bin Branch-and-Bound, Target-K bin-elimination LNS with priority-boosted GLS, and cooperative 8-island OpenMP search. Matches 459/500 (91.80%) published OPT/BKS (7263 vs 7,222 bins, +41 = 0.5677%, 0.0000% median gap, 100% sweeps on Classes 1, 2, and 9) and proves 361/500 (72.20%) globally optimal completely blind (K == blind_lb) in 204.2s with 0 overlaps and 0 drift across all 500 independently verified JSON certificates, plus unanimous 3/3 zero-loss paired Wilcoxon dominance across 2,000 controlled 1T runs (p <= 2.16e-08)."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 99,
+  "paper_id": "paper_99_bw_topo_prism",
+  "title": "BW-TOPO-PRISM: Exact-Adjoint Helmholtz-MMA and Closed-Form Morphological Three-Field Robust Topology Optimization Across Six Multi-Physics Engineering Domains",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_99_bw_topo_prism.pdf",
+  "pdf_bytes": 628438,
+  "pdf_sha256": "8f31959eb4b0caabea820eda2872ef02e88a8c4d9dd48688b6bfee13a597fd46",
+  "repository_url": "https://github.com/c1theo/BW-TOPO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-TOPO-PRISM, a clean-room multi-physics structural topology optimization framework uniting an Exact Analytical Adjoint Sparse-FEM Sensitivity Engine (elasticity, P-norm Von Mises stress, steady-state heat conduction, non-self-adjoint compliant mechanisms, generalized Rayleigh eigenfrequencies, and multi-load bridge arches, verified <1e-6 vs central finite differences on all 6 domains), a pre-factorized SPD Helmholtz PDE Density Filter, Continuation Heaviside Projection (beta: 1->2->4->8->16->28), a clean-room Svanberg (1987) Method of Moving Asymptotes (MMA) exact 1D-bisection dual solver, and a Three-Field Robust Min-Max (Eroded / Blueprint / Dilated) manufacturing-tolerance formulation with closed-form 1D Helmholtz Green's function threshold equivalence (eta_e = 1 - 0.46*exp(-sqrt(3)/r_min)). Evaluated across 180 unseen engineering design instances (6 domains x 3 volume tiers x 10 BC/load tasks = 1,080 solves under strictly equal <=96 sparse-FEM evaluation budget, 1419.37s local 6-core CPU, zero cloud spend), BW-TOPO-PRISM ranks #1 of 6 on Macro Worst-Case Manufacturing-Robust Objective (8.57723, 1.42x-2.16x lower than all 5 rivals), #1 of 6 on Pooled Median Robust O"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 163,
+  "paper_id": "paper_163_bw_mechatron_prism",
+  "title": "BW-MECHATRON-PRISM: Conservation-Law Residual Anchoring and Mondrian Conformal Safety-Margin Envelopes Across Six Robotics, Rotordynamics, MEMS, and Mechatronic Control Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_163_bw_mechatron_prism.pdf",
+  "pdf_bytes": 1037783,
+  "pdf_sha256": "1e1660ddf2686600baa1a1bd0ddf036c5d57dc52ecd9dec3e26692cd3b67a448",
+  "repository_url": "https://github.com/c1theo/BW-MECHATRON-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room robotics, rotordynamics, MEMS, and mechatronic control surrogate framework BW-MECHATRON-PRISM (OP-22B-Mondrian, Physical Engineering Pillar #17, Paper #163) uniting (i) low-fidelity analytical mechatronic priors (decoupled rigid-body gravity+inertia torque, linear Lewis-damped Jeffcott resonance peak, linearized 2nd-order MagLev deflection, decoupled 1-DOF linear quarter-car transfer gain, classical 1D parallel-plate pull-in voltage, and linearized small-angle impulse-momentum LQR torque), (ii) dimensionless mechatronic invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) per-stratum Mondrian one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 4 upper-critical and 2 lower-critical (MagLev minimum air-gap clearance & MEMS electrostatic pull-in voltage V_PI) regimes. All 6/6 live conservation laws verify <= 1.74e-10 (all 1,140 dataset solves <= 1.843e-09). Evaluated across 360 unseen cases/model x 8 models = 2,880 evals (294.45s"
+}

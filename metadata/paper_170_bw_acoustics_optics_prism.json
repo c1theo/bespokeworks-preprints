@@ -1,0 +1,16 @@
+{
+  "paper_number": 170,
+  "paper_id": "paper_170_bw_acoustics_optics_prism",
+  "title": "BW-ACOUSTICS-OPTICS-PRISM: Conservation-Law Residual Anchoring and Mondrian Conformal Safety-Margin Envelopes Across Six Acoustics, Vibro-Acoustics, Ultrasonic NDT, and Nonlinear Photonics Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_170_bw_acoustics_optics_prism.pdf",
+  "pdf_bytes": 1090469,
+  "pdf_sha256": "701dc932231eae99a6227fa643ca981c9f2de200b4a5af484624e10c25ed4785",
+  "repository_url": "https://github.com/c1theo/BW-ACOUSTICS-OPTICS-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room acoustics, vibro-acoustics, ultrasonic NDT, and nonlinear photonics surrogate framework BW-ACOUSTICS-OPTICS-PRISM (OP-22B-Mondrian, Physical Engineering Pillar #19, Milestone Paper #170) uniting (i) analytical wave-physics priors (lossless Fubini 2nd-harmonic shock pressure, Berger Mass Law TL, normal-incidence center-wavelength Bragg isolation, linear chirped-Gaussian dispersion, thin-plate extensional speed c_p0, and zero-flow single-chamber muffler TL), (ii) dimensionless wave invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) per-stratum Mondrian one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 2 upper-critical and 4 lower-critical regimes. All 6/6 live conservation laws verify <= 6.56e-11 (all 1,140 dataset solves <= 4.571e-09). Evaluated across 360 unseen cases/model x 8 models = 2,880 evals (139.80s local CPU, $0.00 cloud spend), achieves an UNANIMOUS 6/6 discipline sweep and ranks #1/8 in Macro NRMSE (0.0712, 2.27"
+}

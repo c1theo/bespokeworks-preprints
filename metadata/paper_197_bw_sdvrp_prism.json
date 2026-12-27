@@ -1,0 +1,16 @@
+{
+  "paper_number": 197,
+  "paper_id": "paper_197_bw_sdvrp_prism",
+  "title": "BW-SDVRP-PRISM: Exact Dror-Trudeau k-Split-Cycle Elimination, Pooled 2-Route Boundary Re-Split, and Split-Aware SISRs Across All 95 Official 12th DIMACS SDVRP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_197_bw_sdvrp_prism.pdf",
+  "pdf_bytes": 825293,
+  "pdf_sha256": "acce2823cfeb5f3a2c388259c03eeead7f07038ab975ac79ca8d7354e62a2c39",
+  "repository_url": "https://github.com/c1theo/BW-SDVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Pure clean-room native C++20/OpenMP solver and zero-trust 475-certificate archive for the Split-Delivery Vehicle Routing Problem (SDVRP) across all 95 official 12th DIMACS Implementation Challenge benchmarks (SET-1..SET-4, n=8..288; +0.5192% mean / +0.2418% med gap in 2..6s, 29/95 exact BKS, 74/95 min-fleet LB, +8.68% mean split savings vs non-split CVRP, unanimous 3/3 1T Wilcoxon sweep p <= 4.92e-15, 475/475 certs exact 0 integer cost drift, 6/6 OP-16 pytest PASS)."
+}

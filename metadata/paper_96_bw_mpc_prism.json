@@ -1,0 +1,16 @@
+{
+  "paper_number": 96,
+  "paper_id": "paper_96_bw_mpc_prism",
+  "title": "BW-MPC-PRISM: Augmented-Lagrangian iLQR with Distribution-Free Split-Conformal Disturbance Tubes Across Six Nonlinear Safety-Critical Control Domains",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_96_bw_mpc_prism.pdf",
+  "pdf_bytes": 936482,
+  "pdf_sha256": "eba02a844083c8d04cc08bceb5ba71c8ed66976becd27b0e53b4cd1e47caeec9",
+  "repository_url": "https://github.com/c1theo/BW-MPC-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-MPC-PRISM, a clean-room Real-Time Iteration Augmented-Lagrangian iLQR (RTI-AL-iLQR) controller uniting vectorized batch RK4 horizon linearization, exact Discrete Algebraic Riccati Equation (DARE) terminal value functions, inline active-set box-constrained projected Newton updates, and strictly calibration-only distribution-free Split-Conformal Disturbance Tube tightening (alpha=0.06 on 45 disjoint calibration episodes/domain). Evaluated across 6 canonical constrained nonlinear control domains under unmodeled plant parameter mismatch and stochastic disturbances (CartPole_SwingUp, Acrobot_SwingUp, Planar_Quadrotor_Obstacle, CSTR_Thermal_Reactor, Bicycle_LaneChange, Spacecraft_Attitude_Slew; 3 disturbance tiers x 20 unseen test episodes = 360 episodes/controller x 7 controllers = 2,520 closed-loop simulations, 1692.41s local 6-core CPU, zero cloud spend), BW-MPC-PRISM ranks #1 of 7 on Hard Safety Violation Rate (5.55%, i.e., 20/360 = 5.56%, 94.45% certified episode safety, 10.8x safer than Abl_NoConformalTube at 60.00% and 11.0x safer than Vanilla_iLQR at 60.83%), achieves exact 0.00% hard violations on 5/6 domains, and ranks #1 of 7 on Simultaneous Safe-Success Rate (69"
+}

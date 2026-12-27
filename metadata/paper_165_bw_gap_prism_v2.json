@@ -1,0 +1,16 @@
+{
+  "paper_number": 165,
+  "paper_id": "paper_165_bw_gap_prism_v2",
+  "title": "BW-GAP-PRISM v2: Clean-Room Native C++20/OpenMP Exact 1D Coordinate-Ascent Volume LP, Reduced-Cost Variable-Fixed Core Branch-and-Bound, and Heterogeneous Strategic Oscillation Across All 84 Official OR-Library GAP Benchmarks",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_165_bw_gap_prism_v2.pdf",
+  "pdf_bytes": 659102,
+  "pdf_sha256": "8c58bdd57017e84a0520a4eb477658c9b8f2146f4b6af4412b5511369fdb27e6",
+  "repository_url": "https://github.com/c1theo/BW-GAP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Generalized Assignment Problem (GAP) solver evaluated across all 84 official Beasley OR-Library benchmarks (60 MAX gap1..gap12 + 24 large-scale MIN Chu & Beasley 1997 gapa..gapd up to 20x200). Upgrades BW-GAP-PRISM v1 (Paper #69: 73/84, 0.0548% gap) to 75/84 (89.29%) exact published OPT/BKS (60/60 gap1..12, 6/6 Type A, 6/6 Type B including b10200 and b20200, 3/6 Type C) and 0.0296% overall mean gap (1.85x lower than v1; Type D cut from 0.6082% to 0.3681%), with 0 capacity violations, 0 integer drift across 84 independently verified JSON certificates, and unanimous 3/3 paired one-sided Wilcoxon significance in 1,344-run controlled 1T ablations (p <= 3.98e-12)."
+}

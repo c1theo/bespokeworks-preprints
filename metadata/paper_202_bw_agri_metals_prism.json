@@ -1,0 +1,16 @@
+{
+  "paper_number": 202,
+  "paper_id": "paper_202_bw_agri_metals_prism",
+  "title": "BW-AGRI-METALS-PRISM: 33-Year Zero-Leakage Industrial and Precious Metals, Agricultural Supply-Shock Pass-Through, Cross-Asset Allocation, and Conformal Procurement-Risk Benchmark (1993-2025)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_202_bw_agri_metals_prism.pdf",
+  "pdf_bytes": 999105,
+  "pdf_sha256": "b5f5c22a232275368dda0b5e34e257abd39afad328e0b9d062d82eff25a8ba3f",
+  "repository_url": "https://github.com/c1theo/BW-AGRI-METALS-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-AGRI-METALS-PRISM is a 33-year strictly causal, SHA-256 pinned industrial/precious metals, agricultural supply-shock pass-through, cross-asset allocation, and corporate procurement conformal risk benchmark spanning 1993-2025 (396 panel months; 345/342/345 OOS months in Track A; 300 continuous OOS months 2001-2025 in Track B; plus a strictly separated 207-month zero-backfill Modern Commodity ETF sub-period 2008-10..2025-12 on GLD/DBB/DBA/MOO) built from 30 official FRED, IMF Primary Commodity, and Yahoo fund/ETF files with strict +1m BLS/Fed publication lags. Across 3 tracks: (A) BW_AGRIMETALS_REGIME ranks #1/8 on 3-task mean Brier (0.06773) and #1/8 Brier on all three tasks (0.04620/0.06081/0.09620) with 0.9437 mean AUROC, while transparently disclosing L2_Logistic_AM's slight NS raw AUROC edge (0.9462); (B) BW_AGRI_METALS_PRISM ranks unanimous #1/10 on Net Sharpe (+0.641 at 10 bps, +0.600 at 25 bps), Sortino (+1.05), Calmar (0.76), Lowest MaxDD (-6.4%, 11.64x tighter than BuyHold_Gold_FSAGX -74.5%), and #1/10 across 2008 GFC (-3.6%), 2011-2015 Metals Bust (-2.7%), and 2022-2023 Shock (-5.3%), while BW_COMMOD_ETF_PRISM ranks #1/5 Calmar (0.48) and Lowest MaxDD (-6.6%) on Modern "
+}

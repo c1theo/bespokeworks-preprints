@@ -1,0 +1,16 @@
+{
+  "paper_number": 158,
+  "paper_id": "paper_158_bw_2dspp_prism",
+  "title": "BW-2DSPP-PRISM: Clean-Room Native C++20/OpenMP Dual-Axis Bitset1024 Iterative Doubling Beam Search, Valley-MRV Constraint Propagation, and Target-Height SA-IA Compression Across All 44 Official 2D Orthogonal Strip-Packing Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_158_bw_2dspp_prism.pdf",
+  "pdf_bytes": 592965,
+  "pdf_sha256": "c03e75bbf13ebad9a3878d9be5bea1f9f557277fbdfb06b9869c0e92312bbded",
+  "repository_url": "https://github.com/c1theo/BW-2DSPP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the 2D Orthogonal Fixed-Orientation (OF) Strip Packing Problem evaluated across all 44 canonical official benchmarks (21 Hopper-Turton C1..C7 + 13 Burke-Kendall-Whitwell N1..N13 up to n=3,152 + 10 Bengtsson BENG 1..10). Achieves 41/44 (93.18%) exact published integer optima (31/34 zero-waste OPT, 10/10 BENG, 0.0213% mean gap, 0 overlaps, 0 integer drift) in 55.88s wall time, 44/44 independently verified .spp2d.json coordinate certificates, and unanimous 3-for-3 paired one-sided Wilcoxon dominance in 704-run controlled 1T ablations (p <= 2.22e-06)."
+}

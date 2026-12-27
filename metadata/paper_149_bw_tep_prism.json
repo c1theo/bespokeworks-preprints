@@ -1,0 +1,16 @@
+{
+  "paper_number": 149,
+  "paper_id": "paper_149_bw_tep_prism",
+  "title": "BW-TEP-PRISM: Strictly Causal Canonical Variate State-Space, Multi-Scale EWMA/CUSUM Innovation Accumulators, Dilated Causal-TCN-SE, and Conformal Safety Interlocks on the Official Tennessee Eastman Process",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "06_industrial_phm",
+  "pages": 2,
+  "pdf_file": "papers/paper_149_bw_tep_prism.pdf",
+  "pdf_bytes": 1001446,
+  "pdf_sha256": "0bae34891d537662a0be08aa2291341060191c0d0144de4aec67f281b5562cd6",
+  "repository_url": "https://github.com/c1theo/BW-TEP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Industrial & Process PHM Pentathlon Capstone Pillar #5 (Paper #149, CC-BY-4.0). BW-TEP-PRISM evaluates a strictly causal two-stage ISA-84 chemical plant monitoring architecture across all 42 SHA-256 pinned official MIT Braatz Lab Tennessee Eastman Process (TEP) .dat files (52 coupled plant sensors, Normal d00 + all 20 industrial process faults IDV(1)..IDV(20); 4,160 locked normal FAR samples, 16,000 locked post-fault samples, 16,960 locked 21-class diagnosis samples). Stage A (100% Normal-only unsupervised safety interlock, zero fault labels) fuses PCA/DPCA/CVA with C-compiled scipy.signal.lfilter 3-timescale EWMA and one-sided Page-CUSUM calibrated via 5-block d00 OOF split-conformal thresholding, achieving #1/10 Detectable-17 FDR = 94.46% and #1/10 All-20 AUROC = 0.9281 at certified held-out FAR = 0.91% <= 1.0% (All-20 FDR 81.23%, Subtle-3 IDV(3,9,15) FDR 6.25%, Det-17 ADD 19.94 samples), beating Larimore CVA-T2/Q (79.54%, p=7.65e-03), DPCA (75.29%, p=9.54e-04), Ablation No-CausalEWMA (75.85%, p=3.35e-03), and cutting FAR 5.0x vs failing Ablation No-CVA (4.52% FAR). Stage B fuses fold-clean embargoed 4-block temporal OOF 5-family stacking (LightGBM, XGBoost, CatBoost, CVA-LogReg,"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 199,
+  "paper_id": "paper_199_bw_peptide_mhc_prism",
+  "title": "`BW-PEPTIDE-MHC-PRISM`: Commercial-Permissive Quantitative Human HLA Class-I Neoantigen Peptide-MHC Binding Affinity Prediction and Split-Conformal Vaccine Screening (`169,779` Pairs, `130` HLA Alleles, `39,229` Peptides, Zero `TabPFN v2.5`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_199_bw_peptide_mhc_prism.pdf",
+  "pdf_bytes": 723010,
+  "pdf_sha256": "9bb61f00d0d025294ddea379b218e4d2eee9575af4b2df538303fb3843c269ff",
+  "repository_url": "https://github.com/c1theo/BW-PEPTIDE-MHC-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

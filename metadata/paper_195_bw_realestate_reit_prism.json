@@ -1,0 +1,16 @@
+{
+  "paper_number": 195,
+  "paper_id": "paper_195_bw_realestate_reit_prism",
+  "title": "BW-REALESTATE-REIT-PRISM: 35-Year Zero-Leakage Commercial and Residential Real Estate, Mortgage-Spread Cycle, Housing-Crash Forewarning, and Listed-REIT Multi-Asset Allocation Benchmark (1991-2025)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_195_bw_realestate_reit_prism.pdf",
+  "pdf_bytes": 927206,
+  "pdf_sha256": "b0a91cfac2749aa119bd6a63655d283533cbc8d257d25464576c312eabe30e08",
+  "repository_url": "https://github.com/c1theo/BW-REALESTATE-REIT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-REALESTATE-REIT-PRISM is a 35-year strictly causal, SHA-256 pinned real-estate, mortgage-spread cycle, housing-crash forewarning, listed-REIT multi-asset allocation, and conformal collateral-governance benchmark spanning 1991-2025 (420 panel months; 369/366/315 OOS months in Track A; 324 continuous OOS months 1999-2025 in Track B; plus a strictly separated 234-month Modern Listed-REIT ETF sub-period 2006-07..2025-12 with zero pre-inception backfill on VNQ/IYR) built from 19 official FRED, BIS WS_SPP (US/UK/EU), and Yahoo fund/ETF files with strict real-time lags (+2m Case-Shiller, +3m BIS, +1m Permits/Starts/CPI/Unemp). Across 3 tracks: (A) BW_REIT_REGIME ranks #1/8 on 3-task mean AUROC (0.8090), #1/8 mean Brier (0.15200), #1/8 mean ECE (0.0670), and #1/8 on all three individual AUROCs (0.8231/0.8117/0.7921), while transparently disclosing AR1_Housing_Probit finite-sample parity; (B) BW_REALESTATE_REIT_PRISM ranks unanimous #1/9 on Net Sharpe (+0.747 at 10 bps, +0.700 at 25 bps), Sortino (+1.15), Calmar (0.76), Lowest MaxDD (-7.5%, 9.11x tighter than BuyHold_REIT_VGSIX -68.3%), and #1/9 across all three historic real-estate crises (2006-2011 Subprime/2008 GFC -4.1%, 2020 COVID -"
+}

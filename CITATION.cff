@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you cite preprints from the BespokeWorks AI Open-Science Archive, please cite this release."
-title: "BespokeWorks AI Open-Science Preprint Archive (Wave 5: 148 Verified CC-BY-4.0 Preprints)"
+title: "BespokeWorks AI Open-Science Preprint Archive (Wave 6: 200 Verified CC-BY-4.0 Preprints)"
 authors:
   - family-names: Coleman
     given-names: Theo
@@ -9,6 +9,6 @@ authors:
     given-names: Deen
     affiliation: "BespokeWorks AI Ltd"
 date-released: 2026-12-27
-version: "v2026.12.27-wave5"
+version: "v2026.12.27-wave6"
 url: "https://github.com/c1theo/bespokeworks-preprints"
 license: CC-BY-4.0

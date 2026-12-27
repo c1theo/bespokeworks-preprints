@@ -1,0 +1,16 @@
+{
+  "paper_number": 188,
+  "paper_id": "paper_188_bw_ple_unified_prism",
+  "title": "BW-PLE-UNIFIED-PRISM: Selection-Bias-Corrected Mondrian Conformal Surrogate Inverse Engineering Design Across Twelve Conservation-Law Physical Engineering Branches",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_188_bw_ple_unified_prism.pdf",
+  "pdf_bytes": 1213045,
+  "pdf_sha256": "d52f143e8286c5835f7db5a6189897131350bbd37b7a451f7328b2aa8ed0540e",
+  "repository_url": "https://github.com/c1theo/BW-PLE-UNIFIED-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Grand Unified 12-Branch Constrained Inverse Engineering Design engine BW-PLE-UNIFIED-PRISM (OP-22B-Mondrian-Inverse, Paper #188) spanning Structural, Aero/CFD, Chemical, Electromagnetics, Nuclear/Plasma, Aerospace/Space, Geoseismic, Robotics/Mechatronics, Materials/Fracture, Acoustics/Photonics, Electrochemistry/Bio, and Thermal/Energy engineering (6 upper-critical + 6 lower-critical). Unites analytical coarse physics priors, dimensionless invariants, test-blind sensitivity gradients, variance-normalized 5-fold OOF Kennedy-O'Hagan residual stacking, and selection-bias-corrected Mondrian one-sided studentized split-conformal safety envelopes (alpha_design=0.05 on disjoint N_cal=40 per branch) under an identical offline HF budget (N_train=80, N_cal=40) and identical controlled continuous constrained optimizer across all 9 models. All 12/12 conservation/variational laws verify <= 1.29e-11 live (<= 3.84e-09 across 13,728 dataset solves). Across 240 unseen active safety-spec tasks/model (2,160 live HF design verifications; $0.00 cloud spend), BW-PLE-UNIFIED-PRISM certifies 99.58% True HF Physical Feasibility (239/240 safe; 11/12 branches 100.0%), #1/9 Forward NRMSE (0.0483), #1/7 Calibr"
+}

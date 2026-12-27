@@ -1,0 +1,16 @@
+{
+  "paper_number": 159,
+  "paper_id": "paper_159_bw_geoseismic_prism",
+  "title": "BW-GEOSEISMIC-PRISM: Conservation-Law Residual Anchoring and Mondrian Conformal Safety-Margin Envelopes Across Six Geotechnical, Seismic, and Poromechanics Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_159_bw_geoseismic_prism.pdf",
+  "pdf_bytes": 1066368,
+  "pdf_sha256": "c6c927c4633ab0458c3a9ddbfbfc4a9730bebb4ef7d3ed1ae5aa5a0334480d3b",
+  "repository_url": "https://github.com/c1theo/BW-GEOSEISMIC-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room geotechnical, seismic structural dynamics, and poromechanics surrogate framework BW-GEOSEISMIC-PRISM (OP-22B-Mondrian, Physical Engineering Pillar #16, Paper #159) uniting (i) low-fidelity analytical geoseismic priors (1D Terzaghi homogeneous consolidation, linear elastic base-isolated SDOF Kanai-Tajimi response, infinite-slope unlayered FoS, linear Winkler lateral pile, quarter-wavelength single-layer impedance ratio, and 1D homogeneous Darcy seepage gradient), (ii) dimensionless geoseismic invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) per-stratum Mondrian one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 4 upper-critical and 2 lower-critical (Bishop slope FoS & Forchheimer dam piping FoS) regimes. All 6/6 live conservation laws verify <= 5.74e-10 (all 1,140 dataset solves <= 1.287e-09). Evaluated across 360 unseen cases/model x 8 models = 2,880 evals (257.36s local CPU, $0.00 cloud spend), ranks #1/8 in Macro NRMSE "
+}

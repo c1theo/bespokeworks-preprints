@@ -1,0 +1,16 @@
+{
+  "paper_number": 179,
+  "paper_id": "paper_179_c47a_hardy_littlewood_v2",
+  "title": "Breaking the 1.7095 Barrier for the 2D Centered Hardy-Littlewood Maximal Constant via Exact D2-Symmetric Periodic Atomic Measures and Orthogonal Zero-Float Verification: C_47 > 1709505729785485936/10^18",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_179_c47a_hardy_littlewood_v2.pdf",
+  "pdf_bytes": 374087,
+  "pdf_sha256": "c92d56b9575c09c0515f18db532c698441e9f54664a872e4638984fda337333a",
+  "repository_url": "https://github.com/c1theo/c47a-hardy-littlewood-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We establish the strict exact-integer lower bound C_47 = c_2 > 1709505729785485936/10^18 = 1.709505729785485936 on the optimal weak-type (1,1) constant of the 2D centered square Hardy-Littlewood maximal operator, breaking the 1.7092, 1.7093, 1.7094, and 1.7095 barriers simultaneously (+3.7669e-4 above [Tir2026-47a-v6] and +1.4724e-3 above Palomar-verified [Du2026-47a-LB]). Enforcing exact 4-fold D2 dihedral reflection symmetry (1,303 canonical orbits expanding to 5,206 exact integer periodic atoms on even periods Px = 328948962511252, Py = 274674215245464 at D = 10^14, DM = 10^12, total mass 5283384587413) with native C++20/OpenMP exact zero-double-count exposed-edge Adam ascent and cooperative void seeding yields 24,996 distinct torus-unwrapped exact integer witness boxes certifying exact union area 90319762248428563029249153156, periodic ratio q = 1.70950572978548730368..., and finite integrable ratio 1.70950572978548593607... via Tomar Lemma 6.2 (N = 10^16, h = 2, eps = 10^-30). All finite conditions are verified under python3 -B -O -I -S -W error by two algorithmically orthogonal AST-audited zero-float, zero-ast.Div, zero-assert pure-stdlib Python 3 checkers (0 shared non-main "
+}

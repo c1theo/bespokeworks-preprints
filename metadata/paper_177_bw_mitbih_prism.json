@@ -1,0 +1,16 @@
+{
+  "paper_number": 177,
+  "paper_id": "paper_177_bw_mitbih_prism",
+  "title": "BW-MITBIH-PRISM: Unsupervised Patient-Template Residualization, Dual-Branch SE-ResNet, and Mondrian Conformal Triage for Inter-Patient Arrhythmia Classification",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_177_bw_mitbih_prism.pdf",
+  "pdf_bytes": 1017522,
+  "pdf_sha256": "ce81f1d21bcc8bac31a81fb5de636c93d0f5f91615ba0aba43b6dc6f9422457d",
+  "repository_url": "https://github.com/c1theo/BW-MITBIH-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-MITBIH-PRISM is an inter-patient ECG arrhythmia classification and Mondrian conformal clinical triage system evaluated strictly under the canonical AAMI EC57 and De Chazal et al. (2004, IEEE TBME) DS1 (22 patients, 51,000 beats + 8 Q excluded) to Locked Unseen DS2 (22 patients, 49,690 beats + 7 Q excluded) split across all 44 non-paced recordings of the official PhysioNet MIT-BIH Arrhythmia Database (132/132 raw files SHA-256 pinned from physionet.org). Ranking #1 of 9 on locked DS2 4-class Macro-F1 (57.97%), #1 of 9 on VEB F1 (96.25%, Se 98.98% / PPV 93.68%), and #1 of 9 on Fusion F1 (19.53%, +18.5 pp over Abl_NoPatientResidual), BW-MITBIH-PRISM achieves 95.25% accuracy and 0.7297 Kappa with exact 0.00e+00 cross-patient isolation drift, 5-seed null Kappa 0.00000, and Mondrian 95% triage attaining 92.98% coverage (98.9% VEB) while auto-clearing 73.18% of beats as normal with 0.0027% missed VEB rate. Single-patient DS2 concentration (Record 232 75.2% of SVEB; Record 213 93.3% of Fusion) and non-significant N=22 Wilcoxon pairs are transparently disclosed. Public verification repo: https://github.com/c1theo/BW-MITBIH-PRISM."
+}

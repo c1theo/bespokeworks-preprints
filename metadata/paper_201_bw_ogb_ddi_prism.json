@@ -1,0 +1,16 @@
+{
+  "paper_number": 201,
+  "paper_id": "paper_201_bw_ogb_ddi_prism",
+  "title": "BW-OGB-DDI-PRISM: O(k)-Invariant Multi-Scale Spectral Contractions, S_2-Symmetric Multi-Paradigm Fusion, and Split-Conformal Clinical Drug-Drug Interaction Screening on Stanford OGB ogbl-ddi",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_201_bw_ogb_ddi_prism.pdf",
+  "pdf_bytes": 859395,
+  "pdf_sha256": "5554b5fd1675817165c4178a59ca314aaf228f22ac702c6f5c8521577c4b3dad",
+  "repository_url": "https://github.com/c1theo/BW-OGB-DDI-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Stanford OGB Quadruple Crown Capstone BW-OGB-DDI-PRISM on official ogbl-ddi (4,267 FDA-approved drugs, 1,334,889 DDI edges, unmodified Evaluator). Unanimous #1/19 (18/18 rivals 10W-0L p<=2.94e-04): 10-seed Hits@20 68.60% +/- 2.79% (Ens10 70.26%, Hits@50 87.10%, AUC 0.9993), surpassing GraphSAGE (53.90%) and GCN (37.07%) with 0.000000e+00 S_2 swap & hostile drift and 0.000e+00 replay drift. Public repo: https://github.com/c1theo/BW-OGB-DDI-PRISM."
+}

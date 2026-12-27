@@ -1,0 +1,16 @@
+{
+  "paper_number": 171,
+  "paper_id": "paper_171_bw_toolwear_prism",
+  "title": "BW-TOOLWEAR-PRISM: Strictly Causal Archard-Taylor Cumulative Cutting-Energy Physics, Monotone Wear-Trajectory Projection, and Asymmetric Conformal Tool-Change Safety Across Official PHM 2010 and NASA Milling CNC Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "06_industrial_phm",
+  "pages": 2,
+  "pdf_file": "papers/paper_171_bw_toolwear_prism.pdf",
+  "pdf_bytes": 1037745,
+  "pdf_sha256": "d6f0d98866e6ff0f37270809db916ee6fd76eb190762e99d465d6833e822bae4",
+  "repository_url": "https://github.com/c1theo/BW-TOOLWEAR-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Industrial PHM Heptathlon Pillar #7 (Paper #171, CC-BY-4.0). BW-TOOLWEAR-PRISM evaluates zero-shot CNC milling tool-wear prognostics across BOTH official public benchmarks: (1) Official PHM Society 2010 Data Challenge (c1, c4, c6 = 945 cuts x 7 channels at 50 kHz, strict 3-fold Leave-One-Cutter-Out zero-shot) and (2) Official NASA Ames / UC Berkeley Milling (mill.mat, 16 tool-run cases, 167 cuts / 146 optical flank-wear VB measurements x 6 channels at 250 Hz + DOC/feed/material, strict 16-fold Grouped Leave-One-Case-Out zero-shot). Fusing Archard/Taylor strictly causal cumulative cutting-energy physics, a PyTorch left-padded unidirectional CausalWearSeqNet, nested leave-one-tool-out 5-family stacking, strictly causal online monotone wear-trajectory projection (0.0% violations), and asymmetric one-sided locally-normalized split-conformal safety bounds (90%/95%), BW-TOOLWEAR-PRISM ranks #1/9 RMSE (17.46 um), #1/9 MAE (14.57 um), and #1/9 R^2 (0.8190) on PHM 2010 (6.4x fewer breakage misses: 7.3% vs 46.6%) and #1/9 MAE (0.0744 mm) and #1/9 Asymmetric Risk90 (0.2095) with RMSE 0.1125 mm (R^2 = 0.8122) on NASA Milling (6.2x fewer misses: 8.2% vs 50.7%). Independently OP-16 verified with"
+}

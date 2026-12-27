@@ -1,0 +1,16 @@
+{
+  "paper_number": 189,
+  "paper_id": "paper_189_bw_evrp_prism",
+  "title": "BW-EVRP-PRISM: Exact Multi-Hop Recharging-Station Dynamic Programming, Triangle-Pruned Granular Local Search, and Bitset256 Set-Partitioning Across All 17 Official IEEE WCCI 2020 EVRP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_189_bw_evrp_prism.pdf",
+  "pdf_bytes": 813513,
+  "pdf_sha256": "957188bed34ad7bc46c306ee6910c5e8aeef87e17c8bcfbd54320abc144ee6cb",
+  "repository_url": "https://github.com/c1theo/BW-EVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Pure clean-room native C++20/OpenMP solver and zero-trust 85-certificate archive for the Capacitated Electric Vehicle Routing Problem (C-EVRP) across all 17 official IEEE WCCI 2020 EVRP Competition benchmarks (17/17 [100.0%] matched or improved vs combined WCCI 2020 Top-3 record, 11/17 strict beats, -0.8002% mean gap, Set X -1.3004%, unanimous 3/3 equal-time 1T Wilcoxon sweep p <= 1.07e-03, 6/6 OP-16 pytest PASS)."
+}

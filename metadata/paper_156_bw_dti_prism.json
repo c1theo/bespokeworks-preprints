@@ -1,0 +1,16 @@
+{
+  "paper_number": 156,
+  "paper_id": "paper_156_bw_dti_prism",
+  "title": "`BW-DTI-PRISM`: Commercial-Permissive Dual-Modality Protein-Ligand Binding Affinity Prediction and Distribution-Free Conformal Screening Across Official TDC `DAVIS`, `KIBA`, and `BindingDB_Kd` Cold-Entity Benchmarks (`176,591` Pairs, `30` Zero-Overlap Splits, Unanimous `#1/11` CI `0.7555`, RMSE `0.8201`, `r_m^2 0.3984`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_156_bw_dti_prism.pdf",
+  "pdf_bytes": 811252,
+  "pdf_sha256": "713fe40bcc4c6394c285b72730ccbc3285b74c1e695c6053f126f6b61376514d",
+  "repository_url": "https://github.com/c1theo/BW-DTI-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

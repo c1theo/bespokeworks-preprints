@@ -1,0 +1,16 @@
+{
+  "paper_number": 181,
+  "paper_id": "paper_181_bw_sop_prism",
+  "title": "BW-SOP-PRISM: Clean-Room Native C++20/OpenMP Bitset-Pruned Gain-Guided 3-Exchange, Hungarian Cycle-Patching, Ejection-Chain 6-Opt, and Sliding-Window Held-Karp DP Across All 57 Official TSPLIB95 and SOPLIB2006 Sequential Ordering Benchmarks",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_181_bw_sop_prism.pdf",
+  "pdf_bytes": 854778,
+  "pdf_sha256": "68e62b3af7100161ce80bf1d2a56b5812af82eabcd0d409c03a5a23f5972e1fe",
+  "repository_url": "https://github.com/c1theo/BW-SOP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Sequential Ordering Problem (SOP) solver evaluated across all 57 official benchmarks (all 41 TSPLIB95 .sop plus 16 canonical SOPLIB2006 R.200/R.300 instances up to n=380). Fuses exact Warshall 64-bit bitset transitive-closure precedence checking, exact O(n^3) Hungarian Assignment blind lower bounds and Karp-Steele cycle-patching warm starts, 4-rotation gain-guided granular SOP-3-Exchange with precedence-feasible 2-Opt/symmetric 3-Opt and non-adjacent 4-Opt block swaps, 2-level reduced-cost ejection-chain 6-Opt, exact W=11 sliding-window Held-Karp bitmask DP, and cooperative 8-island OpenMP path-relinking. Matches 43/57 (75.44%) published OPT/BKS values (0.7820% mean gap, 0.0000% median gap, 7/7 TSPLIB_ESC, 8/8 30%/60% SOPLIB2006) with 440,072 precedence constraints independently verified (0 violations, 0 drift) and unanimous 3/3 paired Wilcoxon dominance across 912 equal-time 1T ablation runs (p <= 3.97e-24)."
+}

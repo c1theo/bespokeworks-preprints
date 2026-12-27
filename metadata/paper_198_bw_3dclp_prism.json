@@ -1,0 +1,16 @@
+{
+  "paper_number": 198,
+  "paper_id": "paper_198_bw_3dclp_prism",
+  "title": "BW-3DCLP-PRISM: Clean-Room Fixed-Point Coplanar-Merging Maximal Empty Spaces, 64-Bit Bitset Residual Volume-Loss VCS, and Multi-Island Guillotine-Block Beam Search Across All 700 Official OR-Library 3D Container Loading Benchmarks",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_198_bw_3dclp_prism.pdf",
+  "pdf_bytes": 919055,
+  "pdf_sha256": "d2024aa3e8c74a5ad1f801586629c9c6c973135ace5b827928392b31a484d2f0",
+  "repository_url": "https://github.com/c1theo/BW-3DCLP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Three-Dimensional Single Container Loading Problem (3D-CLP) solver evaluated across all 700 official Brunel OR-Library Bischoff & Ratcliff (1995) benchmarks (BR1..BR7, thpack1..thpack7, ISO 20-ft container 587x233x220, strict vertical orientation flags + 100% full base-support gravity stability). Fuses exact integer Residual Maximal Empty Spaces (EMS) with 3-pass fixed-point coplanar supported-base merging, multi-level height-stratified Flat-Top Guillotine General Blocks, 64-bit bitset exact 1D bounded-knapsack VLoss + 6-face VCS scoring, wide-root Lookahead Beam Search + Prefix-Truncation Beam LNS, and cooperative multi-island OpenMP search. Achieves 93.4231% mean utilization (93.3695% median, max 97.87%, 689/700 >= 90%, 570/700 >= 92%, 241/700 >= 94%) in 176.9s (0.75s/inst), verified across 88,384 boxes, 1,073,755 pairwise 3D non-overlap checks, and 68,803 exact integer 100% base-support checks with 0 violations and 0 drift, plus unanimous 3/3 paired Wilcoxon dominance across 2,800 controlled 1T runs (p <= 9.494e-59)."
+}

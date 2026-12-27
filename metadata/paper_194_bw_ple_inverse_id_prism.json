@@ -1,0 +1,16 @@
+{
+  "paper_number": 194,
+  "paper_id": "paper_194_bw_ple_inverse_id_prism",
+  "title": "BW-PLE-INVERSE-ID-PRISM: Multi-Fidelity Physics-Residual Variational Inversion and Mondrian Conformal Credible Sets Across Twelve Conservation-Law Physical Engineering Branches",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_194_bw_ple_inverse_id_prism.pdf",
+  "pdf_bytes": 1128306,
+  "pdf_sha256": "7120e177d0f49394175abefe0d977abe9b64d38807c2bdf936f80ec9b64d3caa",
+  "repository_url": "https://github.com/c1theo/BW-PLE-INVERSE-ID-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Leg 3 Physical Engineering Trilogy Capstone BW-PLE-INVERSE-ID-PRISM (OP-22B-Mondrian-InverseID, Paper #194) for 12-branch noisy-sensor inverse parameter identification and distribution-free conformal credible parameter bounds across Structural, Aero/CFD, Chemical, Electromagnetics, Nuclear/Plasma, Aerospace/Space, Geoseismic, Robotics/Mechatronics, Materials/Fracture, Acoustics/Photonics, Electrochemistry/Bio, and Thermal/Energy engineering. Fuses OP-22B physics-anchored forward residual stacking with epistemic-noise-weighted variational MAP inversion and disjoint-calibrated locally-weighted Mondrian split-conformal 90% credible sets (N_cal=40 per branch/noise). All 12/12 live conservation/variational laws verify <= 1.29e-11 (<= 2.70e-09 across 7,680 dataset solves). Evaluated across 480 unseen dual-noise tasks/model (2% nominal & 5% harsh; 3,840 total evals; $0.00 cloud spend), ranks UNANIMOUS #1/8 in Macro NRMSE (0.3721; 1.20x lower than Abl_NoPhysicsAnchor_Inv 0.4464, 1.56x lower than Direct_Inverse_GPR 0.5792, 3.63x lower than Coarse_Physics_GN 1.3513), #1/8 in Macro MAPE (7.87%), #1/8 in Pooled P95 (33.92%), certifies 91.46% global 90% credible coverage (vs uncalibrated Laplac"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 168,
+  "paper_id": "paper_168_c86a_trace_constant_ub",
+  "title": "An Adaptive Multi-Order Chebyshev Spectral Measure and Dual Zero-Float Verification for the Schur-Siegel-Smyth Trace Constant: C_86 <= 757261605430804988613/419430399999979028480 < 1.8054523598",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_168_c86a_trace_constant_ub.pdf",
+  "pdf_bytes": 637663,
+  "pdf_sha256": "9a63f4f19981547196236b7e507a8b2dc0fd06d7db5322ad01f2c386868a6c5d",
+  "repository_url": "https://github.com/c1theo/c86a-trace-ub-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We establish the strict exact-rational upper bound C_86 <= 757261605430804988613/419430399999979028480 = 1.80545235974989617274... < 1.8054523598 on the Schur-Siegel-Smyth trace constant over totally positive algebraic integers, improving upon the prior spectral record [Tir2026-86a-v2] (1.805459083394560...) by -6.723645e-6 (2.49x the preceding step) and upon certified [Pat2026d] by -3.137659e-5. Within Smith's converse to Fekete's theorem [Smi24], [SO24], we refine the 167-band piecewise Chebyshev-first-kind spectral measure on 27 primitive monic irreducible integer polynomials via adjoint-gradient outer-tail extension (b_166 = 5510267/1048576 ~ 5.255000), adaptive spectral order K_r in [12, 26] (2,874 exact rational modes over 10^14), U^-1-preconditioned cutting-plane LP, and localized 4,096-point/band potential lifting. All finite hypotheses are certified independently under python3 -B -O -I -S -W error by two zero-shared-code AST-audited pure Python 3 stdlib zero-float verifiers (V1: 15,395 panels, min_f >= 4.64e-10; V2: 41,596 panels, 27/27 distinct second primes, min_f >= 1.74e-11), passing 100-digit mpmath primitive log soundness (0 failures), replaying [Tir2026-86a-v2] as a"
+}

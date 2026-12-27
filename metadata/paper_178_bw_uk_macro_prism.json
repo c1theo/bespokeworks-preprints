@@ -1,0 +1,16 @@
+{
+  "paper_number": 178,
+  "paper_id": "paper_178_bw_uk_macro_prism",
+  "title": "BW-UK-MACRO-PRISM: 35-Year Zero-Leakage United Kingdom Sovereign Macro, Bank of England Monetary Regime, Cross-Asset GBP Allocation, and LDI-Stress Conformal Risk Benchmark (1990-2025)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_178_bw_uk_macro_prism.pdf",
+  "pdf_bytes": 962368,
+  "pdf_sha256": "ef7d15132067fb9a4074272240aef2070b7d3a3b13f7c29a1a17cb8d598a5e61",
+  "repository_url": "https://github.com/c1theo/BW-UK-MACRO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-UK-MACRO-PRISM is a 35-year strictly causal, SHA-256 pinned United Kingdom sovereign macro, Bank of England monetary regime, cross-asset GBP institutional allocation, and LDI-stress conformal risk benchmark spanning 1990-2025 (402 continuous expanding OOS months 1992-07..2025-12 across 5 systemic UK crises: 1992 ERM, 2008 GFC, 2016 Brexit, 2020 COVID, and 2022 UK Mini-Budget / LDI Gilt Crisis) built exclusively from 18 official BIS, FRED/OECD, and UK equity index files with strict ONS/BIS lags. Across 3 UK executive tracks: (A) BW_UK_MACRO_REGIME ranks #1/8 on 3-task mean AUROC (0.8003) and #1/8 lowest Brier on both h=3m (0.10449) and h=6m (0.13175) BoE Open-Letter inflation-surge horizons while disclosing univariate AR1_CPI_Probit inflation-only AUROC edges and L2_Logistic_UK BoE-tightening edge; (B) BW_UK_MACRO_PRISM ranks unanimous #1/9 across CAGR (+5.51%, GBP 6.03 wealth), Net Sharpe (+0.399 at 10 bps, +0.350 at 25 bps), Sortino (+0.59), Calmar (0.51), Lowest MaxDD (-10.7%, 4.53x tighter than FTSE 100 -48.5%), and 2022 UK LDI Crisis protection (-2.9% DD / +4.95% return vs -24.9% UK 10Y Gilt); (C) Multiplicative ACI achieves 0.39 pp mean calibration error (5.28x tighter than"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 162,
+  "paper_id": "paper_162_bw_hydraulic_prism",
+  "title": "BW-HYDRAULIC-PRISM: Physics-Coupled Multi-Rate Phase-Windowed Hydraulics, Dual-Branch SE-ResNet, and Conformal Multi-Component Triage Under Embargoed Temporal Shift and Severe Sensor Stress",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "06_industrial_phm",
+  "pages": 2,
+  "pdf_file": "papers/paper_162_bw_hydraulic_prism.pdf",
+  "pdf_bytes": 961635,
+  "pdf_sha256": "56ac74003b271b92a1d40f281c113e876274d4a741afa7d2b108c6ee53126331",
+  "repository_url": "https://github.com/c1theo/BW-HYDRAULIC-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Industrial and Mechatronics PHM Pillar #6 (Paper #162, CC-BY-4.0). BW-HYDRAULIC-PRISM evaluates multi-rate hydraulic condition monitoring across all 2,205 60-second industrial test-rig cycles x 17 physical sensors (1 / 10 / 100 Hz) and all 5 simultaneous fault targets (Cooler, Valve, Pump_Leakage, Accumulator, Stability_Flag) of the official ZeMA / UCI 447 Hydraulic Systems corpus under Strict Contiguous Embargoed 5-Fold Temporal-Block CV (EMBARGO = 10 cycles) and Severe Industrial Sensor Stress (0 dB Gaussian noise + 20% random sensor-channel dropout at test time without retraining). Fusing 279 strictly per-cycle-isolated Physics-Coupled Multi-Rate Phase-Windowed Features with a PyTorch Dual-Branch MultiRate-1D-SE-ResNet (5-head multi-task + inside-train noise/dropout augmentation) via nested 3-fold interleaved contiguous OOF 5-family stacking and Top-1-Guarded Mondrian-LAC 90%/95% triage, BW-HYDRAULIC-PRISM ranks #1/9 on Combined 2-Protocol Mean Macro-F1 (70.53%: Clean 75.55% / Stress 65.50%), #1/9 Overall Log-Loss (0.5487: 0.4787 / 0.6186), and #1/9 Overall ECE (0.0925). Under severe sensor stress, BW-HYDRAULIC-PRISM crushes RawStats GBDTs/LogReg by +32.57 to +34.80 pp (p <= 5.9"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 196,
+  "paper_id": "paper_196_bw_apnea_prism",
+  "title": "BW-APNEA-PRISM: Unsupervised Gain-Invariant Cardiopulmonary Physics, Whole-Night SE-ResNet-BiGRU, Bidirectional Markov Log-Odds Smoothing, and Mondrian Conformal Triage for Single-Lead ECG Sleep Apnea Screening",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_196_bw_apnea_prism.pdf",
+  "pdf_bytes": 1287204,
+  "pdf_sha256": "f28ac7b403a0839a1980d98135d3725dc499730ae97c65096654047fb76bc155",
+  "repository_url": "https://github.com/c1theo/BW-APNEA-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-APNEA-PRISM is an automated single-lead ECG sleep apnea screening and conformal triage system evaluated strictly across all 70 full-night 100 Hz recordings of the official PhysioNet / CinC 2000 Apnea-ECG Challenge (248/248 official files SHA-256 pinned from physionet.org; zero patient overlap: 35 Official Train nights a01..c10 / 17,045 mins to 35 Locked Test nights x01..x35 / 17,268 mins). Combining strictly per-recording isolated unsupervised cardiopulmonary physics (CVHR 0.010-0.055 Hz, multi-proxy EDR, Cardiopulmonary Coupling coherence, gain-invariant electrode scaling + resting-HR offset centering, exact 0.000000e+00 cross-patient drift), a whole-night 1D SE-ResNet-BiGRU, nested out-of-patient 5-fold Platt-calibrated 5-family NLL stacking, nested bidirectional t-3..t+3 Markov log-odds logistic regression episode smoothing, and Mondrian conformal triage, BW-APNEA-PRISM ranks unanimous #1 of 10 across all 9 leaderboard metrics: Accuracy 91.06%, AUROC 0.9681 (9/9 DeLong p <= 5.80e-07), AUPRC 0.9510, Macro-F1 90.59%, Kappa 0.8119, Brier 0.0670, Official Event-1 30/30 (100.0%), All-35 AHI >= 5 screening 34/35 (97.1%), and Apnea Burden Pearson r 0.9538 (MAE 4.74 mins/hr). Standal"
+}

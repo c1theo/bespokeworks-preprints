@@ -1,0 +1,16 @@
+{
+  "paper_number": 184,
+  "paper_id": "paper_184_bw_energy_carbon_prism",
+  "title": "BW-ENERGY-CARBON-PRISM: 30-Year Zero-Leakage Global Energy-Shock, Oil/Gas/Refining Volatility, Energy-Transition Macro Allocation, and Corporate Procurement Conformal Tail-Risk Benchmark (1997-2025)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_184_bw_energy_carbon_prism.pdf",
+  "pdf_bytes": 987762,
+  "pdf_sha256": "2126bd980576a4eac24565b5d3d2ed6e442dddbb8313507d177c2e6ddaeb52f3",
+  "repository_url": "https://github.com/c1theo/BW-ENERGY-CARBON-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-ENERGY-CARBON-PRISM is a 30-year strictly causal, SHA-256 pinned global energy-shock, oil/gas/refining crack volatility, energy-transition macro allocation, and corporate fuel-procurement conformal risk benchmark spanning 1997-2025 (288 continuous OOS months 2002-2025 across 4 historic energy shocks: 2008 Oil Spike, 2014-2016 Shale Crash, 2020 COVID Collapse, and 2022 Ukraine/EU Gas Shock, plus a strictly separated 198-month Modern Clean-Energy Transition sub-period 2009-07..2025-12 with zero pre-inception backfill on ICLN/TAN) built from 23 official FRED/EIA/IMF and Yahoo Energy ETF files. Across 3 tracks: (A) BW_ENERGY_REGIME ranks #1/8 3-task mean AUROC (0.8082), #1/8 h=1m CPI Energy AUROC (0.9697), and unanimous #1/8 h=3m CPI Energy across AUROC (0.8895), Brier (0.12511), and Log-Loss (0.40592), while transparently disclosing AR1 h=1m Brier tie and L2_Logistic/Ridge NS edges on h=1m vol shocks; (B) BW_ENERGY_CARBON_PRISM ranks unanimous #1/9 on Net Sharpe (+0.858 at 10 bps, +0.818 at 25 bps), Sortino (+1.40), Calmar (0.97), and Lowest MaxDD (-7.4%, 8.65x tighter than BuyHold_XLE -64.0%), while BW_ENERGY_TRANSITION ranks #1/4 on Clean-Energy Transition (SR10 +0.419, MaxDD -14"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 160,
+  "paper_id": "paper_160_bw_tailhedge_prism",
+  "title": "`BW-TAILHEDGE-PRISM`: 35-Year Zero-Leakage Institutional Volatility-Surface, Tail-Risk Hedging, Crisis-Alpha Convexity, and Conformal Drawdown-Floor Benchmark (`1990-2025`, `7,802` OOS Trading Days)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_160_bw_tailhedge_prism.pdf",
+  "pdf_bytes": 1062671,
+  "pdf_sha256": "d4b915d447286385f83a98b438e00e1172921f2f9566d3ad1863aad7590d4d3a",
+  "repository_url": "https://github.com/c1theo/BW-TAILHEDGE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

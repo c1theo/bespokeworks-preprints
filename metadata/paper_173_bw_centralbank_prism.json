@@ -1,0 +1,16 @@
+{
+  "paper_number": 173,
+  "paper_id": "paper_173_bw_centralbank_prism",
+  "title": "BW-CENTRALBANK-PRISM: 30-Year Zero-Leakage Global Central-Bank Monetary Policy, Taylor-Rule Surprise, Sovereign Duration Allocation, and Conformal Rate-Risk Benchmark (1996-2025)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_173_bw_centralbank_prism.pdf",
+  "pdf_bytes": 915214,
+  "pdf_sha256": "a20ac60dd62b63f9f5bb083dc9f23ddb659c1f07167823edc95fe185313320a9",
+  "repository_url": "https://github.com/c1theo/BW-CENTRALBANK-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-CENTRALBANK-PRISM is a 30-year strictly zero-leakage global central-bank monetary policy, Taylor-Rule surprise, sovereign duration allocation, and conformal rate-risk benchmark spanning 1996-2025 (360 expanding OOS months across 7 major central banks: Fed, BoE, ECB/Bundesbank, BoJ, BoC, RBA, SNB = 2,520 country-months) built exclusively on 30 SHA-256 pinned official BIS and FRED/OECD files with strict 1-month macro publication lags. Across 3 institutional tracks: (A) BW_CENTRALBANK_CYCLE ranks #1/8 on h=3m tightening-cycle AUROC (0.8802) and #1/8 on h=6m ECE (0.0360), sweeping all 6 non-CatBoost econometrics and ML baselines (DeLong p<=0.0084, DM-Brier p<=0.0262) while transparently disclosing CatBoost_CB statistical parity at h=3m (0.8775, p=0.4416 NS) and edge at h=6m (0.8246 vs 0.8175, p=0.0211); (B) BW_CENTRALBANK_PRISM ranks unanimous #1/9 on Net Sharpe (+0.568 at 10 bps, +0.511 at 25 bps), Sortino (+0.97), Calmar (0.83), Lowest MaxDD (-4.9%, 5.22x tighter than US 10Y -25.6% and 3.88x tighter than EW G7 -19.0%), and 0.0% drawdown (+5.78% return) during the 2022-2023 Historic Global Bond Bear Market; (C) Multiplicative ACI beats GARCH-EWMA on 12/12 conformal governance cells"
+}

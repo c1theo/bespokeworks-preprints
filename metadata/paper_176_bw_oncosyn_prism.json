@@ -1,0 +1,16 @@
+{
+  "paper_number": 176,
+  "paper_id": "paper_176_bw_oncosyn_prism",
+  "title": "`BW-ONCOSYN-PRISM`: Exact `S_2`-Permutation-Invariant Multi-Modal Anti-Cancer Drug-Combination Synergy Prediction and Split-Conformal Hit Discovery (`22,737` O'Neil Triplets, `15` Zero-Overlap Splits, Unanimous `#1/10` All 7 Metrics, Quadruple `9/9` Wilcoxon Sweeps)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_176_bw_oncosyn_prism.pdf",
+  "pdf_bytes": 744767,
+  "pdf_sha256": "f2f236e311f4799cdfefa29dfda209fe1baec4757fa33dbe1ad8e4630aa85f8e",
+  "repository_url": "https://github.com/c1theo/BW-ONCOSYN-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

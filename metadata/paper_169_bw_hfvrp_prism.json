@@ -1,0 +1,16 @@
+{
+  "paper_number": 169,
+  "paper_id": "paper_169_bw_hfvrp_prism",
+  "title": "BW-HFVRP-PRISM: Pure Clean-Room Native C++20 Exact Hungarian Fleet Assignment, Vehicle-Type-Aware SplitLF-HF, Closed 3-Route Cyclic Ejection, and Exact 128-Bit Set-Partitioning Across ALL 28 Official Golden & Taillard HFVRP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_169_bw_hfvrp_prism.pdf",
+  "pdf_bytes": 756895,
+  "pdf_sha256": "3efb1007905be37d16b138e03ff76cc9f61d685032feb7e98f7589d2347ac256",
+  "repository_url": "https://github.com/c1theo/BW-HFVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-HFVRP-PRISM (bw_hfvrp_prism.cpp + run_hfvrp_suite.py, 100% pure clean-room native C++20/OpenMP compiled with 0 warnings under -O3 -march=native -fopenmp -std=c++20 -Wall -Wextra -Werror, zero external routing or LP/MIP libraries, strictly blind CLI with zero BKS inputs, built-in Hungarian 6! brute-force + exhaustive Mini-FSMF & Mini-HVRPFD + 5,000-trial move-delta --self-test PASS max_drift=0.000000e+00) delivers BespokeWorks Logistics Pillar #9 across ALL 28/28 official Golden (1984) & Taillard (1999) HFVRP benchmarks (12 FSMF + 8 HVRPFD + 8 HVRPD). Core engine fuses Exact Vehicle-Type-Aware SplitLF-HF DP, Exact O(S^3) Kuhn-Munkres Hungarian Global Physical-Fleet Assignment, Vidal-style timestamp-pruned Granular LS (M1..M13b incl. BBox-pruned Type-Aware HF-SWAP*, dirty-bit 3-Opt, Atomic Route-Merge, Exact DP Route-Split, Peel-Segment-to-Idle, Atomic Route-Dissolve, Open 3-Route Ejection Chain M13, and Exact Slack-Filtered Closed 3-Route Cyclic Swap M13b unlocking 99.86%-tight packings), Cooperative Multi-Island HGS-HFVRP (OX-HF + overlap-matched SREX-HF + SISRs-HF with Regret-2), and 2-Stage Exact 128-bit Bitset Fleet-Constrained Set-Partitioning Route-Pool Endgame. In controll"
+}
