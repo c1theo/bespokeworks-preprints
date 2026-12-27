@@ -1,0 +1,16 @@
+{
+  "paper_number": 103,
+  "paper_id": "paper_103_bw_vrptw_prism",
+  "title": "BW-VRPTW-PRISM: Exact O(1) Time-Warp Concatenation, Dual-Engine Fleet Minimization, and Cooperative HGS-SISRs Across All 116 Official SINTEF TOP Hard Time-Window VRPTW Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_103_bw_vrptw_prism.pdf",
+  "pdf_bytes": 1229769,
+  "pdf_sha256": "3075e0fee149ecd0bcd2b83b2c0b15779978fd70cc9fd762525b80c158986a6e",
+  "repository_url": "https://github.com/c1theo/BW-VRPTW-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI with zero BKS inputs) for the hierarchical Vehicle Routing Problem with Hard Time Windows (VRPTW), evaluated across ALL 116 official SINTEF TOP benchmarks (56 Solomon 1987 100-customer + 60 Gehring & Homberger 1999 200-customer instances, 17,600 customers, sum_BKS_NV=1,099, sum_BKS_TD=225,221.52). Fusing exact O(1) Vidal time-warp subsequence concatenation across 10 neighborhoods, space-time granular corridors, Phase 1 Dual-Engine Fleet Minimization (Nagata-Braysy 1/2/3-ejection pool + ICROSS squeeze + feasible shaking alongside Christiaens-Vanden Berghe absence-counter SISRs-FM), and Phase 2 cooperative OpenMP HGS-VRPTW (with strict sub-NV collapse guard) + cached-prefix duration-aware SISRs-TW + endgame SREX/ICROSS recombination, controlled 1T equal-time 4-arm ablations (464 verified .vrptw.sol certs, 2.0s) hit 98/116 exact NV and unanimously sweep all 3 baselines on paired two-sided Wilcoxon (all p <= 9.84e-13). Deep 8T execution (10s Solomon / 22s GH-200) matches exact SINTEF BKS fleet counts on 113/116 (97.41%) benchmarks (53/56"
+}

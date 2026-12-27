@@ -1,0 +1,16 @@
+{
+  "paper_number": 143,
+  "paper_id": "paper_143_bw_cwru_prism",
+  "title": "`BW-CWRU-PRISM`: RPM-Order-Normalized Cyclostationary Hilbert-Envelope Harmonics, Denoising Multi-Scale 1D-ResNet-SE, and Mondrian Conformal Fault Triage on Official `CWRU` `12 kHz` Cross-Load Transfer (`12/12` Tasks x `4` SNRs)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_143_bw_cwru_prism.pdf",
+  "pdf_bytes": 998574,
+  "pdf_sha256": "dc47d55e1d535ef6b9551db75e6e567820342cbb5e22ed00bb881afd445bef48",
+  "repository_url": "https://github.com/c1theo/BW-CWRU-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

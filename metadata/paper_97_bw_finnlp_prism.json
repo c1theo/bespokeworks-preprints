@@ -1,0 +1,16 @@
+{
+  "paper_number": 97,
+  "paper_id": "paper_97_bw_finnlp_prism",
+  "title": "`BW-FINNLP-PRISM`: Multi-Backbone Financial Language Intelligence, Non-Sharpening Temperature-Calibrated Logit Pooling, and Mondrian Conformal Abstention Across Four Official Benchmarks (`5` Suites, `21,780` OOS Evaluations)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_97_bw_finnlp_prism.pdf",
+  "pdf_bytes": 633604,
+  "pdf_sha256": "26f15513df06c9c904a00f6c2d797ac85f8b41cfd6c032b9aadd4a2d4b7031e7",
+  "repository_url": "https://github.com/c1theo/BW-FINNLP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

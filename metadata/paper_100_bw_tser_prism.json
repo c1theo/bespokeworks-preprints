@@ -1,0 +1,16 @@
+{
+  "paper_number": 100,
+  "paper_id": "paper_100_bw_tser_prism",
+  "title": "BW-TSER-PRISM: Multi-View Native Convolutional, Dictionary, Riemannian SPD Tangent, and Gradient-Boosted Extrinsic Time-Series Regression with Conformal Sensor Intervals Across All 19 Official Monash TSER Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_100_bw_tser_prism.pdf",
+  "pdf_bytes": 1098176,
+  "pdf_sha256": "9efcdcce2a4e90f781849233485fcba56945bd1b025f15a396ca9dffd003bc4c",
+  "repository_url": "https://github.com/c1theo/BW-TSER-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Centennial Preprint #100 completing the BespokeWorks Time-Series Trinity (LTSF + MTSC + TSER): BW-TSER-PRISM is a unified CPU-native extrinsic time-series regression engine evaluated across ALL 19 canonical official Monash TSER benchmarks (323,935 training + 146,821 test = 470,756 total series, strictly continuous @targetlabel true splits, $0.00 paid cloud spend). Fuses native C++20/OpenMP 4-pooling dilated convolutions (MultiConv), competing-kernel dictionary pooling (HydraDict), multi-scale Log-Euclidean SPD Riemannian manifold tangents with automatic 4-lag Takens delay embedding for 1D waveforms (SPD), cross-channel spectral coherence and quartile moments (Spectral), nonlinear LightGBM (TreeGBDT), and block-equalized Joint Ridge via analytical LOO-CV / partitioned BLAS3 Gram Cholesky, convex SLSQP nested OOF simplex stacking, and split-conformal 90% sensor prediction intervals. Ranks #1 of 6 locally (Mean NRMSE 0.7048, Median 0.6348, Mean R^2 +0.4216, Friedman Rank 1.74, p=7.32e-9) sweeping all 5/5 local baselines, and outperforms verbatim official tsml-eval Fold-0 MultiROCKET (13W-5L, p=0.0090), DrCIF (15W-3L, p=0.0016), FreshPRINCE (10W-8L), ROCKET (15W-4L, +24.6%, p=0.0108), "
+}

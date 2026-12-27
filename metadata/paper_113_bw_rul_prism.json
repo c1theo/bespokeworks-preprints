@@ -1,0 +1,16 @@
+{
+  "paper_number": 113,
+  "paper_id": "paper_113_bw_rul_prism",
+  "title": "`BW-RUL-PRISM`: Operating-Regime Conditional Kinematics, Asymmetric NASA Prognostic WaveNet-BiGRU, and Conformal Pre-Failure Safety Margins on Official NASA C-MAPSS (`FD001-FD004`, `707` Test Engines)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "06_industrial_phm",
+  "pages": 2,
+  "pdf_file": "papers/paper_113_bw_rul_prism.pdf",
+  "pdf_bytes": 1196110,
+  "pdf_sha256": "b2ed3df2731c320fe8e45abf80234c9ac463f877b0d1b58007a297c6abe18734",
+  "repository_url": "https://github.com/c1theo/BW-RUL-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

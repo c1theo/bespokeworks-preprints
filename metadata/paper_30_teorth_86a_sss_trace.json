@@ -1,0 +1,16 @@
+{
+  "paper_number": 30,
+  "paper_id": "paper_30_teorth_86a_sss_trace",
+  "title": "Free-Boundary Spectral-Balayage Certification for the Schur-Siegel-Smyth Trace Constant (C_86 >= 180222470189/100000000000 = 1.80222470189)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_30_teorth_86a_sss_trace.pdf",
+  "pdf_bytes": 10984,
+  "pdf_sha256": "101a6a7f5f379262562aad0c7b4966b1abca7b941e874e87d4be08cd76cf06e7",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove an improved computer-assisted lower bound for the Schur-Siegel-Smyth trace constant: C_86 >= 180222470189/100000000000 = 1.80222470189 (+1.590e-9 strictly above [Tir2026-86a-v3] 1.8022247003*, closing 99.50% of the remaining 14-polynomial continuous equilibrium gap to 1.802224701898057 and advancing the teorth/optimizationproblems summary table from 1.802224700* to 1.802224701*). Refining the 66-band Chebyshev-first-kind spectral-balayage architecture of [Tir2026-86a-v3] (14 monic primitive polynomials, 66 isolated real roots, s = 0.5352618159761, beta ~ 2.722891 < 8) via coupled 2x2 free-boundary Newton endpoint optimization (132 dyadic endpoints over 2^44, cutting endpoint density residuals 18x left / 6.3x right) and exact diagonal DCT-II spectral projection (6,459 rational Chebyshev coefficients over 10^16) flattens the dual potential across all 66 bands to width 4.5e-12. Certified across (0, inf) under python3 -B -O -I -S by two zero-shared-code AST-audited zero-float pure-stdlib verifiers (V1 112-bit Machin pi / Fraction / Degree-4 Taylor panels + Degree-7 external blocks: 27,234 band + 3,592 gap panels, F_lb >= 1.80222470189296, margin +2.96e-12; V2 fractions/ast/re/"
+}

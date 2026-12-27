@@ -1,0 +1,16 @@
+{
+  "paper_number": 5,
+  "paper_id": "paper_05_sb_ssce_cvrp_mesocells",
+  "title": "`SB-SSCE + SR3` Tight CVRP Meso-Cells",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 3,
+  "pdf_file": "papers/paper_05_sb_ssce_cvrp_mesocells.pdf",
+  "pdf_bytes": 228449,
+  "pdf_sha256": "9bf6527bfb08cf11b44f0e9310df0a3897304b71042769f688fd2130c6fea28b",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

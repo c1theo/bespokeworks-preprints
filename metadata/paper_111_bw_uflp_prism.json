@@ -1,0 +1,16 @@
+{
+  "paper_number": 111,
+  "paper_id": "paper_111_bw_uflp_prism",
+  "title": "BW-UFLP-PRISM: Clean-Room Native C++20/OpenMP Exact Erlenkotter DUALOC Lower-Bound Certification, Branch-and-Bound Reduced-Cost Fixing, O(m) Resende-Werneck Incremental Gain Local Search, and Cooperative Multi-Island Path-Relinking Across All 84 Official OR-Library and UflLib Facility Location Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_111_bw_uflp_prism.pdf",
+  "pdf_bytes": 675305,
+  "pdf_sha256": "d9c63810e125684ea0983171e3d73854202ce12b3fb57ac0fd4b8d894dde9483",
+  "repository_url": "https://github.com/c1theo/BW-UFLP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP exact-and-memetic solver for the Uncapacitated Facility Location Problem (UFLP) across all 84 canonical official OR-Library and UflLib benchmarks (OR-Library cap71..134 + capa/b/c [15], Bilde-Krarup B/C/D/E [39], Koerkel-Ghosh 250x250 & 500x500 Symmetric/Asymmetric [30]; 4,612,200 cost entries). Achieves a perfect 84/84 (100.00%) sweep of live published OPT/BKS with 0.00000% mean/median/max gap, directly proves 54/84 mathematical DUALOC OPT* certificates (15/15 OR-Library, 39/39 Bilde-Krarup; 84/84 dual-feasible dual_v, 11/11 root strong duality), unanimously sweeps all 3/3 baselines in 672-run equal-time 1T ablations (p <= 3.074e-02), and independently verifies all 84/84 zero-drift facility-open certificates."
+}

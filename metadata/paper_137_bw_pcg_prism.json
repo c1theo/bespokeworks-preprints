@@ -1,0 +1,16 @@
+{
+  "paper_number": 137,
+  "paper_id": "paper_137_bw_pcg_prism",
+  "title": "`BW-PCG-PRISM`: Multi-Scale 2D Log-Mel Phonocardiography, Acoustic-Spectral Fusion, Mondrian Conformal Murmur Triage, and 6-Hospital LODO Confounding Audit on Official `PhysioNet / CinC Challenge 2016` (`N = 3,240` PCGs, `6` Hospitals)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_137_bw_pcg_prism.pdf",
+  "pdf_bytes": 834119,
+  "pdf_sha256": "693160ef1edcf47dadf7e62937d4087d85581bca5ff1af59a348bd1ffbc2bb82",
+  "repository_url": "https://github.com/c1theo/BW-PCG-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 141,
+  "paper_id": "paper_141_c57c_univalent_bloch_constant",
+  "title": "An Eight-Arc Harmonic-Symmetry Goodman-Core Certificate and Dual Zero-Float Verification for the Univalent Bloch Constant: B_u < 32813389/50000000 = 0.65626778",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_141_c57c_univalent_bloch_constant.pdf",
+  "pdf_bytes": 403001,
+  "pdf_sha256": "e8efdcdf34c76e049aaddf4b2a8c5ae71cdbbb7ae75e82f9de5c3d1c124e5006",
+  "repository_url": "https://github.com/c1theo/c57c-univalent-bloch-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We establish the strict exact-rational upper bound C_57c = B_u < 32813389/50000000 = 0.65626778 on the univalent Bloch constant, improving the previous best upper bound [Tir2026-57c-v3] (< 0.65626784, 6-arc domain) by -6.0e-8 (-3/50,000,000) and advancing the benchmark table by six units in the eighth decimal place. We construct a new 8-arc harmonic-symmetry Goodman-core domain (R = 715361059/100000000 = 7.15361059, 6 radial Goodman slits plus 48 degree-22 exact rational curved slits fitted by 45-digit Cauchy zero-imaginary-period + Chebyshev spectral collocation with base separation >= 1.50e-3) within Wikstrom's conformal-radius and quadratic-differential framework [W2026]. Exact disjointness across all 28 arc pairs, a 1,738-leaf pure-rational dyadic quadtree inradius cover (rho(D) <= 1 + 10^-9, max_depth = 33, 31 unique Rouche arc witnesses over |w-w_0| <= 10^-14), and rigorous Taylor-model capacity/variation integrals (600 J-panels, 2,190 eps-panels) are certified independently under python3 -B -O -I -S -W error by two zero-shared-code, AST-audited pure Python 3 stdlib zero-float verifiers (V1 ub = 0.656267779356492 in 105.0s; V2 ub = 0.656267779279500 in 184.5s), replaying the "
+}

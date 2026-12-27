@@ -1,0 +1,16 @@
+{
+  "paper_number": 92,
+  "paper_id": "paper_92_bw_fraud_prism",
+  "title": "BW-FRAUD-PRISM: Strictly Causal Temporal Risk-Drift Encoding, Multi-Family Logit-Prior Stacking, and Mondrian Conformal FCA Fairness on the Official NeurIPS 2022 Feedzai Bank Account Fraud Suite",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_92_bw_fraud_prism.pdf",
+  "pdf_bytes": 715047,
+  "pdf_sha256": "070cb81b7c58a13280a7856235359dedd124c033e0745f1c004918130efabe93",
+  "repository_url": "https://github.com/c1theo/BW-FRAUD-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #92 presenting BW-FRAUD-PRISM, a 100% commercial-safe banking fraud detection and UK FCA fairness engine (ZERO TabPFN v2.5) evaluated across all 5 official NeurIPS 2022 Feedzai Bank Account Fraud (BAF) shift regimes (Base, Variant I, Variant II, Variant III, Variant V; 5,000,000 applications; 1,098,375 locked Months 6 to 7 test rows; $0.00 paid cloud spend). Under strict chronological splits (Months 0 to 4 Train -> Month 5 Val/Cal -> Months 6 to 7 Locked Test), BW-FRAUD-PRISM fuses CausalBAFFeatureEngine (0.000000e+00 Month 6 to 7 leakage), Month-5 val-tuned convex logit-simplex stacking across 4 diverse commercial-safe families (MLP_PLE 42.0%, CatBoost 36.0%, XGBoost 12.5%, LightGBM 9.4%), and Exact Group-Conditional Equalized-FPR Mondrian Conformal Risk Scoring (customer_age >= 50 vs < 50). Unconstrained_PRISM ranks #1 in 5-variant mean TPR@5%FPR (55.57%), #1 TPR@1%FPR (30.45%), and #1 PR-AUC (0.2484), beating LightGBM on 5/5 variants (p <= 0.040). BW_FRAUD_PRISM rockets mean FCA Predictive Equality Ratio from 0.3541 to 0.8519 (+0.498, deployed 0.8743; 6.9x leap on Variant II 0.136 -> 0.943, p=0.0025), and takes #1 overall across all 8 arms on severe temporal+covariate s"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 140,
+  "paper_id": "paper_140_bw_ossp_prism",
+  "title": "BW-OSSP-PRISM: Clean-Room Native C++20/OpenMP Exact-LB Conflict-Set Beam Search, Adaptive Bottleneck Squeaky-Wheel & Hungarian Matching Waves, Dual-Chain N_OS Tabu/SA, and Cooperative Disjunctive Path-Relinking Across All 112 Official Taillard and Brucker Open Shop Scheduling Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_140_bw_ossp_prism.pdf",
+  "pdf_bytes": 627292,
+  "pdf_sha256": "2cce95c6979bd815050f0114dd22fa2c0d6462b897ec6ed1a54343e0273b8c24",
+  "repository_url": "https://github.com/c1theo/BW-OSSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP cooperative three-engine solver for the Open Shop Scheduling Problem (O_m || C_max) evaluated across all 112 canonical official benchmarks (Taillard 1993 [60] + Brucker et al. 1997 [52]). Achieves 97/112 (86.61%) exact published optima (58/60 [96.67%] Taillard at 0.009162% mean gap; 39/52 [75.00%] Brucker at 0.160508% mean gap; 0.079430% overall mean ARPD, 0.000000% median, 52/112 LB-proved), 112/112 independently verified zero-overlap zero-drift .ossp.json certificates, and unanimous 3-for-3 paired one-sided Wilcoxon dominance in 896-run controlled 1T ablations (p <= 1.59e-29)."
+}

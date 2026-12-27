@@ -1,0 +1,16 @@
+{
+  "paper_number": 71,
+  "paper_id": "paper_71_bw_chaos_prism",
+  "title": "BW-CHAOS-PRISM: Period-Locked Multi-Scale Weak-Form Integration and Overlap-Corrected Backward-IRLS-BIC for Noise-Robust Chaotic Governing-Equation Discovery",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_71_bw_chaos_prism.pdf",
+  "pdf_bytes": 1257687,
+  "pdf_sha256": "4069940bda6d6725ce8f338974090d58d8180062138645e06fff7087ac3ce8db",
+  "repository_url": "https://github.com/c1theo/BW-CHAOS-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-CHAOS-PRISM, a zero-oracle, strictly data-only governing-equation discovery engine uniting Donoho-Johnstone second-difference noise estimation, reflective zero-phase FFT EIV denoising, Spectral-Period-Locked Multi-Scale C^6 Weak-Form Integration by Parts (window half-widths bounded by 0.32 * P_dom from the training FFT spectrum), and column-normalized IRLS-L0.5 screening with exact backward stepwise elimination and overlap-corrected chronological validation BIC. Evaluated across 25 canonical chaotic and nonlinear ODE systems x 4 observation noise levels {0.0, 0.001, 0.01, 0.05} x 3 seeds (300 trajectories/method, 2,400 total runs, 973.62s local CPU, $0.00 cloud spend), BW-CHAOS-PRISM sweeps all 5/5 canonical baselines (STLSQ-SINDy, SR3-SINDy, Ensemble-SINDy, ESN-Reservoir, MLP-Stepper) and Abl_NoWeakForm at paired two-sided 25-system Wilcoxon p <= 0.0105 on every metric: 0.8779 Support F1, 70.33% 100%-exact governing-equation recovery (92.00% at 0.0, 78.67% at 0.001, 70.67% at 0.01, 40.00% at 0.05), 0.00067 median coefficient relative error (22.3x-50.9x lower than SINDy baselines), 3.1736 Lyapunov Times VPT (4.0909 / 3.5722 / 2.9496 / 2.0815 LT by noise; 2.02x ESN 1.5"
+}

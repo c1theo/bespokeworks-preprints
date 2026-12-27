@@ -1,0 +1,16 @@
+{
+  "paper_number": 31,
+  "paper_id": "paper_31_cvrplib_sintef_bks_audit",
+  "title": "Large-Scale Vehicle Routing Frontier Audit and Zero-Warm-Start Core Ablation across Official SINTEF Gehring-Homberger (600/800/1,000) and PUC-Rio CVRPLIB Set XL",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 5,
+  "pdf_file": "papers/paper_31_cvrplib_sintef_bks_audit.pdf",
+  "pdf_bytes": 725961,
+  "pdf_sha256": "922cb441337fb77ecc0bacd2def7e96bf1d4f23e4218d069f1d762891a45f4af",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents a four-stage empirical and exact-optimization audit of BW-OR-PRISM v3 across 200 live official Vehicle Routing benchmarks: all 180/180 official SINTEF TOP Gehring-Homberger VRPTW instances (600, 800, and 1,000 customers; 144,000 total customers, strict 0.0-tolerance IEEE-754 float64 Euclidean verification) and the 20 stalest official PUC-Rio CVRPLIB Set XL CVRP instances (n=1,093..4,435, stale 85..359 days, exact zero-float integer isqrt verification). Under a strictly equal 10.0s zero-warm-start ablation across 18 official SINTEF Gehring-Homberger instances spanning all 3 scales (600/800/1,000) x all 6 families (C1/C2/R1/R2/RC1/RC2) x 3 seeds (108 verified runs, 2T), full BW-OR-PRISM v3-GH (O(log L) TW-bracketed SWAP* + Nagata-Braysy Guided Ejection Search + normalized-Laplacian Spectral Route-Cluster Ruin + Blink Regret-2/3 + TW Slack-Guided Path Relinking + Iterative HiGHS LP-Dual Pricing + Exact Set-Partitioning MIP) defeats ablated gh_base 52W-0T-2L on paired runs (two-sided hierarchical Wilcoxon p=2.276e-10) and 18W-0T-0L on instance means (p=7.629e-06), slashing aggregate fleet from 2,628 to 2,523 (-105 vehicles, with honest disclosure of the hierarchical fleet-vs-d"
+}

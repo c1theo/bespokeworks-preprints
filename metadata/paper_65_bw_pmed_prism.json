@@ -1,0 +1,16 @@
+{
+  "paper_number": 65,
+  "paper_id": "paper_65_bw_pmed_prism",
+  "title": "BW-PMED-PRISM: Clean-Room Native C++20 Whitaker Fast Interchange, Subgradient Lagrangian Dual Certification, Adaptive VNS, and Memetic Path-Relinking on 40 Official OR-Library and 20 Giant TSPLIB p-Median Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_65_bw_pmed_prism.pdf",
+  "pdf_bytes": 613875,
+  "pdf_sha256": "eec16acfacaa9a66432e8d96c591b7efff4b0e9efbf51eae46fe8fc33d8fdf66",
+  "repository_url": "https://github.com/c1theo/BW-PMED-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #65 presenting BW-PMED-PRISM, a clean-room native C++20/OpenMP p-Median facility location solver evaluated across all 40 official OR-Library / Beasley benchmarks (pmed1..pmed40 + pmedopt.txt, 40/40 exact optima, n=100..900, p=5..200) plus 20 large-scale TSPLIB Euclidean p-Median cases (u1060, rl1304, fl1400, pcb3038 across p in {10, 50, 100, 200, 500} = 60 instances, 540 exact-verified runs). Fuses exact Beasley last-edge-overwrite OpenMP Dijkstra / Euclidean metrics, exact Minoux CELF submodular lazy greedy, exact Beasley / Senne-Lorena Subgradient Lagrangian Dual LB certification (13/40 global optima certified OPT*, 0.8423% mean dual gap), exact Whitaker / Resende-Werneck O(n) Fast Interchange, and cooperative OpenMP multi-island Adaptive VNS + Memetic Path-Relinking. In Part A equal-time (480 runs, 1T) ablations, BW-PMED-PRISM achieves 0.07605% mean gap (35/40 Best-2 OPT), significantly outperforming VNS-NoPR (26W-30T-4L, p=9.69e-5; TSPLIB 14W-4T-2L, p=1.68e-3), Whitaker-1Start (42W-18T-0L, p=1.64e-8), and Greedy-Add (58W-2T-0L, p=3.50e-11). In Part B (8T push, 8.86M swaps), BW-PMED-PRISM matches 39/40 (97.50%) exact OR-Library global optima (221,413 vs 221,412, mean ga"
+}

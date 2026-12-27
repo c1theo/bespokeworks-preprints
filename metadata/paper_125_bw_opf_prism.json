@@ -1,0 +1,16 @@
+{
+  "paper_number": 125,
+  "paper_id": "paper_125_bw_opf_prism",
+  "title": "BW-OPF-PRISM: Exact Sparse Analytic-Hessian Mehrotra Interior-Point AC-OPF with Split-Conformal Security Reserves Across Six Official IEEE Transmission Grids",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_125_bw_opf_prism.pdf",
+  "pdf_bytes": 839505,
+  "pdf_sha256": "6ee535e2e302425e04b115e7c749d8d8866d7f2a346dad4396b78e03a5743e60",
+  "repository_url": "https://github.com/c1theo/BW-OPF-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-OPF-PRISM, a zero-commercial-solver clean-room nonlinear AC Optimal Power Flow (AC-OPF) and renewable-shock Security-Constrained SC-ACOPF framework uniting (i) an Exact Sparse Analytic Complex Jacobian and Unified Quadratic-Form Lagrangian Hessian Engine (verified <1e-6 relative error vs central finite differences across all 6/6 official MATPOWER IEEE transmission grids: case14, case30, case39 New England, case57, case118, case300), (ii) a Sparse Mehrotra Predictor-Corrector Primal-Dual Interior-Point Method (MIPS-PDIPM) with adaptive inertia regularization and uniform complementarity initialization, and (iii) Strictly Calibration-Only Sparse Active-Corridor Split-Conformal Voltage and Thermal Reserve Tightening (alpha=0.08). Evaluated across 240 unseen stochastic wind/solar shock tasks (6 official IEEE grids x 2 shock tiers 3.5%/7.0% x 20 realizations x 6 solvers = 1,440 runs + 300 strictly disjoint calibration scenarios; 3184.83s local 6-core CPU, zero cloud spend), BW-OPF-PRISM ranks #1 of 6 on Simultaneous AC-Feasible & Post-Shock Security (66.67%, 2.32x higher than nominal Abl_NoConformalReserve 28.75%, 2.36x higher than SLSQP_ACOPF 28.33%, 1.50x higher than DC_O"
+}

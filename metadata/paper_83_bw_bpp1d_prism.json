@@ -1,0 +1,16 @@
+{
+  "paper_number": 83,
+  "paper_id": "paper_83_bw_bpp1d_prism",
+  "title": "BW-BPP1D-PRISM: Pure C++20 Exact L2/DFF Bounds, Gilmore-Gomory Column-Generation Diving & Bitset HI_BP / GGA-CGT Across 188 Official OR-Library & Hard28 Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_83_bw_bpp1d_prism.pdf",
+  "pdf_bytes": 541793,
+  "pdf_sha256": "d38aaf9609539030f4e1f94b1b2fa8ce9899aea775bad04442e1c585ea243dcb",
+  "repository_url": "https://github.com/c1theo/BW-BPP1D-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external LP/MIP libraries, strictly blind CLI with zero OPT inputs) for the One-Dimensional Bin Packing Problem (1D-BPP), evaluated across all 188 canonical official benchmarks (160 OR-Library Falkenauer binpack1..8 u120..u1000 and lossless Decimal*10-scaled triplets t60..t501 plus 28 canonical Schoenfield Hard28 instances from Delorme-Iori-Martello BPPLIB, 61,080 items, sum_opt = 23,220). Fusing exact integer L1/L2/DFF certified lower bounds, exact Martello-Toth dominance presolve, Minimum-Bin-Slack (MBS'), bitset HI_BP 2-bin/3-bin overload-diffusion, Quiroz-Castellanos GGA-CGT + Falkenauer RP, convex-fill Weight-Annealing SA, and a pure C++20 Revised-Simplex Gilmore-Gomory Column-Generation LP + Slack-Budget Residual Diving engine, deep 8-thread BW-BPP1D-PRISM matches 182/188 (96.81%) exact global optima (+6 excess bins across 23,220 optimal bins, 0.0492% mean gap, 0.0000% median gap, 0.5981s mean time), sweeping 160/160 (100.00%) of Falkenauer U+T and solving 22/28 (78.57%) of Hard28 while directly proving mathematical global optimality on 176/188 (93.62%) instances. Equal-time 4-arm 1T ablations (752 verified runs) yield a u"
+}

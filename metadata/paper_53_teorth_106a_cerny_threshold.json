@@ -1,0 +1,16 @@
+{
+  "paper_number": 53,
+  "paper_id": "paper_53_teorth_106a_cerny_threshold",
+  "title": "Six Exact Analytical Sharpenings and Dual Zero-Float Certification for the Cerny Reset Threshold Constant (C_106a < 5541/50000 = 0.11082)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_53_teorth_106a_cerny_threshold.pdf",
+  "pdf_bytes": 9247,
+  "pdf_sha256": "56bae9660468da3bf555d3e365d33d0879aae3d00b3c16f20f6a6283ba017cc8",
+  "repository_url": "https://github.com/c1theo/c106a-cerny-threshold-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the strict asymptotic upper bound C_106a < 5541/50000 = 0.11082 on the Cerny reset threshold constant for synchronizing deterministic finite automata over arbitrary finite alphabets, expanding the margin below 1/9 from 1/9000 (Wang and Dong, arXiv:2612.32328v2) to 131/450000 (2.62x deeper below 1/9). Verified under python -B -O -I -S by two algorithmically distinct AST-audited zero-float pure-stdlib verifiers (V1 exact fractions.Fraction; V2 pure integer pairs + 96-bit outward fixed-point with no fractions import), 85-digit mpmath cross-check, and 26/26 hostile negative controls. Live PR: https://github.com/teorth/optimizationproblems/pull/1535; pinned cert repo: https://github.com/c1theo/c106a-cerny-threshold-certificate/tree/3cb6e8c4f4daa0dd1e67318350cf50c79f075d49."
+}

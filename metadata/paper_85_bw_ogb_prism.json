@@ -1,0 +1,16 @@
+{
+  "paper_number": 85,
+  "paper_id": "paper_85_bw_ogb_prism",
+  "title": "BW-OGB-PRISM: Directional and Temporal-Age-Decayed Spectral Graph Diffusion, Leave-Self-Out Conditional Label Posteriors, and Multi-Family Correct-and-Smooth on Official Stanford OGB ogbn-arxiv",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_85_bw_ogb_prism.pdf",
+  "pdf_bytes": 903867,
+  "pdf_sha256": "072e5488bb65d8ae7bceb6244469f028fad4aff35ef97f00e5213b307b703c2d",
+  "repository_url": "https://github.com/c1theo/BW-OGB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We introduce BW-OGB-PRISM, a strictly zero-leakage multi-family graph learning engine evaluated on the official Stanford Open Graph Benchmark (OGB) ogbn-arxiv citation network (169,343 papers, 1,166,243 directed edges, 40 CS subject classes; canonical temporal split train<=2017, valid 2018, test>=2019) using ONLY the official 128-dim skip-gram node features and citation graph (zero external raw text, GIANT-XRT, or LLM embeddings; zero raw node_year or in_deg covariates). Fusing multi-hop directional and temporal-age-decayed (exp(-|dy|/3)) SIGN diffusion, 32-dim randomized spectral embeddings, 5-fold cross-fitted leave-self-out conditional label posteriors (train<=2017 only), three orthogonal model families (SIGN-ResMLP-GELU, FP64 closed-form Spectral-Graph-Ridge, isolated LightGBM-SVD), Stage-2 zero-diagonal Reliable Soft-Label Reuse (RLU), and valid-gated row-normalized Directional/Temporal Correct-and-Smooth, BW-OGB-PRISM achieves 73.14 +/- 0.15% locked test accuracy across the official 10-seed protocol (10-seed ensemble 73.25%, ECE 0.0213), significantly sweeping all controlled local baselines and ablations across 10/10 seeds (p <= 0.0071) and beating published MLP+C&S (73.12%),"
+}

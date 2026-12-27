@@ -1,0 +1,16 @@
+{
+  "paper_number": 22,
+  "paper_id": "paper_22_nonconvex_physics_minlp_acopf",
+  "title": "Clean-Room Non-Convex Physical Engineering Optimization: Sparse Primal-Dual Interior-Point AC-OPF and Global Spatial Branch-and-Bound MINLP with Independent Convex-Relaxation Certificates",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 3,
+  "pdf_file": "papers/paper_22_nonconvex_physics_minlp_acopf.pdf",
+  "pdf_bytes": 350992,
+  "pdf_sha256": "b81c3c9c59351addedbedd02b8219fc97cdbcd1a9ae1bea6af0135bcceae1a15",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents two clean-room, zero-wrapper non-convex physical engineering optimization engines backed by exact analytical derivatives and independent certificate replay across 70 canonical benchmarks. (1) BW-ACOPF-PRISM solves IEEE PES PGLib-OPF v23.07 non-convex AC-OPF (30 grids, 14-2,869 buses across TYP, congested API, and tight-angle SAD regimes) using vectorized sparse analytical Jacobians/Lagrangian Hessians (FD parity 3.4e-9 / 4.4e-8), a sparse Primal-Dual Newton-KKT interior-point solver (splu), Clarabel Jabr-SOCP dual certification, and Interior-Damped Cycle-Consistent Graph-Laplacian SOCP-to-AC warm-start projection: achieves 30/30 (100.0%) exact Kirchhoff feasibility (max_kcl=7.93e-07 p.u.), rescues all 3 congested API grids where FlatStart-AC-IPM and Ablation-NoSOCP fail (27/30; DC-OPF 0/30), matches PowerModels+IPOPT costs to -0.0003%, certifies 29/30 Jabr-SOCP dual bounds (5.2912% mean / 2.6231% median gap), and cuts first-start Newton-IPM iterations 46.59 -> 42.67 (-8.43%, 19W-5T-3L, Wilcoxon p=8.042e-03). (2) BW-MINLP-PRISM implements clean-room Spatial Branch-and-Bound (sBB) with exact McCormick bilinear and 5-point secant/tangent univariate convex envelopes, zero-extr"
+}

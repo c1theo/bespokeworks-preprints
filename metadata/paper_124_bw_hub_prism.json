@@ -1,0 +1,16 @@
+{
+  "paper_number": 124,
+  "paper_id": "paper_124_bw_hub_prism",
+  "title": "BW-HUB-PRISM: Clean-Room Native C++20/OpenMP Exact O(p) Incremental Spoke-Reallocation Algebra, General Variable Neighborhood Search, and Cooperative Multi-Island Hub-Set Path-Relinking Across All 88 Official OR-Library CAB and Australian Post p-Hub Median Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_124_bw_hub_prism.pdf",
+  "pdf_bytes": 847418,
+  "pdf_sha256": "9dc9d45b37c5525c28a833535fd9a63441fe993eaece174a9ef97a1fd2a781ed",
+  "repository_url": "https://github.com/c1theo/BW-HUB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the Uncapacitated Single-Allocation p-Hub Median Problem (USApHMP) evaluated across all 88 canonical official OR-Library CAB (60 instances, O'Kelly 1987) and Australian Post AP (28 instances, n=10..200, p=2..20, Ernst & Krishnamoorthy 1996 / Ilic et al. EJOR 2010) benchmarks. Achieves 87/88 (98.86%) exact published optima with 0.000001% mean gap (0.000000% median, 0.000046% max on ap_200_20), 88/88 zero-drift independently verified .hub.json certificates (max_obj_drift=4.89e-09), and #1/4 ranking across 704 controlled 1T equal-time ablation runs (0.027985% mean gap, 168/176 OPT, p=1.32e-30 vs greedy, p=2.37e-25 vs fixed-hub spoke LS, honest borderline p=0.0547 vs GVNS-NoPR due to 169/176 exact-OPT ties)."
+}

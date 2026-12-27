@@ -1,0 +1,16 @@
+{
+  "paper_number": 25,
+  "paper_id": "paper_25_teorth_97a_reciprocal_fourier",
+  "title": "Expanded Primal-Zero Sine-Tail Dual Witnesses and Dual Zero-Float FFT Certification for the Reciprocal Fourier Extremal Constant at A = 4 (C_97a >= 25000000000/29375438713)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_25_teorth_97a_reciprocal_fourier.pdf",
+  "pdf_bytes": 172222,
+  "pdf_sha256": "2b229aabe94084e1d035df05af932ddab521341e5765b1402777681c6ec334d7",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove a new computer-assisted lower bound on the reciprocal Carneiro-Milinovich-Soundararajan Fourier extremal constant at A = 4: C^+(4) <= 117501754852/10^11 = 29375438713/25000000000 = 1.17501754852, yielding C_97a = 1/C^+(4) >= 25000000000/29375438713 = 0.85105111941481695889... (-1.000e-11 on C^+(4) / +7.243e-12 on C_97a vs [Tir2026-97a-v4], closing another 2.93% of the remaining 3.408e-10 gap to [Abd2026c]). Extending [Tir2026-97a-v4] on the same T = 32 graded dyadic mesh (2,622 piecewise-linear segments, 99 jumps) from K = 28 to K = 41 rational sine-tail terms aligned with the complete sign-change sequence of G* up to y_40 = 7.920109 (sum|a_k| = 32.692111 < 32*pi) and optimizing via a peak-tracked dense Mehrotra interior-point minimax solver achieves global certification with an unconditional two-line integration-by-parts Si tail bound |pi/2 - Si(A)| <= 2/A at X = 120. Verified under python3 -B -O -I -S by two zero-shared-code AST-audited zero-float pure-stdlib verifiers (V1 Machin/Fraction 128-bit DIT FFT N=8192 6,102 subcells; V2 Stormer/raw int tuples with fractions/ast/re/math banned 144-bit DIF FFT N=16384 9,906 subcells; bit-exact tail_ub_X120 <= 1135807/2^20; positi"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 45,
+  "paper_id": "paper_45_bw_part_prism",
+  "title": "BW-PART-PRISM: Native C++20/OpenMP Algebraic-Distance Coarsening, Exact Dinic Max-Flow Min-Cut Boundary Refinement, and V-Cycle Memetic Recombination on the Official Chris Walshaw Graph Partitioning Archive",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 3,
+  "pdf_file": "papers/paper_45_bw_part_prism.pdf",
+  "pdf_bytes": 462133,
+  "pdf_sha256": "93fca3d5dc408dd8aaf6f14ef39e14ab7895467bd42bb9264361e98708b0b6d6",
+  "repository_url": "https://github.com/c1theo/BW-PART-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP balanced k-way graph partitioner fusing Algebraic-Distance Weighted Heavy-Edge Coarsening (6 Jacobi sweeps x 4 smooth vectors), boundary-active Multi-Way Fiduccia-Mattheyses (FM), Exact Dinic Max-Flow Min-Cut Boundary-Corridor Refinement with adaptive shrinking and residual load balancing, and Iterated Multi-Level V-Cycles & Cut-Locked Memetic Recombination. Evaluated strictly blind across 25 SHA-256 pinned official Chris Walshaw Archive METIS meshes (V=2,395..99,617, up to 662,431 edges, 800 independently verified runs, 0 balance violations and 0 edge-cut drift across 10,450,083 edges on 75/75 persisted .part certificates): 3s 1T 3-arm ablation (eps=3%, 450 runs) +8.894% GeoMean gap (19/150 BKS) beating MultiLevel-FM NoFlow (+10.160%) 92W-14T-44L (+1.149% cut reduction, p=8.959e-04) and Greedy GGGP (+76.985%) 148W-0T-2L (+38.473%, p=9.849e-25); deep 10s 4T push (eps=3%, 300 runs) +5.679% GeoMean gap (median +5.067%, 29/150 exact BKS, 3,526,005/9,603,224 Dinic flow wins) beating NoFlow 4T (+7.914%) 105W-18T-27L (+2.071% cut reduction, -17,451 edges, p=1.877e-11) across all 6/6 block counts k in {2,4,8,16,32,64}; strict zero-imbalance push (5s 4T, eps="
+}

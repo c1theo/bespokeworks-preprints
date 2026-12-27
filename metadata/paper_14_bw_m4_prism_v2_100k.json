@@ -1,0 +1,16 @@
+{
+  "paper_number": 14,
+  "paper_id": "paper_14_bw_m4_prism_v2_100k",
+  "title": "`BW-M4-PRISM v2.0` (`100,000` Official M4 Series, Beats `#2` Worldwide `FFORMA`)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 4,
+  "pdf_file": "papers/paper_14_bw_m4_prism_v2_100k.pdf",
+  "pdf_bytes": 491089,
+  "pdf_sha256": "34108a9017c551f4e104a23c50299ddc08ce3306b21840bbfc41ee85514b91cd",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

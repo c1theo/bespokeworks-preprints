@@ -1,0 +1,16 @@
+{
+  "paper_number": 117,
+  "paper_id": "paper_117_bw_roster_prism",
+  "title": "BW-ROSTER-PRISM: Clean-Room Native C++20/OpenMP Exact Constrained Resource-DAG Dynamic Programming, Scaled-Integer Lagrangian Dual Certification, and Cooperative Multi-Island ALNS-NRP Across All 24 Official Curtois and Qu (2014) Employee Shift Scheduling Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_117_bw_roster_prism.pdf",
+  "pdf_bytes": 831110,
+  "pdf_sha256": "a7ee9db3d872f3ead9b5bd18fe396c2a84431e7e543ffd0e3fbf0d9099736e13",
+  "repository_url": "https://github.com/c1theo/BW-ROSTER-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP exact-DP and metaheuristic solver for the Employee / Nurse Shift Scheduling Problem (NRP) evaluated across all 24 canonical official University of Nottingham Curtois & Qu (2014) benchmarks (Instance1..Instance24, 8..150 staff x 14..364 days, 159,642 employee-days). Achieves 24/24 (100.0%) zero-trust hard-feasible verified rosters (0 violations across all nine statutory rules H1..H9, 0 soft objective drift), unanimous 3-for-3 one-sided paired Wilcoxon dominance in 192-run equal-time 1T ablations (p <= 6.32e-07), 2/24 exact OPT matches (Instance1=607, Instance2=828), 48.12% mean gap (26.61% exact even-N median; 32.95% upper median), and 21/24 strictly positive mathematically certified scaled-integer Lagrangian lower bounds (LB_LAG <= OPT, up to 95.7% of OPT)."
+}

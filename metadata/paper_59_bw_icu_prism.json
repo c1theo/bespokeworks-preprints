@@ -1,0 +1,16 @@
+{
+  "paper_number": 59,
+  "paper_id": "paper_59_bw_icu_prism",
+  "title": "`BW-ICU-PRISM`: Irregular Physiological Kinematics, Informative Missingness-Intensity, Five-Family Stacking & Mondrian Conformal Risk Triage on Official `PhysioNet 2012` (`N = 12,000` ICU Stays)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_59_bw_icu_prism.pdf",
+  "pdf_bytes": 800332,
+  "pdf_sha256": "8683c4731ca40fcea3a783b58677a92268da3de47987624853633038cb9a5d2a",
+  "repository_url": "https://github.com/c1theo/BW-ICU-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

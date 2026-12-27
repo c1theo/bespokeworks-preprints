@@ -1,0 +1,16 @@
+{
+  "paper_number": 39,
+  "paper_id": "paper_39_teorth_22a_tight_knot",
+  "title": "Certified Uniform Tight-Knot Ropelength Lower Bound C_22a >= 3069/500 = 6.138",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_39_teorth_22a_tight_knot.pdf",
+  "pdf_bytes": 8776,
+  "pdf_sha256": "5c97b02e6c81432c4ddc3cdc9089526fa26aa719cdd8a10e32c72487043fb390",
+  "repository_url": "https://github.com/c1theo/c22a-tight-knot-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove a new computer-assisted uniform lower bound on the tight knot ropelength constant C_22a: Rop(K) >= (3069/500) C(K)^(3/4) = 6.138 C(K)^(3/4) for every nontrivial knot or finite link K under the unit tube-radius convention, with no external small-crossing ropelength bounds beyond classical Fary-Milnor / Fenchel (L >= 4*pi). This strictly improves [Tir2026-22a-v3] (766/125 = 6.128) by +1/100 = +0.010 via four coupled upgrades inside the [VK2026] / [Tir2026-22a-v3] framework: (1) pure single-term flat-top subtraction kernel (c2_sub = 0, e = 0, phi_mid = 1), (2) lowered cutoff Ms = 251/50 = 5.02 with a = 6359/10000, c1_sub = 471/500, alpha_th = 11/50 collapsing the cubic boundary slope b by 25x to 0.00030, (3) cutting-plane optimized 18-scale L=1 and 5-scale positive L=2 Gaussian convolution virial achieving m00 <= 1.638822 (asymptotic ratio approx 6.143945, surpassing [VK2026] 6.1410) with n2 <= 0.06335, ex_k2 <= 0.08584, and full 4-IBP Riesz admissibility for R >= 211/100, and (4) refined monotone Fary-Milnor self-tube discretization (C_FM(251/50) >= 1.052332 V1 / >= 1.054991 V2; R_cut3 = 23/10). Certified under python3 -B -O -I -S by two algorithmically orthogonal AST-audite"
+}

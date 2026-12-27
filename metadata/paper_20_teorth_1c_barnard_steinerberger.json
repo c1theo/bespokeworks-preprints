@@ -1,0 +1,16 @@
+{
+  "paper_number": 20,
+  "paper_id": "paper_20_teorth_1c_barnard_steinerberger",
+  "title": "Exact c-Cancellation Chebyshev Duals and a Zero-Float Certified Upper Bound for the Barnard-Steinerberger Autocorrelation Constant (C_1c <= 4107533/10000000)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_20_teorth_1c_barnard_steinerberger.pdf",
+  "pdf_bytes": 625354,
+  "pdf_sha256": "4105bbfb9c2ef972ffca267ec17e48bd26a0ab2751fa39f24c2c54ad8a4e7a35",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the improved upper bound C_1c <= 4107533/10000000 = 0.4107533* for the Barnard-Steinerberger autocorrelation constant, lowering [Tir2026-1c-v2] (41075347/100000000) by 1.70e-7 (5.67x larger jump) and [Iqb2026v] (821507/2000000) by 2.00e-7. Within the doubled-circle reduction T_{2L_0}, we introduce exact c-cancellation central-lift Chebyshev duals (a = u + p_1*c - g, lifting the central-lift guard 5x to 0.0328 with exact tent width kappa = (omega*r)^2/2 and 24 rational Pythagorean tangents), exact c^2-budget coupling (Phi_H = s_1 - c^2 <= delta - c_lo^2), conservative disjoint-budget coupling (H_opp cap H_ann = empty) with exact Fourier-phase Lemma 4 factor (1 - b/(2*lambda)) and strict +2r rectangle diameter, a degree-40 positive-Fourier cosine kernel (B=44) with 3-step extended window, and a 4-radius monotone ladder covering 2,504 contiguous bands. Verified with bit-exact 18-digit parity by two zero-shared-code AST-audited zero-float pure-stdlib Python verifiers under -B -O -I -S (18/18 negative controls rejected, positive-control replay, 80-digit mpmath cross-check). Live PR: https://github.com/teorth/optimizationproblems/pull/1495; pinned cert repo: https://github.com/c"
+}

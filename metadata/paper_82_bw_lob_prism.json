@@ -1,0 +1,16 @@
+{
+  "paper_number": 82,
+  "paper_id": "paper_82_bw_lob_prism",
+  "title": "`BW-LOB-PRISM`: Exact Z2 Bid-Ask Equivariant World-Models with Selective Conformal Risk Gating for High-Frequency Limit Order Book Forecasting on Official `FI-2010` (`N_test = 139,290`)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_82_bw_lob_prism.pdf",
+  "pdf_bytes": 919791,
+  "pdf_sha256": "4f78508ecc071e869574c7f520a6edc0fb737534ec0f12771e26345ecfc20ffb",
+  "repository_url": "https://github.com/c1theo/BW-LOB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

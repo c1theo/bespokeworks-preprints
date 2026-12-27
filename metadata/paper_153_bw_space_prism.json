@@ -1,0 +1,16 @@
+{
+  "paper_number": 153,
+  "paper_id": "paper_153_bw_space_prism",
+  "title": "BW-SPACE-PRISM: Conservation-Law Residual Anchoring and One-Sided Conformal Mission-Safety Margins Across Six Aerospace, Astrodynamics, and Spacecraft Engineering Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_153_bw_space_prism.pdf",
+  "pdf_bytes": 1229412,
+  "pdf_sha256": "c5837a1b055d48fb43f8fb7710524c2b9be7b6dddcb9e4fae96d26bfb799a4d5",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room aerospace, astrodynamics, and spacecraft mission-safety surrogate framework BW-SPACE-PRISM (OP-22B, Physical Engineering Pillar #15, Paper #153) uniting (i) low-fidelity analytical aerospace priors (Keplerian circular drag, Allen-Eggers ballistic re-entry, constant-property throat Bartz, decoupled 1D bang-bang slew, linearized Earth-Moon L1 saddle eigenvalue, and constant-efficiency eclipse DoD), (ii) dimensionless aerospace invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 5 upper-critical and 1 lower-critical (CR3BP Lyapunov stability time) mission regime. All 6/6 live conservation laws verify <= 7.9e-13 (all 1,140 dataset solves <= 3.676e-10). Evaluated on 360 unseen mission cases/model x 8 models = 2,880 evals (434.59s local CPU, $0.00 cloud spend), ranks #1/8 in Macro NRMSE (0.1628, -36.5% vs Abl_NoPhysicsAnchor 0.2562, -39.4% vs GPR_Mat52 0.2686, -60.3% vs CatBoost_D"
+}

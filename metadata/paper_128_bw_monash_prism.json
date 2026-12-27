@@ -1,0 +1,16 @@
+{
+  "paper_number": 128,
+  "paper_id": "paper_128_bw_monash_prism",
+  "title": "BW-MONASH-PRISM: Native C++20 Multi-Domain Statistical Forecasting, Intermittent-Demand Croston-SBA, Inside-Train Regime Meta-Stacking, and Cross-Conformal Multi-Quantile Distributions Across Twelve Official NeurIPS 2021 Monash Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_128_bw_monash_prism.pdf",
+  "pdf_bytes": 1118147,
+  "pdf_sha256": "e8c78cb58cfb3642c479eedb2c82cb05187066f952a7e10c3b5e902190d6bf2e",
+  "repository_url": "https://github.com/c1theo/BW-MONASH-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #128 (Time-Series Pillar #6: LTSF + MTSC + TSER + TSAD + M4 + Monash). BW-MONASH-PRISM fuses a zero-warning native C++20/OpenMP 9-model statistical core (SeasonalNaive, Auto_Theta, Damped_Holt, Auto_ETS, Croston_SBA intermittent demand, Damped_BoxCox, AR_Fourier_Ridge with 52.18-week annual harmonics, SES_Damped_Comb, and MultiSeasonal_4Theta with TSB intermittent shrinkage) plus cross-series Global_LightGBM and Global_CatBoost via strictly inside-train 2-origin (t - h & t - 2h) entropy-regularized simplex priors, 3-fold OOF regime meta-stacking, and multi-quantile (q = 0.1..0.9 + 90% PI) cross-conformal distributions across 12 official NeurIPS 2021 Monash Zenodo .tsf datasets (6,021 series, 24/24 .zip/.tsf SHA-256 pinned, $0.00 cloud spend). Ranks unanimous #1/9 on EVERY aggregate metric: Macro-12 MASE = 1.0825 (Friedman Rank 2.17, p = 1.55e-07), Pooled-6,021 MASE = 1.0734, Macro-12 mSMAPE = 20.78%, Macro-12 9-Quantile WQL/CRPS = 0.1739 (Friedman Rank 2.00, p = 2.29e-07, cutting WQL 35.6% to 48.3% vs every baseline), Cov80 = 73.4%, Cov90 = 86.6%, sweeping 8/8 rivals on pooled MASE (p <= 1.21e-14) and CRPS_MASE (p < 1e-99), with exact 0.00e+00 hostile test-horizon corrupti"
+}

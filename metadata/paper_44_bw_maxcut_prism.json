@@ -1,0 +1,16 @@
+{
+  "paper_number": 44,
+  "paper_id": "paper_44_bw_maxcut_prism",
+  "title": "BW-MAXCUT-PRISM: Clean-Room Native C++20 Riemannian BM-SDP, O(1)-Bucket Breakout Local Search, Spin-Glass Domain-Wall Ejection Chains, and Z2 Memetic Path-Relinking on All 71 Official Stanford Gset Graphs",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_44_bw_maxcut_prism.pdf",
+  "pdf_bytes": 777782,
+  "pdf_sha256": "ae998fb5dae8f97b6e53d5ac5912d2407fa368b41b207f6e3d85f6f6848c11a6",
+  "repository_url": "https://github.com/c1theo/BW-MAXCUT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver (BW-MAXCUT-PRISM) evaluated across all 71 official Stanford Gset Maximum-Cut and Ising Spin-Glass benchmarks (G1..G81, n=800..20,000, 923 exact-verified runs). Achieves #1 lowest Part A mean gap (0.7200% vs BLS 0.9357%, Tabu-1Flip 5.9302%, BM-SDP 5.9317%), unanimous 17W-0T-0L sweep over BLS on giant n>=5,000 graphs (p=1.5259e-05, +75.14 cut), 24W-0T-12L over BLS on signed +-1 Ising spin glasses (p=7.2185e-03), and 19/71 exact published BKS (54/71 within 0.5%, 0.3174% mean gap) in Part B with all 71/71 disk spin certificates verified across 1,009,018 edges with 0 drift. Public repo: https://github.com/c1theo/BW-MAXCUT-PRISM."
+}

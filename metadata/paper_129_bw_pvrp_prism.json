@@ -1,0 +1,16 @@
+{
+  "paper_number": 129,
+  "paper_id": "paper_129_bw_pvrp_prism",
+  "title": "BW-PVRP-PRISM: Pure Clean-Room Native C++20 Cooperative Multi-Day HGS-PVRP, Unified Cross-Day SWAP*, Atomic Pattern-Reassignment, and Split-String Ruin Across ALL 42 Official Cordeau Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_129_bw_pvrp_prism.pdf",
+  "pdf_bytes": 1055366,
+  "pdf_sha256": "5f71c22c29ec138d2d70d58a916496b99079bc4cc1494bff1f6ecad266a2340c",
+  "repository_url": "https://github.com/c1theo/BW-PVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the Periodic Vehicle Routing Problem (PVRP), evaluated across ALL 42/42 official Cordeau / NEO PVRP benchmarks (32 CORDEAU_P p01..p32 + 10 duration-constrained CORDEAU_PR pr01..pr10; 5,009 customers, 9,345 multi-day visits across T=2..10 days, 86 SHA-256 pinned official files) against verbatim Vidal et al. (2012 Operations Research, Table 7) BKS (sum_bks=425,248.11) and official NEO .res (sum_neo=434,538.31). Fusing fixed-slot TxK multi-day representation, granular M1..M8 + bounding-circle SWAP* (M9), Unified Cross-Day Top3 SWAP* (M9b), Atomic Multi-Day Pattern-Reassignment (M10), Atomic Route-Eviction (M11), Cross-Day Pair Pattern Swap (M12), Multi-Frequency Cross-Day 2-Relocate (M13), Straight & Reversed Cross-Day 2-Opt* (M14), True Spatial Vidal PIX + PV-SREX + SplitLF-PV, cooperative PV-SISRs islands, and 144-pair 48-elite endgame recombination, equal-time 1T 4-arm ablations (168 verified certs, 2.0s) achieve a unanimous 3-for-3 paired Wilcoxon sweep (all p <= 2.004e-06). Deep 24T execution (seed=42, 10s/24s/55s) achieves +0"
+}

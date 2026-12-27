@@ -1,0 +1,16 @@
+{
+  "paper_number": 110,
+  "paper_id": "paper_110_bw_mdvrp_prism",
+  "title": "BW-MDVRP-PRISM: Pure Clean-Room Native C++20 Cooperative HGS-MDVRP, Bounding-Circle Cross-Depot SWAP*, and Split-String Ruin Across ALL 33 Official Cordeau MDVRP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_110_bw_mdvrp_prism.pdf",
+  "pdf_bytes": 785856,
+  "pdf_sha256": "173cc092601eff8d8a97290654deb3b04ab4e4501c6cbe6429275f1413c3f109",
+  "repository_url": "https://github.com/c1theo/BW-MDVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the Multi-Depot Vehicle Routing Problem (MDVRP), evaluated across ALL 33/33 official Cordeau / NEO benchmarks (p01..p23 + pr01..pr10, n=48..360 customers, m=2..9 depots, 5,819 total customer visits) against the tightest zero-inflation published bound min(NEO official .res, Vidal et al. 2012 Operations Research BKS; sum=80,032.37 vs NEO sum=80,394.01). Fusing fixed-slot M x K representation, O(1) prefix-cached cross-depot 2-opt*, bounding-circle and dirty-timestamp pruned cross-depot SWAP*, exact depot reassignment/swap, HGS-MDVRP (SplitLF-MD, guaranteed-mixed PIX & MD-SREX, separate adaptive capacity/duration penalties, MD-SISRs ruin-mutation, diversification restarts), and cooperative multi-island Split-String Ruin with basin-polish, equal-time 1T 4-arm ablations (132 verified certs, 2.0s) unanimously sweep all 3 baselines on paired two-sided Wilcoxon (all p <= 1.09e-04). Deep 8T execution (10s/26s) achieves 24/33 (72.73%) exact Vidal (2012) BKS and +0.1390% overall mean gap (+0.0002% median), matching or strictly improving 30/"
+}

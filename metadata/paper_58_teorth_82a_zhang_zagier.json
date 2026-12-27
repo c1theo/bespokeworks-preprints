@@ -1,0 +1,16 @@
+{
+  "paper_number": 58,
+  "paper_id": "paper_58_teorth_82a_zhang_zagier",
+  "title": "Multi-Layer Singularity-Adaptive Poisson-Kernel Signed Measures and Dual Pure-Stdlib Zero-Float Certification for the Essential Minimum of the Zhang-Zagier Height (C_82 >= 124916327/500000000 = 0.249832654)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_58_teorth_82a_zhang_zagier.pdf",
+  "pdf_bytes": 9454,
+  "pdf_sha256": "744f67c1bd4ef9e47e5c759ed40599ea28eded8b2349cce1af191d657c797456",
+  "repository_url": "https://github.com/c1theo/c82a-zhang-zagier-multilayer-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the certified rational lower bound C_82 >= 124916327/500000000 = 0.249832654 on the essential minimum of the Zhang-Zagier height h_Z(alpha) = h(alpha) + h(1 - alpha), improving [Tir2026-82a-lb-v2] (4996653/20000000 = 0.24983265) by +4.0e-9 and closing 80.0% of the remaining gap to the exact 4-polynomial continuous equilibrium limit C_4* = 0.249832655346023... via a 1,166-pole C^infty multi-layer conjugate-symmetric Poisson-kernel signed measure (996 singularity-adaptive shallow poles down to 1 - r = 9.0e-5, 144 deep interior tail-cancellation poles, and a 26-pole Arc 6 bridge). Certified under python3 -B -O -I -S by two algorithmically orthogonal AST-audited 100% pure Python 3 stdlib, zero-float, zero-ast.Div, zero-assert verifiers with zero third-party or python-flint dependencies (V1 128-bit endpoint intervals; V2 144-bit midpoint-radius ball arithmetic without fractions), both replaying unmodified [Tir2026-82a-lb-v2] as a positive control, rejecting 26/26 hostile negative controls, and passing an 85/100-digit mpmath cross-check. Live PR: https://github.com/teorth/optimizationproblems/pull/1536; pinned cert repo: https://github.com/c1theo/c82a-zhang-zagier-multilayer-cer"
+}

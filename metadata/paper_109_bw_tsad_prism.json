@@ -1,0 +1,16 @@
+{
+  "paper_number": 109,
+  "paper_id": "paper_109_bw_tsad_prism",
+  "title": "BW-TSAD-PRISM: Native C++20 Multi-Scale Matrix Profile AB-Join, Bidirectional Autoregressive, and Spectral-Envelope Consensus for Unsupervised Time-Series Anomaly Detection Across All 250 Official UCR Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_109_bw_tsad_prism.pdf",
+  "pdf_bytes": 1231882,
+  "pdf_sha256": "5f56838c8bc8be4342c42926c4fe98a3e49fea30e24a5a30e04dcf55a5e6a443",
+  "repository_url": "https://github.com/c1theo/BW-TSAD-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #109 completing the BespokeWorks Time-Series Quadfecta (LTSF + MTSC + TSER + TSAD): clean-room native C++20/OpenMP + Python unsupervised anomaly detector BW-TSAD-PRISM evaluated strictly without point-adjustment across ALL 250/250 canonical official UCR / HexagonML Time-Series Anomaly Archive benchmarks (19,353,766 total points, $0.00 paid cloud spend). Fuses single-pass strictly causal Left-Join + Train-Prefix AB-Join Z-Normalized and Amplitude-Preserving Matrix Profiles across 5 train-period-adapted geometric scales with variance-floor flatline guard, train-fit regularized Bidirectional AR(8) residual, and Short-Time Spectral-Envelope nearest-neighbor surprise under train-only q99.8/MAD tail standardization. Achieves unanimous #1/8 on every metric: Official Wu-Keogh Hit@1 = 186/250 (74.40%), Strict Inside-Interval Hit@1 = 155/250 (62.00%), Hit@3 = 207/250 (82.80%), Mean AUC-PR = 0.5316, Mean VUS-PR = 0.4794, Friedman Rank = 2.25 (p=2.8e-216), decisively beating MatrixProfile_SingleScale (54.40%, +20.00 pp, McNemar p=1.80e-10, VUS-PR p=5.84e-26), Spectral_Residual (39.60%), AR_Residual (36.00%), IsolationForest_Window (24.00%), Local_ZScore (19.20%), Abl_NoMultiScale (70."
+}

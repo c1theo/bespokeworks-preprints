@@ -1,0 +1,16 @@
+{
+  "paper_number": 10,
+  "paper_id": "paper_10_c50a_quantum_maxcut",
+  "title": "`C_50a` Quantum Max Cut (`>= 78227/125000 = 0.625816`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_10_c50a_quantum_maxcut.pdf",
+  "pdf_bytes": 296034,
+  "pdf_sha256": "e04dccbe2edbe656822ed94e6eccd080176ff9a508c995f8801dcea2933e229a",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 130,
+  "paper_id": "paper_130_bw_uplift_prism",
+  "title": "BW-UPLIFT-PRISM: Cross-Fit Multi-Family Doubly-Robust R-Risk Stacking and Weighted Split-Conformal Counterfactual ITE Control Across Four Official Causal Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_130_bw_uplift_prism.pdf",
+  "pdf_bytes": 858095,
+  "pdf_sha256": "63aa8fe171053b77a860c74ad78c61f80fbddb341c4382a0ad45880764323c4a",
+  "repository_url": "https://github.com/c1theo/BW-UPLIFT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Commercial-safe Heterogeneous Treatment Effect (HTE) and commercial causal uplift architecture BW-UPLIFT-PRISM evaluated across 4 official SHA-256 pinned benchmarks (IHDP-100: 100 realizations / 7,500 test units; Jobs-10: 10 realizations / 6,420 test units; Twins-12k: 11,984 twin pairs 5-fold CV; Hillstrom-64k: 64,000 commercial e-mail RCT customers 5-fold CV; $0.00 paid cloud spend, 0 Colab VMs, ZERO TabPFN v2.5). Combines strictly cross-fitted multi-family nuisance models (CatBoost, LightGBM, XGBoost, Ridge, CUDA TARNet/MLP-PLE), a 10-learner orthogonal CATE library (S/T/X/DR/R_MultiFam, honest Causal_Forest, TARNet_PyTorch, multi-scale RBF_Kernel_T, Ridge_Linear_T, James-Stein orthogonal Constant_ATE), exact Nie-Wager R-Risk convex simplex stacking strictly on inner OOF predictions, and exact Lei & Candes (JRSS-B 2021) covariate-shift weighted split-conformal 90% counterfactual ITE intervals. On IHDP-100, BW_UPLIFT_PRISM is unanimous #1 of 8 on Mean sqrt(PEHE) (1.6583 +/- 0.2780, Median 0.7758) and #1 Mean |eps_ATE| (0.1945), sweeping ALL 7/7 canonical baselines at paired Wilcoxon p <= 2.05e-10 (TARNet 1.8786 84W-16L, T_LGBM 2.6794 95W-5L, DR_LGBM 2.6942 100W-0L, R_LGBM 3.4366 9"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 49,
+  "paper_id": "paper_49_bw_mat_prism",
+  "title": "BW-MAT-PRISM: Strictly Inside-Fold Composition-Only Multi-Paradigm Ensemble on Official LBNL Matbench v0.1",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_49_bw_mat_prism.pdf",
+  "pdf_bytes": 634343,
+  "pdf_sha256": "f5db061ae31d4aec18c81ac0ea71b4bee7e0c72d3c59adab8987b6a209f98274",
+  "repository_url": "https://github.com/c1theo/BW-MAT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Strictly composition-only, zero-leakage multi-paradigm ensemble (BW-MAT-PRISM) evaluated across all 4 official LBNL / Materials Project Matbench v0.1 composition tasks using unmodified matbench.MatbenchBenchmark (zero external DFT lookups, zero crystal structure inputs, zero non-commercial foundation model weights). Achieves Top-4 global leaderboard standing on all 4 tasks in a single blind evaluation run: matbench_expt_is_metal 0.9796 +/- 0.0020 probability ROC-AUC (BA 0.9284, Live #2), matbench_steels 77.7617 +/- 8.5346 MPa MAE (Live #3), matbench_glass 0.9575 +/- 0.0075 probability ROC-AUC (BA 0.8662, Live #3), and matbench_expt_gap 0.3100 +/- 0.0219 eV MAE (Live #4). Official PR: https://github.com/materialsproject/matbench/pull/462. Verification repo: https://github.com/c1theo/BW-MAT-PRISM."
+}

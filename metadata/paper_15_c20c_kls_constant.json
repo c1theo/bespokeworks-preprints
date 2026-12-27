@@ -1,0 +1,16 @@
+{
+  "paper_number": 15,
+  "paper_id": "paper_15_c20c_kls_constant",
+  "title": "Breaking the 5.89 Barrier for the KLS Constant via Rational-Pole Concave Barriers and Exact Rational SOS Bellman Certificates",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_15_c20c_kls_constant.pdf",
+  "pdf_bytes": 300527,
+  "pdf_sha256": "e4156aa3da76fb8c2fa5daa8161b089b0ce91429cfcf15d02fe93db99f9a3146",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Establishes the explicit universal upper bound C_20c <= 5.888669050044 < 588867/100000 = 5.88867* ([Col2026-20c], -0.003343 below [Tir2026-20c-v2] 5.892013*, shattering the 5.89 barrier) and universal isotropic log-concave Poincare constant C_P^iso <= 13.767065778090 (-0.015637 below [Tir2026-20c-v2]) via a J=93,400 polynomial + 5-rational-pole concave barrier on 991 gap-free dyadic intervals, an M=260 weighted Appell generator with N=275 exact rational bivariate SOS quadratic-cap Bellman stages, and a clean-room K=24 Bakry-Ledoux spectral transfer (C_buser <= 2.518795489169). Independently verified by two orthogonal AST-audited zero-float pure-stdlib Python 3 verifiers under -B -O -I -S (bit-exact 12-decimal parity), 80-digit mpmath cross-check, positive-control replay of [Tir2026-20c-v2], and 18/18 rejected hostile negative controls. Live upstream PR: https://github.com/teorth/optimizationproblems/pull/1489. Pinned certificate repository: https://github.com/c1theo/c20c-kls-constant-certificate/tree/22c25dac36e31803e456f83402eaa398565034b7."
+}

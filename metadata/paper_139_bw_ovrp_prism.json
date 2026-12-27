@@ -1,0 +1,16 @@
+{
+  "paper_number": 139,
+  "paper_id": "paper_139_bw_ovrp_prism",
+  "title": "BW-OVRP-PRISM: Pure Clean-Room Native C++20 Cooperative HGS-OVRP, Asymmetric Open-SWAP*, Serpentine Bidirectional SplitLF, and Multi-Island SISRs Across ALL 24 Official Canonical OVRP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_139_bw_ovrp_prism.pdf",
+  "pdf_bytes": 992497,
+  "pdf_sha256": "f934afcf575a4699c5c08fedf500c539dbb1f216d76c56a8bb1f44da54b04435",
+  "repository_url": "https://github.com/c1theo/BW-OVRP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the Open Vehicle Routing Problem (OVRP), evaluated across ALL 24/24 canonical official OVRP benchmarks (Christofides C1..C14 incl. 0.9*D duration-constrained C6..C10, C13, C14; Fisher F11..F12; Li-Golden-Wasil concentric-ring O1..O8, n=50..480, 4,513 customers, 27 SHA-256 pinned official NEO files) against verbatim Vidal et al. (2014 EJOR / CIRRELT-2012-23, Tables 19 & 20; sum_m_BKS=224, sum_BKS=77,194.43, sum_S12=77,337.29). Fusing exact asymmetric open-path algebra (d(last, depot)=0) with O(1) cached-prefix 6-case Open 2-Opt*, deferred bounding-circle Open-SWAP*, Open 3-Opt, Serpentine Giant-Tour + Bidirectional SplitLF, strictly blind parallel fleet-squeeze, cooperative + rotationally-isolated multi-island HGS-OVRP + OVRP-SISRs SA, and 40-elite Route-Pool endgame assembly, equal-time 1T 4-arm ablations (96 verified certs, 3.0s) achieve a unanimous 3-for-3 paired two-sided Wilcoxon sweep (N=24, all p <= 1.144e-05). Deep 24T execution (seed=42, 10s/24s/60s) achieves 24/24 (100.0%) exact minimum fleet m_BKS, 19/24 (79.17%) exact"
+}

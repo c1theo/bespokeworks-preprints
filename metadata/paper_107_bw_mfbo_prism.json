@@ -1,0 +1,16 @@
+{
+  "paper_number": 107,
+  "paper_id": "paper_107_bw_mfbo_prism",
+  "title": "BW-MFBO-PRISM: Affine-Profiled Autoregressive Multi-Fidelity Gaussian Processes with Cost-Scaled Feasible Entropy Search and Trust-Region Refinement Across Six Engineering Design Domains",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_107_bw_mfbo_prism.pdf",
+  "pdf_bytes": 961574,
+  "pdf_sha256": "f5917de652ebdd23f75fc564a1d620cd74f4f6a815ee2e7d765556a19923918f",
+  "repository_url": "https://github.com/c1theo/BW-MFBO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-MFBO-PRISM, a clean-room constrained multi-fidelity Bayesian optimization framework uniting (i) an Affine-Profiled Two-Stage Autoregressive Multi-Fidelity Gaussian Process (AR1-MFGP, exact Cholesky ARD Matern-5/2) with shrinkage correlation estimation that eliminates offset/scale negative transfer, (ii) Feasibility-Weighted Multi-Fidelity Max-Value Entropy Search Per-Unit-Cost (c-MF-MES / Cost, Takeno et al. Eq. 11) with correlation gating and local cEI exploitation, (iii) Constrained Trust-Region Refinement (TuRBO-MF), and (iv) a Calibration-Only Split-Conformal Feasibility Margin. Evaluated across 180 unseen spec-perturbed constrained engineering design tasks (6 coupled physics domains: Airfoil_NACA_Drag_Min, Battery_Pack_Thermal_Design, SpaceTruss_10Bar_WeightMin, Electromagnetic_Actuator_Torque, Photonic_Bragg_Reflector, Microfluidic_HeatExchanger x 30 tasks x 8 solvers = 1,440 runs under strictly equal B_total = 30.0 HF-units, cost(L0)=0.10, cost(L1)=1.00; 387.19s local 6-core CPU, zero cloud spend), BW-MFBO-PRISM ranks #1 of 8 on Macro Mean Normalized Regret (-0.02332) and #1 of 8 on Pooled Median Regret (-0.01455) with 100.0% HF feasible discovery, delivering 1"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 133,
+  "paper_id": "paper_133_bw_cpd_prism",
+  "title": "BW-CPD-PRISM: Native C++20/OpenMP Autocorrelation-Gated Multi-Engine Change-Point Detection and Conformal Boundary Localization Across All 37 Official Alan Turing Institute TCPDBench Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_133_bw_cpd_prism.pdf",
+  "pdf_bytes": 1292099,
+  "pdf_sha256": "88f101b0634a39128cf04b9ea930ab85245e67faaf02d21fddc43cf2c0215168",
+  "repository_url": "https://github.com/c1theo/BW-CPD-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP 5-family autocorrelation-gated change-point detector and split-conformal boundary localizer evaluated across all 37/37 official real-world Alan Turing Institute TCPDBench benchmarks (33 univariate + 4 multivariate). Ranks unanimous #1/12 under strict 37-fold LOSO-CV (All-37 F1 = 0.7419, Covering = 0.6753; Uni-33 0.7245/0.6755; Multi-4 0.8859/0.6739) and #2/12 under Zero-Oracle Default (0.7385/0.6672), beating all 14 published Turing 2020 defaults with 90.4% conformal boundary coverage and 0.00e+00 determinism."
+}

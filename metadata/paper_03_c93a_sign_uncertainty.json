@@ -1,0 +1,16 @@
+{
+  "paper_number": 3,
+  "paper_id": "paper_03_c93a_sign_uncertainty",
+  "title": "`C_93a` Exact Zero-Float Rational Certificate",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 3,
+  "pdf_file": "papers/paper_03_c93a_sign_uncertainty.pdf",
+  "pdf_bytes": 263118,
+  "pdf_sha256": "b2913f9389a2d6187ba6ca00480a72e70c44f6d7a92582322dcb4144fa4bed8c",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

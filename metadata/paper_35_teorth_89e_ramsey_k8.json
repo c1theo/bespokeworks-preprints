@@ -1,0 +1,16 @@
+{
+  "paper_number": 35,
+  "paper_id": "paper_35_teorth_89e_ramsey_k8",
+  "title": "Exact 4,096-Block Fiber-Coupled Upper Bound on the Ramsey Multiplicity Constant of K_8 (C_89e <= 0.630579272482605 * 2^-27)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 1,
+  "pdf_file": "papers/paper_35_teorth_89e_ramsey_k8.pdf",
+  "pdf_bytes": 4783,
+  "pdf_sha256": "358074e27b81f4aa656712607f3b227e279a28be7716d4f4837cd1c5212d61bb",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove an improved computer-assisted upper bound on the Ramsey multiplicity constant of K_8: C_89e <= 0.630579272482605 * 2^-27 (exact 173-digit reduced rational 0.630579272482604799105600960266... * 2^-27), strictly improving [Sha2026-89e] (0.630994008288546 * 2^-27 on 8,192 equal blocks) by -4.14735805941e-4 * 2^-27 (>11,350x Shanahan's split gain and >1,290x open PR #1514's gain) while halving the block count to 4,096 equal blocks. Starting from the 4,096-block Thomason-type base colouring on (u_low, u_3, z_low, h, t) in F_2^3 x F_2 x F_2^3 x F_2 x Even(F_2^5), all cross-fiber pairs (dz_low != 0) remain hard in {0, 1}, and only four in-fiber (dz_low = 0) classes are recoloured with exact rational densities (p0=1763727/5000000, p2=735703/5000000, r0=1197963/10000000, r1=65251/10000000). All 803 red and 425 blue exact integer polynomial coefficients over denominator 2^37 are independently recomputed from scratch under python -B -O -I -S by two algorithmically distinct AST-audited zero-float, zero-assert Python 3 stdlib verifiers (V1 Fraction/edge-space column projection/S_5 bit-block DFS; V2 raw integer arithmetic with no fractions import/vertex-variable [A|I] left-nullspace row"
+}

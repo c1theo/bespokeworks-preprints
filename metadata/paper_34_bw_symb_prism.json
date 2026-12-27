@@ -1,0 +1,16 @@
+{
+  "paper_number": 34,
+  "paper_id": "paper_34_bw_symb_prism",
+  "title": "BW-SYMB-PRISM v2: Achieving 4-of-4 Noise-Level Leadership on UPenn SRBench via Exact Monomial Factor-Chain Separation, Pure-Subspace Elimination, and Instrumental-Variable Rational Regression",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_34_bw_symb_prism.pdf",
+  "pdf_bytes": 954688,
+  "pdf_sha256": "6f2d76e374a758973f88423be537dc4bbe0738a63503db098bc930f2cd2974c5",
+  "repository_url": "https://github.com/c1theo/BW-SYMB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-SYMB-PRISM v2, a strictly data-only, column-permutation-invariant, Apache-2.0 symbolic regression engine combining Exact Log-Space Multiplicative Monomial Factor-Chain Separation, de-collinearized log-manifold power-law discovery, pure-subspace backward stepwise elimination, non-starvable fast compositional unwrapping, and an instrumental-variable plus homogeneous-SVD rational solver with Levenberg-Marquardt polishing and noise-adaptive BIC/MDL constant snapping. Evaluated across all 133 official UPenn SRBench ground-truth equations (119 Feynman physics equations + 14 Strogatz nonlinear ODEs) x 4 official noise regimes x 3 independent random seeds (1,596 core runs + 532 ablations + 798 local ML baselines, 1,845.05s local CPU, $0.00 cloud spend), BW-SYMB-PRISM v2 achieves a 4-of-4 All-Time #1 symbolic recovery sweep on ALL 133 equations: 56.64% +/- 1.74% at noise=0.0 (+2.52 pp over 8.1-hr AIFeynman 54.12% at 1.202s = 24,301.9x faster, with 3/3 seeds individually ahead), 57.89% +/- 1.99% at 0.001 (+25.53 pp, 11,003.3x faster), 44.61% +/- 2.30% at 0.01 (+24.61 pp = 2.23x vs AFP_FE 20.00%, 10,734.0x faster), and 29.82% +/- 1.57% at 0.1 (+13.20 pp = 1.79x vs DSR 16.62%, 25"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 84,
+  "paper_id": "paper_84_bw_surv_prism",
+  "title": "BW-SURV-PRISM v2: Non-Proportional Full-Distribution Clinical Survival Modeling with Tabular Foundation Hazards and Right-Censored Conformal Guarantees",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_84_bw_surv_prism.pdf",
+  "pdf_bytes": 658310,
+  "pdf_sha256": "7e53e80dea7acb0a5780004dc2de737f04a8bc7e2186d3f2e1409a10aec677c2",
+  "repository_url": "https://github.com/c1theo/BW-SURV-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We introduce BW-SURV-PRISM v2, a commercial-safe, full-distribution non-proportional clinical survival modeling architecture evaluated across five canonical public clinical survival cohorts (METABRIC n=1,904, GBSG n=2,232, SUPPORT n=8,873, FLCHAIN complete-case creatinine n=6,524, and WHAS500 n=500; total N=20,033 patients and 10,583 observed events on identical 5-fold event-stratified splits = 25 held-out folds). Fusing four orthogonal permissive survival engines (SplineCox-NPH time-varying discrete-hazard spline-Cox, multi-scale parametric CatBoost-AFT with censored MLE scale estimation, BSD-3-Clause TabICL v2 discrete-time conditional hazard TabICL2-DH, and Apache-2.0 zero-shot SurvivalPFN v0.1; zero TabPFN v2.5 checkpoints) alongside six canonical baselines via strictly nested inside-fold 75/25 proper-scoring-rule convex survival-curve stacking (IPCW-IBS + 0.15 * IPCW-IBLL), BW-SURV-PRISM v2 preserves exact survival monotonicity by construction and wraps curves in Candes, Lei, and Ren (JRSS-B 2023) IPCW split-conformal 90% Lower Prediction Bands (LPBs). BW-SURV-PRISM v2 ranks #1 of 13 models on macro Antolini time-dependent concordance C^td (0.71301), #1 on macro Graf IPCW Inte"
+}

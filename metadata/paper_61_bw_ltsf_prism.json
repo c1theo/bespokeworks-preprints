@@ -1,0 +1,16 @@
+{
+  "paper_number": 61,
+  "paper_id": "paper_61_bw_ltsf_prism",
+  "title": "BW-LTSF-PRISM: Unified Spectral-Ridge, 3-Way Causal Invariance Gating, and Low-Rank Cross-Variate Mixing for Long-Term Multivariate Time-Series Forecasting",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_61_bw_ltsf_prism.pdf",
+  "pdf_bytes": 658421,
+  "pdf_sha256": "6c4bddd9e71b59d04d573fd8c1e943b6fffa3189dcdb222903286e8596e6eadf",
+  "repository_url": "https://github.com/c1theo/BW-LTSF-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #61 presenting BW-LTSF-PRISM, a unified zero-SGD closed-form spectral-ridge architecture for Long-Term Multivariate Time-Series Forecasting (LTSF) evaluated across all 7 canonical benchmarks (ETTh1, ETTh2, ETTm1, ETTm2, Weather, Exchange, ILI; 56 settings spanning strict L=96 [ILI: 36] and extended L=336 [ILI: 104]). Fuses 3-Way Causal Invariance Gating (RevIN+), a Unitarily Complete Real-FFT Sobolev Spectral + Multi-Scale Pyramid + Legendre + Causal EMA Basis retaining k=0 DC, exact FP64 SVD horizon-adaptive spectral-ridge with Empirical-Bayes per-variate specialization (CS) and zero-intercept low-rank cross-variate SVD mixing (CV), plus validation-gated Huber-IRLS polish and James-Stein horizon shrinkage. At strict L=96, BW-LTSF-PRISM achieves 0.3494 MSE / 0.3778 MAE across the 6 long-horizon benchmarks (0.6612 / 0.4677 across all 28 settings), sweeping local PatchMLP (24/28, p=2.18e-4), DLinear (24/28, p=2.74e-4), Ridge (21/28, p=0.0024), SeasonalNaive (24/28), and Persistence (24/28). Against verbatim machine-extracted arXiv L=96 SOTA, it outperforms iTransformer (22/24 MSE, -2.52%), PatchTST (20/24, -2.43%), TimesNet (24/24, -6.34%), DLinear (21/24, -12.17%), Autoform"
+}

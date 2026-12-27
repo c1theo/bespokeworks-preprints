@@ -1,0 +1,16 @@
+{
+  "paper_number": 64,
+  "paper_id": "paper_64_bw_tabzilla_prism",
+  "title": "BW-TABZILLA-PRISM: Commercial-Safe Multi-Family Nested Stacking and Spectral Kernel Fusion on the Official 30-Dataset NeurIPS TabZilla / OpenML-CC18 Benchmark",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_64_bw_tabzilla_prism.pdf",
+  "pdf_bytes": 688364,
+  "pdf_sha256": "752c5f665d3a1e02f0fd9bf12f9bf8525665307928fb84112fd51fd1b35f4af1",
+  "repository_url": "https://github.com/c1theo/BW-TABZILLA-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #64 presenting BW-TABZILLA-PRISM, a 100% commercial-safe tabular classification engine (ZERO TabPFN non-commercial weights) evaluated across 30 canonical official NeurIPS TabZilla Hard and OpenML-CC18 datasets (300 stratified outer folds, 900 nested inner folds, 65,270 rows, 2 to 10 classes, $0.00 paid cloud spend). Fuses 7 commercial-safe model families (TabICL-v2, exact Gram-eigendecomposition closed-form LOO multi-scale RBF+Laplace Spectral Kernel Ridge BW_RFF_KRR, CatBoost, LightGBM, XGBoost, ExtraTrees, and MLP) via strictly fold-local preprocessing, nested inner 3-fold OOF per-family temperature calibration, unbiased convex log-loss simplex stacking, and post-hoc scalar temperature scaling. Ranks #1 overall in Log-Loss (0.2944, Friedman rank 1.40), #1 overall in Accuracy (0.8698, rank 1.82), and #1 overall in ECE (0.0153, rank 1.53; -18.6% vs TabICL-v2, -66.7% vs CatBoost, -70.3% vs EqualBlend), with ROC-AUC 0.9212. Paired Wilcoxon tests confirm dominance over every GBDT, spectral, neural, and equal-weight arm (30W-0T-0L, p=1.86e-09 on Log-Loss vs CatBoost/LightGBM/BW_RFF_KRR/ExtraTrees/MLP) and significant Accuracy gain over TabICL-v2 (+0.0024, 17W-8T-5L, p=0.0186),"
+}

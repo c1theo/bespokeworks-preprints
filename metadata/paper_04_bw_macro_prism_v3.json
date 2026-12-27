@@ -1,0 +1,16 @@
+{
+  "paper_number": 4,
+  "paper_id": "paper_04_bw_macro_prism_v3",
+  "title": "`BW-MACRO-PRISM v3.0`",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 3,
+  "pdf_file": "papers/paper_04_bw_macro_prism_v3.pdf",
+  "pdf_bytes": 248113,
+  "pdf_sha256": "96f0035f54fd0fa0553db333e42c902b2ee93b29d1c3994497be47b0b14dc01a",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

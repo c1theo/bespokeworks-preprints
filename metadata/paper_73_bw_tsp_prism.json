@@ -1,0 +1,16 @@
+{
+  "paper_number": 73,
+  "paper_id": "paper_73_bw_tsp_prism",
+  "title": "BW-TSP-PRISM: Pure C++20 Held-Karp alpha-Nearness, Variable-Depth Lin-Kernighan & Exact GPX2 Partition Crossover Across 50 Official TSPLIB95 Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_73_bw_tsp_prism.pdf",
+  "pdf_bytes": 759819,
+  "pdf_sha256": "f8fe0e07ac64844bed808bd76db2b402f15883fbdac1bea550429f24e13aeb91",
+  "repository_url": "https://github.com/c1theo/BW-TSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external LKH or Concorde libraries, strictly blind CLI with zero OPT inputs) for the Symmetric Traveling Salesman Problem (TSPLIB95), evaluated across 50 canonical official benchmarks (eil51..rl5934, n = 51..5,934, 51,450 cities across EUC_2D, ATT, and GEO norms, SHA-256 pinned with exact Concorde global optima). Fusing exact Held-Karp subgradient 1-tree ascent with O(n log n) LCA Helsgaun alpha-nearness candidate sets and full-graph Prim 1-tree lower-bound certification, Don't-Look-Bits variable-depth sequential Lin-Kernighan (shortest-arc 2-opt, all 4 pure 3-opt, short-arc-guarded k-opt), spatial-targeted localized 4-opt double-bridge ILS, and cooperative OpenMP multi-island exact O(n) GPX2 partition crossover, deep 8-thread BW-TSP-PRISM matches 27/50 (54.0%) exact Concorde global optima (0.0000% median gap, 38/50 <= 0.10%, 0.0688% overall mean gap, 50/50 valid Held-Karp lower bounds at 2.1427% mean dual gap). Equal-time 4-arm 4T ablations (200 verified runs) rank BW-TSP-PRISM #1 overall (0.2654%) and #1 on Giant 2103-5934 (0.6454%) with positive savings against all 3 baselines. All 250/250 persisted .tsp.json certificates pas"
+}

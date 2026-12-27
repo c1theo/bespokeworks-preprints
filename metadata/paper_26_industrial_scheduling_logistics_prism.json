@@ -1,0 +1,16 @@
+{
+  "paper_number": 26,
+  "paper_id": "paper_26_industrial_scheduling_logistics_prism",
+  "title": "BW-OR-PRISM v3: An Eight-Registry Exact-Verified Industrial Scheduling, Network Design, and Logistics Optimization Suite",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 4,
+  "pdf_file": "papers/paper_26_industrial_scheduling_logistics_prism.pdf",
+  "pdf_bytes": 517886,
+  "pdf_sha256": "9a632264d64ccf3386243f7051df84bfd7afe0ed358ea51e8c5f4aa0618d876f",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents BW-OR-PRISM v3, a clean-room suite of eight native C++20 OpenMP combinatorial optimization engines paired with exact integer/LP/MIP/CP-SAT dual closure and independent zero-drift verification across 587 SHA-256-pinned official industrial benchmark instances (6,547 verified runs, 0 drift, 0 bound conflicts, $0.00 cloud spend): BPPLIB 1D Bin Packing (135 instances, 111/135 = 82.22% OPT*, 97/135 = 71.85% proved OPT*, p=9.681e-07 vs MBS'+VNS 0L), OR-Library & UflLib Facility Location (70 instances, 67/70 = 95.71% BKS, 38/70 = 54.29% proved OPT*, +0.184% gap), OR-Library Multi-Dimensional Knapsack (66 instances, 0.781% LP gap, up to 66.2% Balas-Zemel RC-fixing, 16/66 proved OPT*), OR-Library Weighted Set Covering & Italian Railway Crew (68 instances up to 507x63,009, 58/68 = 85.29% BKS, 40/68 = 58.82% proved OPT* incl. rail516=182 and rail582=211, p=9.989e-06 isolating Lagrangian pricing), ZIB SteinLib Steiner Tree (68 instances, 68/68 = 100.0% OPT*, 67/68 = 98.53% proved OPT*, +0.0000% mean gap), SINTEF Li & Lim PDPTW (60 instances 100-600 customers, 32/60 BKS K, 22/24 = 91.7% 100-cust BKS K, 24/60 HiGHS SP wins, p=6.947e-08 isolating GES), Taillard PFSP (60 instances across a"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 29,
+  "paper_id": "paper_29_medmnist_v2_clinical_vision",
+  "title": "`BW-MEDVISION-PRISM` Official *Nature Scientific Data* `MedMNIST v2` 8-Modality Clinical Vision (`0.9521` Mean AUC, `0.8515` ACC)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 3,
+  "pdf_file": "papers/paper_29_medmnist_v2_clinical_vision.pdf",
+  "pdf_bytes": 856535,
+  "pdf_sha256": "98489ac9999b763d243243c395ded78b4a6e6c84c4b8b2cafe69f394fae28441",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

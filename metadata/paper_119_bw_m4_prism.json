@@ -1,0 +1,16 @@
+{
+  "paper_number": 119,
+  "paper_id": "paper_119_bw_m4_prism",
+  "title": "BW-M4-PRISM: Native C++20 Multi-Model Statistical Core, Inside-Train Temporal-Holdout FFORMA Meta-Learning, and Horizon-Specific Split-Conformal 95% Prediction Intervals Across All Six Official Makridakis M4 Frequencies",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_119_bw_m4_prism.pdf",
+  "pdf_bytes": 958777,
+  "pdf_sha256": "d474593d2d8de252566dea4059a522aace7db7788044549028dbb0dd02882c2c",
+  "repository_url": "https://github.com/c1theo/BW-M4-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #119 completing the BespokeWorks Time-Series Pentathlon (LTSF + MTSC + TSER + TSAD + M4). BW-M4-PRISM fuses a zero-warning native C++20/OpenMP 9-model statistical core (including dual 24h+168h hourly and 7d daily MultiSeasonal_4Theta, Auto_ETS, Auto_Theta, Damped_Holt, Damped_BoxCox, AR_Fourier_Ridge, SES_Damped_Comb) with cross-series Global_LightGBM via strictly inside-train t - h 5-fold OOF LightGBM + CatBoost FFORMA meta-learning and horizon-specific split-conformal 95% prediction intervals across all 6 official Makridakis M4 frequencies (4,773 official series, 12/12 official CSVs SHA-256 pinned, $0.00 cloud spend). Ranks unanimous #1/9 on Pooled Official OWA = 0.8228 (Macro-6 OWA = 0.8117, sMAPE = 9.9145%, MASE = 2.0211, exact Naive2 = 1.0000) and unanimous #1/9 on Pooled Official 95% MSIS = 18.11 (94.80% empirical coverage), sweeping 8/8 rivals on both OWA (p <= 1.80e-10) and 95% MSIS (p < 1e-99), with exact 0.00e+00 hostile test-horizon corruption drift and 5/5 clean-shell pytest PASS."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 150,
+  "paper_id": "paper_150_bw_nuclear_prism",
+  "title": "BW-NUCLEAR-PRISM: Conservation-Law Residual Anchoring and One-Sided Conformal Safety Margins Across Six Nuclear Reactor, Radiation Shielding, and Fusion Engineering Disciplines",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_150_bw_nuclear_prism.pdf",
+  "pdf_bytes": 1032233,
+  "pdf_sha256": "569222fd98317f1eae6beb57a2bd69702c6e0d55c6c674d0941e47af54b61a0f",
+  "repository_url": "https://github.com/c1theo/BW-NUCLEAR-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room nuclear fission, radiation shielding, and magnetic-confinement fusion safety surrogate framework BW-NUCLEAR-PRISM (OP-22B, Physical Engineering Pillar #14, Sesquicentennial Milestone Paper #150) uniting (i) low-fidelity analytical nuclear/plasma priors (1-group reflected Bessel buckling, prompt-jump/Nordheim-Fuchs kinetics, uniform-axial single-phase CHF, uncollided point-kernel exponential attenuation, circular cylindrical q_cyl, and constant-property semi-infinite ELM heating), (ii) dimensionless nuclear/plasma invariants and strictly test-blind finite-difference coarse sensitivity gradients, (iii) variance-normalized inside-fold 5-fold OOF Kennedy-O'Hagan log-ratio residual stacking (ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Const-Prior), and (iv) one-sided studentized split-conformal safety calibration strictly on disjoint N_cal=40 per discipline across 4 upper-critical and 2 lower-critical regimes (DNBR_min & Tokamak q_95). All 6/6 live conservation laws verify <= 5.8e-14 (all 1,140 dataset solves <= 2.645e-09). Evaluated on 360 unseen test cases/model x 8 models = 2,880 evals (453.38s local CPU, $0.00 cloud spend), ranks #1/8 in Macro NRMSE (0.0342, sweeping 6/6"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 37,
+  "paper_id": "paper_37_bw_mapf_prism",
+  "title": "BW-MAPF-PRISM: Conflict-Guided Multi-Neighborhood Causal LNS with Exact Small-Group Windowed CBS-SIPP on Official Monash MovingAI MAPF Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 4,
+  "pdf_file": "papers/paper_37_bw_mapf_prism.pdf",
+  "pdf_bytes": 534760,
+  "pdf_sha256": "25ace5a775c2b999ae51914776d3a0f19bea8d7d6f0f7396a0a9707a2a736305",
+  "repository_url": "https://github.com/c1theo/BW-MAPF-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Multi-Agent Path Finding (MAPF) solver fusing hybrid goal-degree-ordered Prioritized SIPP, PIBT+Swap, and LaCAM* initialization with an adaptive four-operator causal LNS bandit, exact stay-at-target Safe-Interval Path Planning (SIPP), and time-budgeted Exact Small-Group Windowed Conflict-Based Search (CBS-SIPP). Benchmarked across all 8 official Monash University MovingAI MAPF topologies (528 independently verified runs up to 1,000 simultaneous agents): achieves 115/120 (95.83%) solved and 1.06477 mean SoC/LB_SoC, cutting congestion delay by +33.70% vs MAPF-LNS Random (71W-31T-13L, p=5.282e-11, 8/8 maps positive), +81.00% vs LaCAM* (p=3.205e-19), and +67.13% vs PIBT+Swap (p=7.760e-18), plus +41.44% delay cut (17W-0T-3L, p=4.826e-04) in 15s 4-thread scale push up to 1,000 agents."
+}

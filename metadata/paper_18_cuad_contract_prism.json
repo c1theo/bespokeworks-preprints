@@ -1,0 +1,16 @@
+{
+  "paper_number": 18,
+  "paper_id": "paper_18_cuad_contract_prism",
+  "title": "`BW-CONTRACT-PRISM` (Official `CUAD v1` Commercial Contract Risk - 3/3 Sweep over `900M DeBERTa-xl`)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 3,
+  "pdf_file": "papers/paper_18_cuad_contract_prism.pdf",
+  "pdf_bytes": 630141,
+  "pdf_sha256": "3af8bb800c5f2d19c4a88ceb9a2c389b75fcbd9d6e1e74de47637c74664bfd4d",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

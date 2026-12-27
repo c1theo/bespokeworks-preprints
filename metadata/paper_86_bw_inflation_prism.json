@@ -1,0 +1,16 @@
+{
+  "paper_number": 86,
+  "paper_id": "paper_86_bw_inflation_prism",
+  "title": "`BW-INFLATION-PRISM`: 30-Year Zero-Leakage G7 and UK Headline CPI Inflation Forecasting, Exact Base-Effect Decomposition, Global-Factor Energy Pass-Through, and Bank-of-England Adaptive Conformal Fan Charts (`1980-2025`, `369` OOS Months)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_86_bw_inflation_prism.pdf",
+  "pdf_bytes": 1311014,
+  "pdf_sha256": "3d9db9bea1af9ff002bbeb02a2b918492bdb60468760963ff2c1dd0418543fc1",
+  "repository_url": "https://github.com/c1theo/BW-INFLATION-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

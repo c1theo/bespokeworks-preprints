@@ -1,0 +1,16 @@
+{
+  "paper_number": 57,
+  "paper_id": "paper_57_bw_mkp_prism",
+  "title": "BW-MKP-PRISM v2: Pure C++20 Exact Simplex LP, Balas-Zemel |rc_j| Core, Cooperative Surrogate GA and Hyperplane TPTEA Across All 270 Official OR-Library MKP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_57_bw_mkp_prism.pdf",
+  "pdf_bytes": 593746,
+  "pdf_sha256": "03250a38bbd2c74807f18ff3ec3344dbd82910af8b5badd0ab8f0d78c3ce2a87",
+  "repository_url": "https://github.com/c1theo/BW-MKP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external LP/MIP libraries, strictly blind CLI, zero BKS inputs) for the 0-1 Multi-Dimensional Knapsack Problem (MKP), evaluated across all 270 official OR-Library Chu-Beasley benchmarks (mknapcb1..mknapcb9). Built-in Bounded-Variable Primal Simplex LP matches mkcbres.txt on 270/270 instances to max abs error 0.000050. Equal-time 0.6s 1T ablations (1,080 runs) sweep all 3 baselines (260W-8T-2L p=1.28e-44 vs Greedy-Utility, 266W-3T-1L p=1.56e-45 vs Tabu No-Core, 220W-32T-18L p=3.91e-38 vs Exact LP Surrogate-Greedy). Flagship BW-MKP-PRISM v2 fuses unnormalized Balas-Zemel |rc_j| core ordering, zero-allocation tightest-slack Cooperative Steady-State Surrogate GA (565.9M generations), and Lai-Hao TPTEA Direct (1,1)-Swap Hyperplane Tabu + (1,2)/(2,1) polish, achieving 0.5395% mean LP gap (32,441,884 profit) across all 270 instances and strictly beating Chu-Beasley (1997) (0.5410%, 32,441,497) by +387 profit (216/270 >= CB97, 62W-154T-54L, p=0.3720; sweeping all 3 hardest m=30 families by +450 profit). All 540/540 pure C++20 certificates pass independent exact integer A x <= b verification (0 violations, 0 drift)."
+}

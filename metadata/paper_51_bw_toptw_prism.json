@@ -1,0 +1,16 @@
+{
+  "paper_number": 51,
+  "paper_id": "paper_51_bw_toptw_prism",
+  "title": "BW-TOPTW-PRISM: Native C++20/OpenMP Exact O(1) Max-Shift Multi-Operator ILS, Corridor Ruin-and-Recreate, and Iterative HiGHS LP-Dual-Guided Set-Packing MIP on 196 Official KU Leuven TOPTW Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 3,
+  "pdf_file": "papers/paper_51_bw_toptw_prism.pdf",
+  "pdf_bytes": 390945,
+  "pdf_sha256": "295319a9ccb2f37b7c2c59b73ba368206f344e60758206f9b8b60158ea808cfd",
+  "repository_url": "https://github.com/c1theo/BW-TOPTW-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Team Orienteering Problem with Time Windows (TOPTW) matheuristic implementing exact KU Leuven TOPTWformat.txt scaled-integer Euclidean truncation (SCALE=10 Solomon, SCALE=100 Cordeau), fusing an Exact O(1) Max-Shift / Time-Window Concatenation Monoid, Multi-Operator ILS (Insert, 1-1/2-1/1-2 Replace, 2-Opt, Swap, Inter-Route Transfer, Shake), Prize-Density Corridor Ruin-and-Recreate, and Iterative HiGHS LP-Dual-Guided Pricing & Exact Set-Packing MIP (A x <= 1, 1^T x <= m). Evaluated strictly blind across all 196 official KU Leuven TOPTW instances (29 Solomon c100/r100/rc100 + 20 Cordeau pr01..pr20, m=1..4; 1,176 verified runs, 196/196 persisted .toptw.json certificates across 490 routes & 7,752 stops with 0 violations and 0 drift): 1.2s 1T ablation crushes Greedy-ProfitRatio 170W-24T-2L (+7,541 pts, p=7.826e-30) and ILS-NoReplace 90W-66T-40L (+836 pts, p=1.323e-04); deep 4.0s 4T push ranks #1 overall with Sum Profit 156,873 (+6,975 pts above KU Leuven results_TOPTW.xls Ref, 195/196 = 99.49% >= Ref, 146/196 strict beats vs 2009 Ref), edging ILS-NoSP 4T by +25 pts (+63 pts at m=4, 49/49 >= Ref; +30 pts on SOLOMON_C100, 3W-33T-0L)."
+}

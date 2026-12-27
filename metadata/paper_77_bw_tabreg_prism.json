@@ -1,0 +1,16 @@
+{
+  "paper_number": 77,
+  "paper_id": "paper_77_bw_tabreg_prism",
+  "title": "BW-TABREG-PRISM: Commercial-Safe Multi-Family Nested Regression Stacking, Exact LOO Spectral Kernel Fusion, Piecewise-Linear Tabular ResNet, and Heteroscedastic Conformalized Quantile Regression on Official OpenML-CTR23",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_77_bw_tabreg_prism.pdf",
+  "pdf_bytes": 744792,
+  "pdf_sha256": "4662cb5eba1c75a2aa90304007fc788c4057ec031d346c31f8ba42f7f1d2029a",
+  "repository_url": "https://github.com/c1theo/BW-TABREG-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #77 presenting BW-TABREG-PRISM, a 100% commercial-safe tabular regression and conformal uncertainty engine (ZERO TabPFN non-commercial weights) evaluated across all 25 official OpenML-CTR23 (Suite 353) real-world regression datasets with N <= 21,000 (137,468 rows, 125 outer folds, 375 nested inner folds, $0.00 paid cloud spend). Fuses inside-fold TargetTransformSelector (Identity vs Signed-Log vs Yeo-Johnson), exact closed-form LOO multi-scale RBF+Laplace RFF and Nystrom Spectral Kernel Ridge (BW_RFF_KRR), Gorishniy Piecewise-Linear-Embedding Tabular ResNet (MLP_PLE), CatBoost, LightGBM, XGBoost, ExtraTrees, and analytic-LOO Ridge via strictly nested inner-OOF non-negative simplex/ridge stacking, paired with Heteroscedastic Conformalized Quantile Regression (CQR) 90% prediction intervals. Ranks #1 overall on every point metric and proper interval score: Mean NRMSE 0.4484 (Friedman rank 1.48), Mean R^2 0.7063 (1.48), Mean NMAE 0.2645 (1.80), sweeping all 7/7 base families plus Abl_EqualBlend on paired two-sided Wilcoxon NRMSE at p <= 1.01e-05 (LightGBM 25W-0T-0L p=5.96e-08; CatBoost 23W-0T-2L p=1.97e-06). Heteroscedastic CQR attains 90.18% coverage and #1 Normalized Winkler"
+}

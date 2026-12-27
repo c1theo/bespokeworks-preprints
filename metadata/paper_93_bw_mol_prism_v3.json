@@ -1,0 +1,16 @@
+{
+  "paper_number": 93,
+  "paper_id": "paper_93_bw_mol_prism_v3",
+  "title": "`BW-MOL-PRISM v3.0`: Commercial-Permissive Multi-Modal 3D Molecular Physics, Quadruple Chemical Language Models, and Zero-Scaffold-Overlap Transfer Across All `22/22` Official Harvard & Stanford `TDC ADMET` Benchmarks (Zero `TabPFN v2.5`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_93_bw_mol_prism_v3.pdf",
+  "pdf_bytes": 939824,
+  "pdf_sha256": "c54ec81bbc108bd4a28a1bdd93e408f3e98ca9cb59c4bde141046aeb914415e3",
+  "repository_url": "https://github.com/c1theo/BW-MOL-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

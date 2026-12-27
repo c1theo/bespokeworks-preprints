@@ -1,0 +1,16 @@
+{
+  "paper_number": 101,
+  "paper_id": "paper_101_bw_jssp_prism",
+  "title": "BW-JSSP-PRISM: Clean-Room Native C++20/OpenMP Disjunctive-Graph Critical-Block Engine, Jackson-Preemptive Lower-Bound Certification, i-TSAB Backjumping, and Cooperative Multi-Island Path-Relinking Across All 128 Official OR-Library Job-Shop Scheduling Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_101_bw_jssp_prism.pdf",
+  "pdf_bytes": 672226,
+  "pdf_sha256": "ff8c540736e0af18314a90f30d3e55e8d216bda416ea2f75d074ad74e6d18cf1",
+  "repository_url": "https://github.com/c1theo/BW-JSSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the classical Job-Shop Scheduling Problem (JSSP) across all 128 canonical official OR-Library benchmarks (ft06/10/20, abz5..9, la01..40, ta01..80; 64,586 total operations). Achieves 0.3686% mean ARPD (0.0000% median), 79/128 (61.72%) exact live 2026 published BKS/optima (including ft10=930 OPT, 38/40 Lawrence, 29/30 giant Taillard ta51..80), 51/128 direct LB_JP OPT* mathematical proofs, 3-for-3 paired one-sided Wilcoxon dominance in 1,024-run equal-time 1T ablations (p <= 1.441e-18), and 128/128 independently verified zero-drift schedule certificates."
+}

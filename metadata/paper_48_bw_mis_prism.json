@@ -1,0 +1,16 @@
+{
+  "paper_number": 48,
+  "paper_id": "paper_48_bw_mis_prism",
+  "title": "BW-MIS-PRISM: Native C++20/OpenMP Exact Graph Kernelization, Nemhauser-Trotter LP Persistence, Dynamic-Weight (1,2)/(2,3)-Swap Local Search, and Exact Konig Separator Recombination on 50 Official MIS/MVC Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 3,
+  "pdf_file": "papers/paper_48_bw_mis_prism.pdf",
+  "pdf_bytes": 470149,
+  "pdf_sha256": "70ac24451cb8d9a5d2587b3a93cebebb4b12e6ca4dfcbfb5b37f4bef5bf47a4c",
+  "repository_url": "https://github.com/c1theo/BW-MIS-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Maximum Independent Set and Minimum Vertex Cover solver fusing Exact Graph Kernelization (Degree-0/1, Simplicial Triangle, Degree-2 Folding, Dominance, Degree-3 Twin, Xiao-Nagamochi Unconfined, and Exact Nemhauser-Trotter LP Persistence via iterative Hopcroft-Karp & Konig MVC), Dynamic-Weight (1,2)/(2,3)-Swap Local Search with O(1) XOR unique-blocker tracking, and Evolutionary Exact Konig Bipartite Recombination. Evaluated strictly blind across 50 SHA-256 pinned official graphs (15 BHOSLIB, 20 DIMACS-2 complements, 8 Chris Walshaw FEM meshes, 7 Stanford SNAP real networks up to 334,863 V / 1,049,866 E; 350 verified runs, 0 conflicts across 8,587,103 edges on 50/50 disk .mis.sol certificates): 2s 1T ablation #1 across all metrics (Sum MIS 583,416, 14/35 BKS, 4 proven-exact kernels) beating Greedy-MinDeg 42W-8T-0L (+1,394, p=1.466e-08) and LS-NoKernel 16W-27T-7L (+620, p=8.557e-03); deep 8s 4T push Sum MIS 583,929 (16/35 BKS, 4 real-world graphs solved to 100.0% exact optimality by kernelization alone: email-Enron, ca-CondMat, ca-AstroPh, crack; 99.48% mean SNAP reduction incl. com-amazon 334,863->72 [99.98%]), Walshaw 6W-2T-0L (+125, p=3.125e-02) vs LS"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 146,
+  "paper_id": "paper_146_bw_vrpb_prism",
+  "title": "BW-VRPB-PRISM: Pure Clean-Room Native C++20 Exact Hungarian Linehaul-Backhaul Coupling, Two-Phase SplitLF-BH, Dual-Phase SWAP*-BH, and Cooperative SISRs-BH Achieving 62/62 (100.00%) Exact Optima on ALL Official Goetschalckx & Jacobs-Blecha Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_146_bw_vrpb_prism.pdf",
+  "pdf_bytes": 946133,
+  "pdf_sha256": "bf3590a1ae272b086420b75fe37516ad796d8c4ac6dc354b79fc9ae86f0bd141",
+  "repository_url": "https://github.com/c1theo/BW-VRPB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the canonical Vehicle Routing Problem with Backhauls (VRPB), completing the BespokeWorks Logistics Octathlon across ALL 62/62 official Goetschalckx & Jacobs-Blecha (1989) benchmarks (A1..N6, n=25..150, 5,055 customers = 3,290 linehaul + 1,765 backhaul, fixed fleet K=3..12, sum_K=427, 125 SHA-256 pinned files with dual-mirror forensic reconciliation of three documented upstream errata) against verbatim published exact optima (Vidal et al. 2014 EJOR Table 6 + Toth & Vigo 1997 / Queiroga et al. 2020 EJOR, sum_OPT=18,015.78). Fusing exact two-phase (L,B) route representation, exact O(K^3) Kuhn-Munkres Hungarian Joint (L-to-B Chain Matching + 4-Way Orientation), exact fixed-K SplitLF-BH DP + SREX-BH + OX-BH, precedence-respecting granular LS (M1..M12 incl. 3-family 2-Opt*, dual-phase SWAP*-BH, 3-route L-ejection chains, phase-aware 3-Opt, whole-B merge), and cooperative multi-island HGS-VRPB + coupled spatial SISRs-BH SA + 48-elite endgame, equal-time 1T 4-arm ablations (248 verified certs, 1.2s) achieve a unanimous 3-for-3 paired tw"
+}

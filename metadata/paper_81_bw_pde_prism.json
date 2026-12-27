@@ -1,0 +1,16 @@
+{
+  "paper_number": 81,
+  "paper_id": "paper_81_bw_pde_prism",
+  "title": "BW-PDE-PRISM: Von Neumann Contractive Spectral Integrating-Factor Splits and Fourier-Sobolev Neural Operators Across Six Canonical Nonlinear PDEs",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_81_bw_pde_prism.pdf",
+  "pdf_bytes": 885368,
+  "pdf_sha256": "7f7bb58c1b12ebc84008d204afd8b1c34071b5824b3db233c02905c103f80287",
+  "repository_url": "https://github.com/c1theo/BW-PDE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-PDE-PRISM, a unified resolution-invariant scientific-ML neural operator uniting a Von Neumann Contractive Spectral Integrating-Factor Propagator Split (|H_lin(k)| <= 1.0 fitted strictly in closed form on training data via forward-normalized FFTs and energy-scaled Tikhonov regularization alpha = 1e-2 max_k E_in(k), guaranteeing L^2-non-expansive autoregressive rollout stability), a 4-layer nonlinear Fourier residual trained under a Multi-Scale Fourier-Sobolev H^1 spectral loss (Rel L^2 + 0.35 Rel H^1), and Training-Gated Exact Conservation Projection. Evaluated across 6 canonical 1D/2D nonlinear PDEs (1D Burgers, 1D Kuramoto-Sivashinsky, 1D Allen-Cahn, 1D Advection-Reaction-Diffusion, 2D Heterogeneous Darcy Flow, 2D Navier-Stokes Vorticity; 3 seeds, 8 methods, 144 trained models, 600 strictly unseen test fields, 2x zero-shot super-resolution 128->256 and 32x32->64x64, and multi-step autoregressive rollout), BW-PDE-PRISM ranks #1 of 8 on all 4/4 macro metrics and all 6/6 PDEs across Base L^2, Sobolev H^1, and 2x Zero-Shot SR: Macro L^2 0.00522 (1.79x lower than Vanilla FNO 0.00932, 3.99x U-Net 0.02082, 36.93x DeepONet 0.19276), Macro H^1 0.01603 (1.88x lower than FNO 0."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 95,
+  "paper_id": "paper_95_bw_cvrp_x_prism",
+  "title": "BW-CVRP-X-PRISM: Cooperative Multi-Island Fusion of Hybrid Genetic Search, Localized String Ruin (FILO), and Adaptive-Penalty Slack Induction on All 100 CVRPLIB Set-X Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_95_bw_cvrp_x_prism.pdf",
+  "pdf_bytes": 1551214,
+  "pdf_sha256": "113b0f12c788c610d009db1e21a354b8d68ebd3e74c21c3d968331ed0997c7c5",
+  "repository_url": "https://github.com/c1theo/BW-CVRP-X-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI with zero BKS inputs) for the Capacitated Vehicle Routing Problem (CVRP), evaluated across ALL 100 official PUC-Rio CVRPLIB Uchoa et al. (2017 EJOR) Set-X benchmarks (X-n101-k25 through X-n1001-k43, 41,222 total customers, sum_bks = 6,310,316). Fusing Vidal (2022) HGS-CVRP (OX/SREX, O(n) monotone-deque Prins Split, banded SplitLF, granular M1-M9, cached triangle-pruned polar-sector SWAP*, elite-protected biased-fitness dual populations), Accorsi & Vigo (2021) FILO localized ruin-recreate-LS, Christiaens & Vanden Berghe (2020) Zero-Copy SISRs + Fleet Minimization, Adaptive-Penalty PC-SISRs, and endgame multi-island SREX + Or-opt(1,2,3) pool recombination, controlled 1T equal-time 4-arm ablations (400 verified .vrp.sol certs, 2.0s) deliver a unanimous 3-for-3 paired Wilcoxon sweep (1.5552% mean gap vs 2.0925% ILS+SWAP* p=1.30e-12, 3.4736% LS-NoSWAP* p=2.07e-18, 5.9674% CW p=1.95e-18). Deep 8T execution (10-35s tiered budget, 19.40s mean) reaches 0.7167% mean gap (0.6793% median, 0.3108% on Small n<=250, 8/100 exact BKS, 74/100 <= 1.00%"
+}

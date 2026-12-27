@@ -1,0 +1,16 @@
+{
+  "paper_number": 98,
+  "paper_id": "paper_98_c102f_tetrahedron_packing",
+  "title": "Self-Balanced-Scale Degree-30 Zero-Float Cohn-Elkies Upper Bound C_102f <= 367393107/1000000000 for Translative Packings of Regular Tetrahedra and Cuboctahedra in R^3",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_98_c102f_tetrahedron_packing.pdf",
+  "pdf_bytes": 12268,
+  "pdf_sha256": "5a3128e9c31b25071cdae9a016c30d16b31395a805d2b53dcfceab2ec54bf51f",
+  "repository_url": "https://github.com/c1theo/c102f-tetrahedron-packing-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the certified exact-rational upper bound C_102f <= 367393107/1000000000 = 0.367393107 for arbitrary unrestricted translative packings of regular tetrahedra in R^3, with exact cuboctahedron corollary delta_T(K_co) = (5/2) C_102f <= 367393107/400000000 = 0.9184827675 (breaking the 0.9185 barrier). Using a primal-dual self-balanced rational-square Gaussian scale alpha = (8/9)^2 = 64/81 and integer Hermite scale beta = 6 at odd half-degree D = 15 (degree 30, 10 B_3-invariant integer-basis SOS Gram blocks totaling 342 rows, 2,344 Chart 1 tensor Bernstein leaves, 1 zero-split Chart 2 simplex leaf with 5,456/5,456 negative coefficients), this improves the degree-34 record [Tir2026-102f] (0.367419733) by -2.6626e-5 (closing 36.58% of the remaining gap to 18/49) at lower degree, and improves Palomar-verified Lean 4 [Hou2026-102f] (0.367565074, also degree 30) by -1.71967e-4 (78.84% of its gap). Certified under python -B -O -I -S by two algorithmically orthogonal AST-audited zero-float, zero-ast.Div, zero-assert pure Python 3 stdlib verifiers (V1 and V2, 0 shared defs outside main, V2 zero fractions import and ignores R_lower via Sylvester-Bareiss leading minors), passing 22/22 host"
+}

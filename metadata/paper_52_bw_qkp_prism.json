@@ -1,0 +1,16 @@
+{
+  "paper_number": 52,
+  "paper_id": "paper_52_bw_qkp_prism",
+  "title": "BW-QKP-PRISM: Clean-Room Native C++20 Caprara-Pisinger-Toth Lagrangian Dual Fixing, O(1)-Gain Breakout Local Search, Memetic Path-Relinking, and Exact RLT-1 Core Polish on All 100 Official Billionnet-Soutif QKP Instances",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_52_bw_qkp_prism.pdf",
+  "pdf_bytes": 640701,
+  "pdf_sha256": "5260223c945545965207aa342f8f88aa974db2c2e2b6eccc84ff81857478eb4b",
+  "repository_url": "https://github.com/c1theo/BW-QKP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP 0-1 Quadratic Knapsack Problem solver (BW-QKP-PRISM) evaluated across all 100 official Billionnet-Soutif (2004) instances (40 n=100, 40 n=200, 20 n=300; 900 exact-verified runs). Ranks #1 overall in Part A equal-time (0.35s 1T) ablations (0.00790% mean gap vs BLS-NoPR 0.00997%, Tabu-1Flip 0.02729% p=8.49e-6, Greedy-Ratio 0.03751% p=4.92e-6), and in Part B achieves 100/100 (0.00000% gap) purely in C++20 matching 40/40 (100.0%) of all official CNAM published exact optima, 2.39% mean CPT dual gap (0 invalid UBs), 8.52% mean variables proved fixed (up to 206/300), and 43/100 certified OPT* with all 100/100 disk certificates independently verified across 886,877 active quadratic pairs with 0 drift. Public repo: https://github.com/c1theo/BW-QKP-PRISM."
+}

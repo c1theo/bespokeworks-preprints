@@ -1,0 +1,16 @@
+{
+  "paper_number": 108,
+  "paper_id": "paper_108_bw_sepsis_prism",
+  "title": "BW-SEPSIS-PRISM: Utility-Aligned Causal Multi-Family ICU Sepsis Early Warning with Cross-Hospital Generalization and Conformal Risk Control",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_108_bw_sepsis_prism.pdf",
+  "pdf_bytes": 875017,
+  "pdf_sha256": "0ba3dabfc27d2addc16b2c664366d9752a2da2559c55936ad6c564f17f4628e4",
+  "repository_url": "https://github.com/c1theo/BW-SEPSIS-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We introduce BW-SEPSIS-PRISM, a strictly causal, leak-free ICU sepsis early-warning architecture evaluated across all 40,336 patients (1,552,210 patient-hours) from two independent US hospital systems in the Official PhysioNet / Computing in Cardiology Challenge 2019 (Hospital A n=20,336, 8.802% sepsis; Hospital B n=20,000, 5.710% sepsis; 20/20 deterministic bit-for-bit SHA-256 spot checks against live physionet.org; 8.105e-15 utility parity against official evaluate_sepsis_score.py). Exploiting the exact linear per-hour marginal utility decomposition U_obs - U_inaction = sum pred[i,t] * delta_u(i,t) where delta_u in [-0.05, +2.0] turns positive 5 hours prior to SepsisLabel onset, BW-SEPSIS-PRISM combines 179 strictly causal ICU kinematic and clinician-ordering (time-since-measurement and lab-burst) features with paired probability and direct marginal-utility regression across four diverse model families (LightGBM, XGBoost, CatBoost, and a strictly causal dilated TCN + unidirectional GRU), strictly inside-fold causal hysteresis decoding, and patient-level split-conformal risk control. Across patient-disjoint 5-fold CV (N=40,336), BW-SEPSIS-PRISM ranks #1 of 9 on Official U_norm (0."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 47,
+  "paper_id": "paper_47_teorth_81a_bruns_constant",
+  "title": "Hypoexponential Survival Sieve Weights and Exact Reciprocal Density for Brun's Constant (C_81a < 415163/200000 = 2.075815)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_47_teorth_81a_bruns_constant.pdf",
+  "pdf_bytes": 9811,
+  "pdf_sha256": "3cc93bbae9dc640eecd1655e9318d88fe53b38bd0b365681f22dce726280b0b4",
+  "repository_url": "https://github.com/c1theo/c81a-brun-hypoexponential-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove an improved upper bound on Brun's constant B_2 = C_81a: C_81a < 415163/200000 = 2.075815 (certified enclosure <= 2.075814702579), establishing the first certified upper bound below 2.076 on the exact same external basis as [Gu2026], [Tir2026-81a], [NW2026-81aU], and [Tir2026-81a-v2] ([OAI26e] zero theorem, [PT2018] C < 1.320324 and B(4e18) <= 1.840518, and Chaffin's corrected block counts to 1e19). This strictly improves [Tir2026-81a-v2] (2.076042*) by more than 2.268e-4 (4.6x larger than v2's step), [NW2026-81aU] by > 2.76e-4, [Tir2026-81a] by > 4.84e-4, and [Gu2026] by > 6.08e-4. Replacing the single-exponential weight exp(-d/z) with the strictly log-concave hypoexponential survival weight W_5(x) = (5*exp(-x) - exp(-5x))/4 = P(E_1 + E_2/5 > x) raises Delta_eff = 2*I_1 - I_2 from log(2) approx 0.6931 to 0.9118 while preserving local character-matrix PSD, Gamma-pole nonpositivity, and 1D log-concavity. Combining W_5 with exact reciprocal density F(v) = (1 + eps*E_v)/(v*(v+eta_0)^2) in P_0, a direct signed z^(-1/2) weight-sum error theorem with a 21-prime split on [11, 97], and exact 1D log-concave layer-cake discrepancy (J_0 = 106/35) yields B_rem <= 1.841588849673, P_0 <="
+}

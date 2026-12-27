@@ -1,0 +1,16 @@
+{
+  "paper_number": 116,
+  "paper_id": "paper_116_c57b_landau_constant",
+  "title": "Decoupled Depth-2 Conditional Multi-Disk Sector Trees and Exact Zero-Float Verification for Landau's Constant: L >= 263/500 = 0.5260",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_116_c57b_landau_constant.pdf",
+  "pdf_bytes": 12294,
+  "pdf_sha256": "fa2b8cd0f38c2a72ece7e3de81f2061368b936a2b46445afadbb9fa237349ca5",
+  "repository_url": "https://github.com/c1theo/c57b-landau-constant-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove the certified exact-rational lower bound C_57b = L >= 263/500 = 0.5260 (rescaled hyperbolic inradius R = 2L >= 263/250 = 1.0520) on Landau's constant for all holomorphic functions f: D -> C normalized by f'(0) = 1, breaking the 0.526 barrier for the first time. This improves the prior best lower bound [Tir2026-57b-v3] (5253/10000 = 0.52530) by +7/10000 = +0.00070 under the exact same three-channel Fourier energy kernel (r = 93/100, M_K = 35, K = 8649/1400000) via four exact sharpenings: decoupled depth-2 conditional multi-disk sector trees requiring zero pairwise exclusion predicates (29 depth-2 leaves across Slabs 1-3), deterministic 6-step pure-integer Voronoi bisection arc cuts (4096-entry cosine LUT), exact feasible b_max box clamping, and a 4x finer angular radial table (NT = 4096, NT_NZ = 1840, DC = 1/1600, 1,257 active rows). The 716,693-byte certificate (13 slabs, 6,585 nodes: 3,286 splits, 3,152 leaves, 147 prunes; 51,477,727 sector-outcome pairs) is independently certified under python -B -O -I -S -W error by two separately engineered, zero-shared-code, AST-audited pure Python 3 stdlib, zero-float, zero-ast.Div, zero-assert verifiers (V1 and V2, exact pair and ro"
+}

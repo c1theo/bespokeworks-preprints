@@ -1,0 +1,16 @@
+{
+  "paper_number": 56,
+  "paper_id": "paper_56_bw_2dpack_prism",
+  "title": "BW-2DPACK-PRISM: Self-Incumbent Capped MaxRects/Skyline Overflow-Energy Descent for 2D Orthogonal Strip and Bin Packing",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_56_bw_2dpack_prism.pdf",
+  "pdf_bytes": 491331,
+  "pdf_sha256": "e4f48b490754da5f4d946194e8a3742e4b09b4adce7d3075d1737bdca3143e4e",
+  "repository_url": "https://github.com/c1theo/BW-2DPACK-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for oriented (OF) 2D Orthogonal Strip Packing (2D-SPP) and 2D Orthogonal Bin Packing (2D-BPP) evaluated strictly blind across 94 official SHA-256 pinned benchmarks (44 2D-SPP: Hopper-Turton C1..C7, Burke-Kendall BKW1..BKW13 up to N=3,152, Bengtsson BENG1..BENG10; 50 2D-BPP: Berkey-Wang Classes 01-06, Martello-Vigo Classes 07-10). Fusing Self-Incumbent Capped Overflow-Energy Descent (cap = best_obj - 1), Simultaneous Multi-Bin Exact MaxRects with localized k-Bin Ejection-Repack, Ceiling-Bounded Skyline-Niche, and Critical-Overflow Ruin-and-Recreate, BW-2DPACK-PRISM sweeps all 3 baselines in controlled 1.5s 1T ablations (46W-48T-0L p=1.62e-09 vs BLF; 13W-80T-1L p=0.0018 vs Skyline-Greedy; 9W-84T-1L p=0.0195 vs Skyline ILS), achieves 0.47% mean gap on 2D-SPP (10/10 Bengtsson at 0.00%, 25/44 exact zero-waste optima) and 6.92% on 2D-BPP at 5.0s, and certifies 52/94 global optima with 188/188 independently verified zero-overlap coordinate certificates across 19,934 placed rectangles and 1,510 bins."
+}

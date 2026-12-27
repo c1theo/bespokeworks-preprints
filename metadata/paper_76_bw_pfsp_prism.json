@@ -1,0 +1,16 @@
+{
+  "paper_number": 76,
+  "paper_id": "paper_76_bw_pfsp_prism",
+  "title": "BW-PFSP-PRISM: Clean-Room Native C++20/OpenMP Exact Critical-Path-Pruned Taillard Acceleration, Variable Block-Insertion, and Surgical Memetic Path-Relinking on All 120 Official Taillard (1993) PFSP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_76_bw_pfsp_prism.pdf",
+  "pdf_bytes": 696687,
+  "pdf_sha256": "4dfbc2d96d5804ea42a90776383c061afdf2e7a138d99641ad1e604b6ee9a3fe",
+  "repository_url": "https://github.com/c1theo/BW-PFSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Permutation Flow Shop Scheduling Problem solver BW-PFSP-PRISM evaluated across all 120 canonical official Taillard (1993) benchmarks (20x5 up to 500x20; 1,080 exact-verified runs, $0.00 paid cloud spend). Achieves 0.2173% overall mean ARPD against strict modern literature BKS (0.0000% median, 61/120 exact modern BKS, -0.0838% vs original 1993 Taillard header UBs) and sweeps all 3/3 equal-time 1T baselines on paired Wilcoxon (vs Ruiz-Stutzle IG-RS 69W-37T-14L p=4.18e-10; Hard-50 43W-1T-6L p=1.60e-09). All 120/120 permutation certificates independently verified across 14,100 jobs and 219,500 DP operations with zero drift."
+}

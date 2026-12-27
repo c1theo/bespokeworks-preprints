@@ -1,0 +1,16 @@
+{
+  "paper_number": 12,
+  "paper_id": "paper_12_c70a_reverse_brunn_minkowski",
+  "title": "`C_70a` Reverse Brunn-Minkowski (`< 6943/4000 = 1.73575*`) & Even Slicing (`< 0.29699*`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_12_c70a_reverse_brunn_minkowski.pdf",
+  "pdf_bytes": 264466,
+  "pdf_sha256": "db4377c9c2153c02bf069c72eda139742985af1b0ffef1b855668534a0bbeda1",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

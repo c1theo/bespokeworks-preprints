@@ -1,0 +1,16 @@
+{
+  "paper_number": 69,
+  "paper_id": "paper_69_bw_gap_prism",
+  "title": "BW-GAP-PRISM: Clean-Room Native C++20/OpenMP Two-Stage Subgradient Lagrangian Dual Certification, Yagiura-Ibaraki-Glover Ejection-Chain SCPO Tabu Search, and Memetic Path-Relinking on All 84 Official OR-Library GAP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_69_bw_gap_prism.pdf",
+  "pdf_bytes": 616609,
+  "pdf_sha256": "4c4c7b414b8d928f7c56e2224ea1da39b32034cfa0d1dfc4a3364beb161b5436",
+  "repository_url": "https://github.com/c1theo/BW-GAP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver (BW-GAP-PRISM) for the Generalized Assignment Problem across all 84 official OR-Library GAP benchmarks (60 Beasley gap1..gap12 MAX + 24 Chu-Beasley gapa..gapd MIN; 756 verified runs). Achieves 60/60 (100.0000%) exact gap1..gap12 optima (38/60 Dual OPT*), 13/24 gapa..gapd BKS (8/24 Dual OPT*, 0.1918% gap), 73/84 BKS / 46/84 Dual OPT* (0.0548% overall gap), and a 3-for-3 statistically significant equal-time 1T Wilcoxon sweep (p <= 9.34e-3; Large-24 p = 1.68e-3), with 84/84 exact integer disk certificates independently verified across 5,670 job assignments (0 violations, 0 drift). Public verification repo: https://github.com/c1theo/BW-GAP-PRISM."
+}

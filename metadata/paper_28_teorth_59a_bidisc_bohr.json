@@ -1,0 +1,16 @@
+{
+  "paper_number": 28,
+  "paper_id": "paper_28_teorth_59a_bidisc_bohr",
+  "title": "Schur-Complement Degree-24 Agler-Herglotz Matrix-Cube Certification for the Bidisc Bohr Radius (K_2 >= 60565055887/200000000000 = 0.302825279435)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_28_teorth_59a_bidisc_bohr.pdf",
+  "pdf_bytes": 224410,
+  "pdf_sha256": "87ac77252e14d48ac9d548ecce687d47f43d564787533668e46d00810a193436",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove an improved computer-assisted lower bound for the Bohr radius K_2 of the unit bidisc: K_2 >= 302825279435/10^12 = 60565055887/200000000000 = 0.302825279435 (+6.400e-11 above [Tir2026-59a-v2] 0.302825279371*, closing 53.34% of the remaining 1.200e-10 gap to the conjectured exact value 0.3028252794909876). Extending the swap-symmetric sparse Agler-Herglotz SDP / matrix-cube framework of [AF2026], [Kir2026], [GuptaC59a2026], and [Tir2026-59a-v2] to degree K = 24 (N = 325 monomials, 323 exact integer PD blocks over 2^64, dyadic weights over 2^84) slashes Newman's discrete-Parseval tail 109x to T_25(r0) <= 1.54935673572e-12. Analytically eliminating all 322 sparse Q_m blocks via the matrix-fractional Schur complement Q_m* = D1(Z_m)^T P_m^{-1} D1(Z_m) collapses the SDP to one 325x325 main LMI M1 > 0 plus compact |R_m| <= 9 blocks P_m > 0, giving truncation bound B = 4611686016290121267/2^62 at r0 = 6056505587/20000000000 (base slack 4.619e-10) and Kirschenman rescaling to s = 0.302825279435 (exact rational slack 4.669e-12). Certified under python3 -B -O -I -S by two zero-shared-code AST-audited zero-float pure-stdlib verifiers (V1 exact Gram-residual Gershgorin DD 5.3s; V2 fract"
+}

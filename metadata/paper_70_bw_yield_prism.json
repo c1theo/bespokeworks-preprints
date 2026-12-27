@@ -1,0 +1,16 @@
+{
+  "paper_number": 70,
+  "paper_id": "paper_70_bw_yield_prism",
+  "title": "`BW-YIELD-PRISM`: 40-Year Zero-Lookahead US Treasury Yield Curve Forecasting, RW-Anchored Macro-Curve Stacking, Cochrane-Piazzesi Bond Return Predictability & Adaptive Conformal Central-Bank Fan Charts (`1985-2025`, `372` OOS Months)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_70_bw_yield_prism.pdf",
+  "pdf_bytes": 1119278,
+  "pdf_sha256": "4f87abd663ac8ae982cc94e0a816f7704957efe9110a241f66847167d97f7b41",
+  "repository_url": "https://github.com/c1theo/BW-YIELD-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

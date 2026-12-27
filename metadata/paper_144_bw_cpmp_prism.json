@@ -1,0 +1,16 @@
+{
+  "paper_number": 144,
+  "paper_id": "paper_144_bw_cpmp_prism",
+  "title": "BW-CPMP-PRISM: Clean-Room Native C++20/OpenMP Ejection-Chain Capacitated Assignment VND, Exact 1-Median Recentering, Split-Screened GVNS, and Cooperative Median-Set Path-Relinking Across All 26 Official OR-Library and Sao Jose dos Campos CPMP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_144_bw_cpmp_prism.pdf",
+  "pdf_bytes": 952732,
+  "pdf_sha256": "fc4e3cd33fc7fc1b603646ea8643e29f826cf5dfbb48d0ea4d31f8698a84ee02",
+  "repository_url": "https://github.com/c1theo/BW-CPMP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the Capacitated p-Median Problem (CPMP) evaluated across all 26 canonical official benchmarks (20 OR-Library pmedcap1 Osman & Christofides 1994 + 6 Sao Jose dos Campos urban GIS SJC1..SJC4b Lorena & Senne 2004). Achieves a perfect 26/26 (100.00%) exact published optima sweep (0.000000% mean/median/max gap; 20/20 pmedcap1 at 0 integer drift; 6/6 SJC1..SJC4b at max float64 drift 4.751e-09), 26/26 independently verified zero-violation .cpmp.json certificates, and unanimous 3-for-3 paired one-sided Wilcoxon dominance in 416-run controlled 1T ablations (p <= 6.515e-05)."
+}

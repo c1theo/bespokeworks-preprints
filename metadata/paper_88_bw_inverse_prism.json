@@ -1,0 +1,16 @@
+{
+  "paper_number": 88,
+  "paper_id": "paper_88_bw_inverse_prism",
+  "title": "BW-INVERSE-PRISM: Multi-Scale Frequency-Time Homotopy, Exact Adjoint Levenberg-Marquardt, and Blind Laplace-Conformal Uncertainty Quantification Across Six Physical Engineering Inverse Domains",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_88_bw_inverse_prism.pdf",
+  "pdf_bytes": 960198,
+  "pdf_sha256": "0bb25e6efc75b0b337b8864b6a0100cf5958bbb91406e2d001927bde0c585182",
+  "repository_url": "https://github.com/c1theo/BW-INVERSE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-INVERSE-PRISM, a zero-oracle physical engineering inverse-problem framework uniting Coarse-to-Fine Multi-Scale Frequency/Time Homotopy Continuation, Exact Adjoint / Implicit-Sensitivity Levenberg-Marquardt with strictly data-only Morozov Tikhonov-Sobolev Regularization, Log-Domain Scale-Invariant Parameterization, and Blind Laplace-Conformal 90% Parameter Uncertainty Intervals calibrated on a strictly disjoint split with zero noise-level oracle. Evaluated across 6 canonical engineering domains (Structural FEM Beam, Nonlinear Heat Transfer PDE, Stiff Chemical Kinetics ODE, 3-DOF Coupled Vibrations, 2D Porous Darcy Permeability, and Nonlinear RLC Circuit; 3 sensor noise levels {0.001, 0.01, 0.05} x 20 unseen instances = 360 tasks/method, 2,880 verified solves, 726.39s local 6-core CPU, zero cloud spend), BW-INVERSE-PRISM ranks #1 of 8 on Macro Relative Parameter Error (0.09955), Pooled Median (0.03920), and Macro Fit RMSE (0.01577), sweeping all 5/5 canonical baselines (MultiStart_TR 0.25098, Neural_Inverse_MLP 0.18374, Diff_Evolution 0.25844, LBFGSB 0.56160, Nelder_Mead 0.62518) and Abl_NoHomotopy (0.27871) at paired 360-task Wilcoxon p <= 9.81e-06 (48.5x better than M"
+}

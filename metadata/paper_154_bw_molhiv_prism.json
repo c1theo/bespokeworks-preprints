@@ -1,0 +1,16 @@
+{
+  "paper_number": 154,
+  "paper_id": "paper_154_bw_molhiv_prism",
+  "title": "BW-MOLHIV-PRISM: Five-Paradigm Scaffold-Generalizing Molecular Screening with Mondrian Conformal Guarantees on Official Stanford OGB ogbg-molhiv",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_154_bw_molhiv_prism.pdf",
+  "pdf_bytes": 1116927,
+  "pdf_sha256": "8c9d401d324386e72536d7eea9974eeb4d52bbaa431cc2325adda2d8511a56c3",
+  "repository_url": "https://github.com/c1theo/BW-MOLHIV-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Strictly zero-leakage five-paradigm commercial-permissive molecular screening benchmark on official Stanford OGB ogbg-molhiv (41,127 molecules, Bemis-Murcko scaffold split, 10 independent seeds, unmodified Evaluator('ogbg-molhiv')). BW-MOLHIV-PRISM ranks #1 of 13 local models & ablations at 0.8015 +/- 0.0073 Test ROC-AUC (Ens10 0.8047), beating published OGB GCN, GCN+VN, GIN, GIN+VN, PNA, and DGN, with EF@1% = 19.29x, Mondrian alpha=0.10 active recall 91.54% (27.52% inactive library eliminated), 0.000000e+00 hostile test-label corruption drift, and 6/6 OP-16 pytest PASS."
+}

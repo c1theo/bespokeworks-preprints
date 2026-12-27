@@ -1,0 +1,16 @@
+{
+  "paper_number": 89,
+  "paper_id": "paper_89_bw_clique_prism",
+  "title": "BW-CLIQUE-PRISM: Clean-Room Native C++20/OpenMP Bitset-Parallel Exact BBMC, O(1) miss_xor Lookahead, and 3-Phase Pullan PLS Across All 80 Official Second DIMACS Maximum Clique Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_89_bw_clique_prism.pdf",
+  "pdf_bytes": 740129,
+  "pdf_sha256": "919882c14f88a5f18c984a78d6b0ac426c64f97eaa24910ebc0c8162a565b8d2",
+  "repository_url": "https://github.com/c1theo/BW-CLIQUE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #89: Clean-room native C++20/OpenMP Maximum Clique solver BW-CLIQUE-PRISM evaluated across all 80 canonical official Second DIMACS graphs (50,864 vertices, 25,065,565 edges across 12 families, $0.00 paid cloud spend). Matches 77/80 (96.25%) exact published DIMACS BKS/optima (0.0528% mean gap, 0.0000% median), directly proves 31/80 (38.75%) mathematical BBMC OPT* certificates (including san1000=15 OPT* in 0.45s), sweeps 10/12 families at 100.0% (including all 12/12 brock, 15/15 p_hat, 11/11 san, keller6=59, C1000.9=68, C4000.5=18), and sweeps all 3/3 equal-time 1T baselines on paired Wilcoxon (p <= 3.91e-03). All 80/80 clique certificates independently verified with zero drift."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 135,
+  "paper_id": "paper_135_bw_struct_prism",
+  "title": "BW-STRUCT-PRISM: Physics-Equilibrium Residual Anchoring and One-Sided Conformal Safety-Factor Calibration for Coupled Multiphysics Structural and Aerodynamic Surrogates",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_135_bw_struct_prism.pdf",
+  "pdf_bytes": 1158486,
+  "pdf_sha256": "58caa8a4b5e6b416cd676065714dfaba099062db3e4ff70e35b117b8fac36ecc",
+  "repository_url": "https://github.com/c1theo/BW-STRUCT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room multiphysics structural, thermal, modal, buckling, and viscous aerodynamic surrogate framework BW-STRUCT-PRISM (OP-22B, Physical Engineering Decathlon Pillar #10) uniting (i) coarse-mesh physics-equilibrium log-ratio residual anchoring, (ii) dimensionless Buckingham-Pi invariant lifting and strictly test-blind coarse logarithmic sensitivity gradients, (iii) domain-agnostic entity-blocked 5-fold OOF Kennedy-O'Hagan residual stacking (zero-mean ARD-GPR, Iso-GPR, LightGBM, CatBoost, Ridge, Richardson mesh-refinement prior), and (iv) one-sided studentized split-conformal engineering safety-factor calibration with a symmetrized-floor epistemic safeguard strictly on disjoint N_cal=40 per discipline. Verified <0.16% on all 3 official UK NAFEMS references (LE1 0.153%, T4 0.154%, FV32 0.013%) and evaluated on 360 unseen test geometries across 6 disciplines (2,880 evals, 173.67s local CPU, $0.00 cloud spend), including 30 authentic SHA-256 pinned UIUC Airfoil Database .dat geometries partitioned with strictly zero airfoil-family overlap (train: AG/Eppler/Goettingen/MH; cal: Clark/HQ/Wortmann; test: NACA/Selig/RAF). Ranks #1/8 in Macro NRMSE (0.1410, -41.1% vs Abl_NoPhysicsAnchor 0"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 72,
+  "paper_id": "paper_72_bw_steiner_prism",
+  "title": "BW-STEINER-PRISM: Clean-Room Native C++20/OpenMP Exact Presolve Reductions, Lazy-Heap Wong Directed Dual-Ascent Certification, Dual-Backbone Voronoi Local Search, and Union-Graph Memetic Recombination on All 98 Official ZIB SteinLib Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_72_bw_steiner_prism.pdf",
+  "pdf_bytes": 578162,
+  "pdf_sha256": "0d57f615e926c47539fe5f0d4b3d87c43defc57991c8eac80a15054556ec07a7",
+  "repository_url": "https://github.com/c1theo/BW-STEINER-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Steiner Tree Problem in Graphs solver (BW-STEINER-PRISM) evaluated across all 98 canonical official ZIB SteinLib benchmarks (B 18, C 20, D 20, E 20, I080 20; up to 2,500 nodes and 62,500 edges; 882 verified runs). Matches 75/98 (76.53%) exact ZIB global optima (B 18/18, I080 20/20, C 17/20, D 12/20, E 8/20), certifies 45/98 (45.92%) Wong Dual OPT*, achieves 0.1887% mean gap, and sweeps all 3 equal-time 1T baselines on paired two-sided Wilcoxon (p <= 1.84e-2), with all 98/98 exact disk certificates verified across 15,516 terminals and 22,107 edges (0 drift). Public verification repo: https://github.com/c1theo/BW-STEINER-PRISM."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 43,
+  "paper_id": "paper_43_bw_color_prism",
+  "title": "BW-COLOR-PRISM: Native C++20/OpenMP Hybrid Evolutionary GPX2, Exact Kempe-Chain Swaps, and Dynamic-Frequency TabuCol on 45 Official DIMACS Graph Coloring Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 3,
+  "pdf_file": "papers/paper_43_bw_color_prism.pdf",
+  "pdf_bytes": 522959,
+  "pdf_sha256": "edfd2d8e1b9ab6ac98409b8d4f9f333a3421cd28d59be41a04774034f61fd189",
+  "repository_url": "https://github.com/c1theo/BW-COLOR-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Vertex Graph Coloring solver fusing Brelaz DSATUR, Leighton RLF, Stochastic Conflict-Degree MIS Peeling (1-2 swaps), HEAD-style dual-parent GPX2 crossover, exact zero-degradation Kempe-Chain bipartite swaps, and cache-pruned O(deg) dynamic-frequency Adaptive TabuCol with cooperative OpenMP island descent. Evaluated strictly blind across 45 SHA-256 pinned official DIMACS .col graphs (270 verified runs, 0 monochromatic edges across 4,210,560 edges on 45/45 persisted .col.sol certificates): 5s 1T ablation Sum-K=2,462 (+211, 19/45 BKS) beating TabuCol 14W-28T-3L (-20 cols, p=1.656e-02), RLF 36W-9T-0L (-231, p=1.538e-07), DSATUR 36W-9T-0L (-342, p=1.598e-07); deep 4T push Sum-K=2,435 (+184, 20/45 BKS incl. 18 OPT*, flat300_26_0=26, le450_15c/d=15, r1000.1c=98) beating TabuCol 4T 13W-30T-2L (-19 cols, p=4.539e-03)."
+}

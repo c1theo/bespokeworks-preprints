@@ -1,0 +1,16 @@
+{
+  "paper_number": 55,
+  "paper_id": "paper_55_bw_asset_prism",
+  "title": "`BW-ASSET-PRISM`: 46-Year Zero-Lookahead Institutional Asset Allocation, Nonlinear Eigenvalue Covariance Cleaning, Turnover-Penalized Factor Tilts & Conformal Drawdown Protection on Official Kenneth French Data Library (`1963-2025`, `4` Universes)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_55_bw_asset_prism.pdf",
+  "pdf_bytes": 1435112,
+  "pdf_sha256": "eed2a80e7c8fe162a80094c6b4fa8b9ff956e6b68bd3689e57930aed7a933309",
+  "repository_url": "https://github.com/c1theo/BW-ASSET-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

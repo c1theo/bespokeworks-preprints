@@ -1,0 +1,16 @@
+{
+  "paper_number": 62,
+  "paper_id": "paper_62_bw_actuary_prism",
+  "title": "`BW-ACTUARY-PRISM`: Exposure-Offset Poisson/Gamma/Tweedie Actuarial Ensembling, Exact Bonus-Malus Monotonicity, Portfolio Balance Autocalibration & Solvency II Conformal Claims-Reserve Adequacy on `freMTPL2` (`678,013` Policies)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_62_bw_actuary_prism.pdf",
+  "pdf_bytes": 995192,
+  "pdf_sha256": "e5a30e5759ca2fca23cc3dc5f8d72ff7feeea763d9ffae732146aaa37df88782",
+  "repository_url": "https://github.com/c1theo/BW-ACTUARY-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

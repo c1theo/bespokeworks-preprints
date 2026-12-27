@@ -1,0 +1,16 @@
+{
+  "paper_number": 79,
+  "paper_id": "paper_79_bw_fx_prism",
+  "title": "`BW-FX-PRISM`: 35-Year Zero-Leakage G10 Foreign Exchange Carry, Volatility-Managed Allocation, Meese-Rogoff Spot Forecasting & Adaptive Conformal FX Hedging Bands (`1990-2025`, `324` OOS Months)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_79_bw_fx_prism.pdf",
+  "pdf_bytes": 1931347,
+  "pdf_sha256": "c932536159fc29841ad4b98b6b9f8d31b4055d72481dd1fd9eaaaf6fb24925f4",
+  "repository_url": "https://github.com/c1theo/BW-FX-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

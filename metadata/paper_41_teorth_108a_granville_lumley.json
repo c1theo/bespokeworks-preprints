@@ -1,0 +1,16 @@
+{
+  "paper_number": 41,
+  "paper_id": "paper_41_teorth_108a_granville_lumley",
+  "title": "Breaking the Single-Anchor Barrier for the Granville-Lumley Constant c_+ via Two-Anchor Disjoint-CRT Averaging (C_108a >= 108197291841/10^11)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_41_teorth_108a_granville_lumley.pdf",
+  "pdf_bytes": 6621,
+  "pdf_sha256": "0c408098a702417f7df91ba2fe415d066928e6e41fd453859e14ca018aab6e2d",
+  "repository_url": "https://github.com/c1theo/c108a-granville-lumley-certificate",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We prove an unconditional improved lower bound on the Granville-Lumley constant c_+ = sigma^+(2): C_108a >= 108197291841/10^11 = 1.08197291841 (exact value 1.08197291841162983730...), strictly exceeding Hojka's prior published bound G(2, 0.402) = 1.081972236079... by +6.8233e-7 and breaking the entire single-anchor supremum sup_theta G(2, theta) = 1.081972265403... < 1.081972266 by +6.5300e-7. Partitioning primes <= p into pairwise disjoint blocks P_0 = (p^theta1, p], P_1 = (0, p^theta2], and P_free = (p^theta2, p^theta1] with 0 < theta2 < theta1 < 1, imposing X = 0 mod M_0 and X = -h mod M_1, and averaging over r mod M_free and macroscopic shifts h in {1,...,floor(delta*p^2)} proves liminf M_N(p^2)/mu_N(p^2) >= G(2, theta1) * e^gamma * omega(2/theta2) via uniform Buchstab rough-number asymptotics, Dickman smooth-number asymptotics with the prime number theorem, and Mertens' product theorem. Evaluated at theta1 = 40211/100000 and theta2 = 100/289 (2/theta2 = 289/50 = 5.78), the bound is certified under python -B -O -I -S by two algorithmically distinct AST-audited zero-float pure-stdlib verifiers (V1 exact Fraction left-endpoint Taylor models, width 6.00e-31; V2 160-bit fixed-point"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 123,
+  "paper_id": "paper_123_c50a_quantum_maxcut_v2",
+  "title": "Ten-Shell Degree-3 Axisymmetric 3D Gaussian Multi-Frame Commuting-Circuit Lower Bound C_50a >= 156507/250000 = 0.626028 for Quantum Max Cut",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_123_c50a_quantum_maxcut_v2.pdf",
+  "pdf_bytes": 451431,
+  "pdf_sha256": "46998017501ebb57ba9133f926eb3da87a6202de07fda4e66d7b09d79466db44",
+  "repository_url": "https://github.com/c1theo/c50a-quantum-maxcut-certificate-v2",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Certified exact-rational lower bound C_50a >= 156507/250000 = 0.626028 (+2.8e-5 above 313/500 = 0.626) for the polynomial-time approximation ratio of Quantum Max Cut using only the standard Level-2 Quantum Lasserre SDP relaxation, two 10-shell degree-3 Bernstein-positive axisymmetric 3D Gaussian maps plus 1sh_92, and five exact Pythagorean tangent frames, independently verified by two algorithmically orthogonal zero-float pure Python 3 stdlib verifiers across 14,016 gap-free rational leaves, 20/20 hostile negative controls, and an 80-digit mpmath cross-check."
+}

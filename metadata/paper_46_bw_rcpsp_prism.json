@@ -1,0 +1,16 @@
+{
+  "paper_number": 46,
+  "paper_id": "paper_46_bw_rcpsp_prism",
+  "title": "BW-RCPSP-PRISM: Clean-Room Native C++20 Forward-Backward Justification, Peak-Resource-Density Memetic Crossover, Critical-Chain LNS, and Warm-Started CP-SAT on 180 Official Kolisch-Sprecher PSPLIB J60 & J120 Instances",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_46_bw_rcpsp_prism.pdf",
+  "pdf_bytes": 719757,
+  "pdf_sha256": "4fd5a3679442749a5d203a77d971258c3677600c3c739f7c4e4ae1e8ee7e8721",
+  "repository_url": "https://github.com/c1theo/BW-RCPSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP Resource-Constrained Project Scheduling (RCPSP) solver (BW-RCPSP-PRISM) evaluated across 180 official Kolisch-Sprecher PSPLIB instances (60 J60 + 120 J120, 1,620 exact-verified runs). Achieves zero losses across all 180 instance means in equal-time (0.60s 1T) 4-arm ablations (2.4162% mean gap vs Memetic-NoFBI 5.0087% 106W-74T-0L p=3.8904e-19, Parallel-MTS 5.9462% 137W-43T-0L p=2.9943e-24, Serial-LFT 6.6906% 108W-72T-0L p=1.8406e-19), and in Part B deep 8T + warm-started CP-SAT polish reaches 1.4585% Pure C++20 / 1.3932% Hybrid mean gap, 108/180 exact BKS matches, and 104/180 globally optimal OPT* certifications with all 180/180 disk schedule certificates independently verified across 32,911 precedence edges and 79,260 resource slots with 0 drift. Public repo: https://github.com/c1theo/BW-RCPSP-PRISM."
+}

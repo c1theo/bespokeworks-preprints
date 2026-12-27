@@ -1,0 +1,16 @@
+{
+  "paper_number": 104,
+  "paper_id": "paper_104_bw_pdptw_prism",
+  "title": "BW-PDPTW-PRISM: Exact O(1) Paired Time-Warp and Peak-Load Algebra, Dual-Engine Fleet Minimization, and Cooperative ALNS-SISRs Across All 116 Official Li & Lim PDPTW Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_104_bw_pdptw_prism.pdf",
+  "pdf_bytes": 1136645,
+  "pdf_sha256": "9149191e5556353ff4dfe4a2548ac6c498d7df9ed551da25f7811c79d5652e74",
+  "repository_url": "https://github.com/c1theo/BW-PDPTW-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the hierarchical hard-precedence Pickup and Delivery Problem with Time Windows (PDPTW), evaluated across ALL 116 official SINTEF TOP Li & Lim (2001) benchmarks (56 100-customer + 60 200-customer instances, 18,178 paired nodes / 9,089 requests, sum_BKS_NV=1,002, sum_BKS_TD=241,779.66). Fusing exact O(1) paired time-warp & dynamic peak-load subsequence algebra (PDSeq), strictly-feasible PairedLS, Phase 1 Dual-Engine Fleet Minimization (Nagata-Braysy 1/2-request ejection pools + Christiaens-Vanden Berghe absence-counter SISRs-PD), and Phase 2 cooperative OpenMP ALNS-PDPTW (5 adaptive destroy x 4 cached Regret-k/Greedy paired repair) + multi-scale SISRs-PD + endgame SREX-PD elite recombination, controlled 1T equal-time 4-arm ablations (464 verified certs, 2.0s) hit 73/116 exact NV and unanimously sweep all 3 baselines on paired two-sided Wilcoxon (all p <= 1.31e-03). Deep 8T execution (10s Li-Lim 100 / 20s Li-Lim 200) achieves a perfect 56/56 (100.00%) exact NV sweep and 55/56 (98.21%) exact (NV, TD) BKS on Li-Lim 100 (+0.0065% mean"
+}

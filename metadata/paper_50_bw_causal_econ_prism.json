@@ -1,0 +1,16 @@
+{
+  "paper_number": 50,
+  "paper_id": "paper_50_bw_causal_econ_prism",
+  "title": "`BW-CAUSAL-ECON-PRISM`: Orthogonal Cross-Fitted R-Risk Stacking, Propensity-Weighted Conformal ITE Intervals & Sensitivity Bounds for Policy Econometrics (`4` Official Suites, `28` Files)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_50_bw_causal_econ_prism.pdf",
+  "pdf_bytes": 825829,
+  "pdf_sha256": "c9c382ecc0f2a88306096d8395310b43e68bd39e21629e68d01485340dfb5284",
+  "repository_url": "https://github.com/c1theo/BW-CAUSAL-ECON-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

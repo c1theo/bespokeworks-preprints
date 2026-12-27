@@ -1,0 +1,16 @@
+{
+  "paper_number": 24,
+  "paper_id": "paper_24_tatqa_finance_prism",
+  "title": "`BW-TATQA-PRISM` (Official NUS/ACL `TAT-QA` Hybrid Financial QA - Beats `355M TagOp` & `FinMath`)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_24_tatqa_finance_prism.pdf",
+  "pdf_bytes": 587826,
+  "pdf_sha256": "28fd94190e4cde2225242f09a7b86cab0c2efc13b49edcbfbb21c52a5ab1c042",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

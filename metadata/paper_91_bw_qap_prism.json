@@ -1,0 +1,16 @@
+{
+  "paper_number": 91,
+  "paper_id": "paper_91_bw_qap_prism",
+  "title": "BW-QAP-PRISM: Clean-Room Native C++20/OpenMP Vectorized Exact Taillard Incremental Delta, Gilmore-Lawler Certification, and Cooperative Breakout Memetic Search Across All 134 Official QAPLIB Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_91_bw_qap_prism.pdf",
+  "pdf_bytes": 679262,
+  "pdf_sha256": "131b9b9700589b86caedccdd0550ba3016c9869b31955352a97535073eaf91d5",
+  "repository_url": "https://github.com/c1theo/BW-QAP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #91: Clean-room native C++20/OpenMP Quadratic Assignment Problem solver BW-QAP-PRISM evaluated across all 134 canonical official QAPLIB benchmarks spanning all 15 classical families (n=10..256, total_n=5,453, $0.00 paid cloud spend). Matches 116/134 (86.57%) exact published QAPLIB BKS/optima with 0.04339% overall mean gap (0.00000% median, 0.88730% max), directly certifies 10/134 mathematical Gilmore-Lawler GLB OPT* proofs, sweeps 10/15 families at 100.0%, and sweeps all 3/3 equal-time 1T baselines on paired Wilcoxon (p <= 1.62e-05). All 134/134 permutation certificates independently verified via arbitrary-precision integer evaluation with zero drift."
+}

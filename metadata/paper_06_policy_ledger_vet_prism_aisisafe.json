@@ -1,0 +1,16 @@
+{
+  "paper_number": 6,
+  "paper_id": "paper_06_policy_ledger_vet_prism_aisisafe",
+  "title": "`BW-PolicyLedger` & `BW-VET-PRISM v4.0` Safeguards",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_06_policy_ledger_vet_prism_aisisafe.pdf",
+  "pdf_bytes": 279946,
+  "pdf_sha256": "f7c9b7ab782a95739855857a4ad2676364484fda66a854065deefbe48d9a20ad",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 33,
+  "paper_id": "paper_33_bw_or_frontier",
+  "title": "BW-OR-FRONTIER: Spectral-Guided Block-Move Quadratic Assignment, Carlier-Guided Critical-Block Job-Shop Scheduling, and Squeeze-Enhanced Pickup-and-Delivery Optimization in Native C++20",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_33_bw_or_frontier.pdf",
+  "pdf_bytes": 475208,
+  "pdf_sha256": "34a0be936e1cfa662725b489bdb6b3c461c5db5efa4a6204829e82dd943bf943",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents BW-OR-FRONTIER, a clean-room suite of three native C++20 OpenMP combinatorial optimization engines verified with zero drift across 185 SHA-256-pinned official Operations Research benchmark instances (2,400 controlled 1-thread ablation runs + 164 persisted Part B disk certificates, 11/11 pytest OP-16 gates PASS, $0.00 cloud spend): (1) Official QAPLIB (40 instances, n=19..150): Exact 64-bit Taillard incremental delta + Exact O(1) disjoint 4-opt block-move + Deflated Power-Iteration Spectral Umeyama alignment + Exact Quadratic-Bound m<=9 Branch-and-Bound cluster optimizer + Spectral-DPX/PR, achieving #1 lowest 1T mean gap 0.6379% (p=3.235e-05 vs MultiStart-2Opt; honest p=0.2762 vs RoTS and p=0.6987 vs pure BLS) and 22/40 overall BKS (10/19 hard Part B giants including ste36a/b/c, sko64/72/90/100b/100c, wil100, lipa90a; 0.1418% mean best gap; 0 historical WR beats claimed). (2) Official OR-Library and Taillard (1993) JSSP (85 unique instances = Canonical-50 + complete ta31..ta80): O(L) Taillard-LB N7 Tabu + i-TSAB back-jump stack + stagnation-triggered single-machine Carlier bottleneck re-optimizer + Critical-Block Ejection Chains + diversity-guarded 24T global elite migratio"
+}

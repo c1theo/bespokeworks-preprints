@@ -1,0 +1,16 @@
+{
+  "paper_number": 17,
+  "paper_id": "paper_17_c10c_spencer_discrepancy",
+  "title": "An Improved Certified Upper Bound C_10c <= 269666009/100000000 = 2.69666009* for Spencer's Discrepancy Constant via Direct Legendre-Score Antitone Transfer",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_17_c10c_spencer_discrepancy.pdf",
+  "pdf_bytes": 202034,
+  "pdf_sha256": "9d65c43d775c7c44d4d44c26f42a43d09bffb2dee56acf9d2c9c5963f5cb80de",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Exact rational upper bound C_10c <= 269666009/100000000 = 2.69666009* for Spencer's discrepancy constant (six standard deviations suffice), holding for all n >= 1 and strictly improving [Smi2026-10cB] (2.69668845*) by -2.836e-5 while inheriting evnsnclr/spencer-10c-p22 @ 492897c1 unmodified. Uses direct Legendre-score antitone transfer on m.Y(e,t) across 17 contiguous e-bands covering [-17/200, 17/200] plus an unclamped degree-10 exponential tail at T = 5474937009/10^9. Verified by dual zero-shared-code AST-audited zero-float Python 3 stdlib verifiers under -B -O -I -S (V1 Bernstein 359 leaves; V2 zero-fractions Ruffini Mobius-Descartes + convexity chord 264 leaves), 80-digit mpmath cross-check, positive-control replay, and 18/18 negative controls."
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 42,
+  "paper_id": "paper_42_bw_prot_prism",
+  "title": "`BW-PROT-PRISM`: Multi-Scale Permissive Evolutionary Residualization & Regime-Matched Stacking on Official Harvard/Oxford `ProteinGym v1.3` (`20` DMS Assays, `5` Categories, `3` Regimes)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_42_bw_prot_prism.pdf",
+  "pdf_bytes": 921768,
+  "pdf_sha256": "45e387037a94b6b862f9c5f627047348516126f2983fab96c846260a0bc30dfa",
+  "repository_url": "https://github.com/c1theo/BW-PROT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

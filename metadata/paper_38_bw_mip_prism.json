@@ -1,0 +1,16 @@
+{
+  "paper_number": 38,
+  "paper_id": "paper_38_bw_mip_prism",
+  "title": "BW-MIP-PRISM: Clean-Room Native C++20 Objective Feasibility Pump 2.0, Conflict-Guided RINS, and Local Branching on Official ZIB MIPLIB 2017",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_38_bw_mip_prism.pdf",
+  "pdf_bytes": 958263,
+  "pdf_sha256": "15713b52f580e396628b8c06d1731b3e263610fbec0e2bfced0d51f5d52ed2d6",
+  "repository_url": "https://github.com/c1theo/BW-MIP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP primal MILP engine (BW-MIP-PRISM) evaluated across 45 SHA-256-pinned official ZIB MIPLIB 2017 benchmark instances under strictly equal 30.0s wall-clock against Stock HiGHS 1.12, Stock SCIP, and Stock CBC. Achieves #1 feasibility (44/45, 97.78%), #1 Mean Berthold Primal Integral (7.4442s, -25.1% vs HiGHS, -19.4% vs SCIP p=0.0176, -28.4% vs CBC p=0.00124), #1 Shifted GeoMean PI (4.2675s), #1 Mean TTFF (3.2385s), and #1 Mean Final Primal Gap (15.6469%) with 44/44 independently replayed disk certificates (<= 2.79e-9 row violation). Public verification repo: https://github.com/c1theo/BW-MIP-PRISM."
+}

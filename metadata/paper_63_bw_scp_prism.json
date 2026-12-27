@@ -1,0 +1,16 @@
+{
+  "paper_number": 63,
+  "paper_id": "paper_63_bw_scp_prism",
+  "title": "BW-SCP-PRISM: Clean-Room Native C++20 Caprara-Fischetti-Toth Lagrangian Dual Pricing, Compressed Reduced-Cost Core, Dual-Seeded O(1) Row-Weighting Dynamic Local Search, and Memetic Crossover on All 65 Official OR-Library Set Covering Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_63_bw_scp_prism.pdf",
+  "pdf_bytes": 580905,
+  "pdf_sha256": "6191797f9562602402e5d590629d7cd96b9a54e71678789d3baa0ae1d00ac58a",
+  "repository_url": "https://github.com/c1theo/BW-SCP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #63 presenting BW-SCP-PRISM, a clean-room native C++20/OpenMP Set Covering Problem (SCP) solver evaluated across all 65 canonical OR-Library / Beasley benchmarks (Sets 4, 5, 6, A, B, C, D, NRE, NRF, NRG, NRH; 200x1,000 up to 1,000x10,000; 8,280,789 nonzeros; 585 exact-verified runs). Fuses exact Caprara-Fischetti-Toth (CFT) subgradient Lagrangian dual pricing and exact reduced-cost variable fixing (87.09% mean columns proved fixed=0; 11/65 certified OPT* by dual bound alone), a compressed cache-resident reduced-cost core sub-matrix, dual-shadow-price-seeded O(1)-incremental Row-Weighting Dynamic Local Search (RWLS), and cooperative OpenMP multi-island Memetic Common-Core Crossover. In Part A equal-time (1.00s, 1T, 520 runs) ablations, BW-SCP-PRISM achieves 0.1774% mean gap (58/65 Best-2 BKS), significantly outperforming RWLS-NoLagCore (18W-45T-2L, p=7.17e-4; Hard 20 9W-11T-0L, p=3.91e-3), Lagrangian-Greedy (30W-33T-2L, p=1.31e-6), and Chvatal-Greedy (59W-6T-0L, p=2.33e-11). In Part B (8T push, 509.9M steps), BW-SCP-PRISM matches 62/65 (95.38%) exact published OR-Library BKS (0.0337% mean gap, total cost 12,766 vs 12,762; 5/5 on NRE, NRF, NRH), with all 65/65 disk certifica"
+}

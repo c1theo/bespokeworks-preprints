@@ -1,0 +1,16 @@
+{
+  "paper_number": 106,
+  "paper_id": "paper_106_bw_fjsp_prism",
+  "title": "BW-FJSP-PRISM: Clean-Room Native C++20/OpenMP Mastrolilli-Gambardella Zero-Cycle k-Insertion, Exact Lower-Bound Certification, i-TSAB-FJSP Backjumping, and Cooperative Dual-Time Path-Relinking Across All 92 Official Flexible Job-Shop Scheduling Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_106_bw_fjsp_prism.pdf",
+  "pdf_bytes": 645537,
+  "pdf_sha256": "2a35eee8609170fb13f6e31118307b8056653f3beff203b8f91a04e13fab5b3c",
+  "repository_url": "https://github.com/c1theo/BW-FJSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the Flexible Job-Shop Scheduling Problem (FJSP) across all 92 canonical official benchmarks (Brandimarte Mk01..Mk10, Dauzere-Peres & Paulli 01a..18a, Barnes & Chambers mt10/setb4/seti5, Hurink vdata la01..la40 + mt06/10/20; 16,231 total operations). Achieves 0.3707% mean ARPD (0.0000% median), 49/92 (53.26%) exact live 2026 FJSPLib/PyJobShop BKS/optima (outperforming 15-minute CP Optimizer and CP-SAT on 11/18 Dauzere-Peres instances), 37/92 direct LB_FJSP OPT* mathematical proofs, 3-for-3 paired one-sided Wilcoxon dominance in 736-run equal-time 1T ablations (p <= 1.819e-12), and 92/92 independently verified zero-drift route+start schedule certificates."
+}

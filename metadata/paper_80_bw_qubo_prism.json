@@ -1,0 +1,16 @@
+{
+  "paper_number": 80,
+  "paper_id": "paper_80_bw_qubo_prism",
+  "title": "BW-QUBO-PRISM: Clean-Room Native C++20/OpenMP CSR Incremental Flip-Gain Tabu Search, Edge-Restricted 2-Flip Compound Polishing, and Diversified Backbone Path-Relinking on All 105 Official OR-Library BQP & GKA Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_80_bw_qubo_prism.pdf",
+  "pdf_bytes": 670095,
+  "pdf_sha256": "f42a960a4c63e0dd56dc91d92b2f2857b7d25ba875ceeedc1b1f6f3316430677",
+  "repository_url": "https://github.com/c1theo/BW-QUBO-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Milestone Preprint #80: Clean-room native C++20/OpenMP QUBO solver BW-QUBO-PRISM evaluated across all 105 canonical official OR-Library Beasley (bqp50..bqp2500) and Glover-Kochenberger-Alidaee GKA benchmarks up to n=2,500 (945 exact-verified runs, $0.00 paid cloud spend). Matches 102/105 (97.14%) exact published BKS (100% on bqp50..1000 and GKA, 7/10 on bqp2500) with 0.00009% overall mean gap and sweeps all 3/3 equal-time 1T baselines at p <= 1.40e-09. All 105/105 binary-vector certificates independently verified across 50,125 binary variables and 4,170,081 matrix terms with zero drift."
+}

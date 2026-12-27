@@ -1,0 +1,16 @@
+{
+  "paper_number": 87,
+  "paper_id": "paper_87_bw_afib_prism",
+  "title": "`BW-AFIB-PRISM`: Beat-Synchronous Electrophysiology, Multi-Scale `SE-ResNet1D`, Nested Prior-Adjusted Decoding & Mondrian Conformal Stroke Triage on Official `PhysioNet / CinC Challenge 2017` (`N = 8,528` Single-Lead ECGs)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_87_bw_afib_prism.pdf",
+  "pdf_bytes": 992483,
+  "pdf_sha256": "dfadc2c32e96393935bcd2a279f51919bce554b5fc493934ba8dcd3cdae48646",
+  "repository_url": "https://github.com/c1theo/BW-AFIB-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

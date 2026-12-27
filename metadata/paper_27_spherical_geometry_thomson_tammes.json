@@ -1,0 +1,16 @@
+{
+  "paper_number": 27,
+  "paper_id": "paper_27_spherical_geometry_thomson_tammes",
+  "title": "Clean-Room Riemannian Oblique-Manifold Optimization for Extremal Spherical Geometry: Topological Disclination Surgery on the Thomson Problem and Tangent-Space SLP Min-Max Lifting for Spherical Codes with 50-Digit Certification",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 3,
+  "pdf_file": "papers/paper_27_spherical_geometry_thomson_tammes.pdf",
+  "pdf_bytes": 378478,
+  "pdf_sha256": "317eda34142cbb5fe1c602cd92886965384e76c83d42ad52998b238d93cb46ec",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Arranging N points on the unit hypersphere S^(d-1) under smooth long-range Coulomb repulsion (the Thomson problem) or non-smooth max-min separation (the Tammes spherical-code problem) presents exponentially many competing local minima whose certification requires precision well beyond standard IEEE-754 floating point. We present two clean-room, native C++20 OpenMP Riemannian oblique-manifold OB(N, d) engines paired with independent exhaustive O(N^2) 50-digit mpmath certification across 177 canonical benchmarks. First, BW-THOMSON-PRISM combines exact Two-Loop Riemannian L-BFGS on OB(N, 3) with an exact spherical Gnomonic-Voronoi coordination detector, 90-degree Stone-Wales bond rotations, 5-7 disclination scar-surgery, and cross-size topological basin teleportation across 133 official Cambridge University Cluster Database Thomson sizes (N = 305..972). In controlled equal-time 16-size from-scratch ablation (N = 400..550, zero Cambridge seeds), BW-THOMSON-PRISM reduces mean excess energy from +0.997155 (Multi-Start Random L-BFGS) and +0.855453 (Standard Basin-Hopping) to +0.760118 (12W-0T-4L, Wilcoxon p_1s = 3.815e-03 / p_2s = 7.629e-03; 10W-0T-6L, p_1s = 1.932e-02 / p_2s = 3.864e-02)"
+}

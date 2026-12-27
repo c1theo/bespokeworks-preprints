@@ -1,0 +1,16 @@
+{
+  "paper_number": 19,
+  "paper_id": "paper_19_combinatorial_prism_suite",
+  "title": "BW-OR-PRISM v2: A Nine-Registry Native C++20 Zero-Drift Combinatorial Optimization Suite Across Routing, Scheduling, Assignment, and Graph Problems",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 3,
+  "pdf_file": "papers/paper_19_combinatorial_prism_suite.pdf",
+  "pdf_bytes": 385299,
+  "pdf_sha256": "3950acf3581a95fad66b905875aacf0ce3903322c29240035017a085ed97ed21",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents BW-OR-PRISM v2, a clean-room suite of native C++20 OpenMP combinatorial optimization solvers paired with exact integer/MIP post-optimization and independent zero-float verification across nine canonical NP-hard registries (385 official instances, 5,000+ independently verified runs, zero external heuristic wrappers, zero floating-point drift): CVRPLIB XLTW-Test v2 (100/100 ZIP read-back verified, 100W-0T-0L vs v1, -234 vehicles, -247,983 exact distance, p=3.896e-18, 76/100 HiGHS SP wins), CVRPLIB XL (20 instances, 180 equal-16s 1T runs, v2-SISRs 4.8354% vs v1 6.1912% p=5.722e-06; honest 0/20 live BKS beats & 16s SP trade-off disclosed), TSPLIB95 (31 instances up to usa13509, 0.3162% 1T gap p=5.564e-04 vs Alpha-LK, 0.1800% 24T 6-giant gap, usa13509 +0.3152% in 60s), Second DIMACS Max-Clique (46/46 exact BKS, 34/46 proved OPT*, -51.91% B&B nodes p=9.537e-07), PSPLIB RCPSP (43/60 exact BKS, 20/20 j30 OPT, 0.566% MeanDevBKS, p<=7.08e-08 vs all 3 baselines), QAPLIB (32 instances, #1 on all 7 1T metrics 0.3622%, 21/32 exact BKS), Stanford Gset Max-Cut (33 graphs up to n=20,000, sweeps all 4 ablations p<=3.26e-05, 9/33 BKS), DIMACS Graph Coloring (37 CMU graphs, #1 SumMeanK 2,222."
+}

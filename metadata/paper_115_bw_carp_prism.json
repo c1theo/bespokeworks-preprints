@@ -1,0 +1,16 @@
+{
+  "paper_number": 115,
+  "paper_id": "paper_115_bw_carp_prism",
+  "title": "BW-CARP-PRISM: Pure Clean-Room Native C++20 Cooperative HGS-CARP, Dual-Orientation SWAP*, MAENS Merge-Split, and Split-String Ruin Across ALL 81 Official CARPLIB Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_115_bw_carp_prism.pdf",
+  "pdf_bytes": 767074,
+  "pdf_sha256": "169cd6bccf24c656a26c41e28f2f69145adc44d01d4d6da4c35df1b2dcbcb3e4",
+  "repository_url": "https://github.com/c1theo/BW-CARP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external routing or LP/MIP libraries, 0 warnings under -Wall -Wextra -Werror, strictly blind CLI) for the Capacitated Arc Routing Problem (CARP), evaluated across ALL 81/81 official University of Valencia CARPLIB benchmarks (23 GDB + 34 VAL + 24 real UK Lancashire County Council highway-gritting EGL networks, 5,466 required edges, 85 SHA-256 pinned official files) against Rafael Martinelli's verbatim CARPData.jl exact Branch-Cut-and-Price (LB, BKS) registry (sum_LB=250,506, sum_BKS=250,999). Fusing exact integer Dijkstra APSP, dual-orientation arc-task algebra (O(1) flip + exact O(L) orientation DP), dual-orientation Ulusoy Split, orientation-optimal LS (Single/Double-Insertion, Swap(1,1)/(2,1)/(2,2), O(1) Intra-2-Opt, Cross-2-Opt*, proximity-pruned dual-orientation CARP-SWAP*, lightweight MAENS Merge-Split), and cooperative multi-island HGS-CARP + CARP-SISRs SA, equal-time 1T 4-arm ablations (324 verified certs, 1.0s) achieve a zero-loss unanimous sweep (all p <= 3.53e-12). Deep 8T execution achieves 70/81 (86.42%) exact published BKS (66/81 matching proved exact LB optima) and +0.0693% overall mean gap (GDB 23/23 +0.0000%, VAL"
+}

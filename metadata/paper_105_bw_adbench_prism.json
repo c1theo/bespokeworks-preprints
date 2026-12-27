@@ -1,0 +1,16 @@
+{
+  "paper_number": 105,
+  "paper_id": "paper_105_bw_adbench_prism",
+  "title": "BW-ADBENCH-PRISM: Commercial-Safe Multi-View Anomaly Geometry, Positive-Unlabeled Log-Odds Stacking, and Label-Free Split-Conformal SOC False-Alarm Control Across 30 Official NeurIPS 2022 ADBench Datasets",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_105_bw_adbench_prism.pdf",
+  "pdf_bytes": 937045,
+  "pdf_sha256": "63095459cd10f486857406bb9158880d6baaf11f5120dbfdd3fb000601cb9f1d",
+  "repository_url": "https://github.com/c1theo/BW-ADBENCH-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Commercial-safe (zero TabPFN v2.5) tabular anomaly detection and split-conformal SOC false-alarm control architecture BW-ADBENCH-PRISM evaluated across 30 official SHA-256 pinned NeurIPS 2022 ADBench Classical benchmarks (150 stratified 5-fold CV splits, 2,873,662 rows, 139,585 anomalies). Fuses 8 strictly train-fit unsupervised geometry detectors (IForest, exact ECOD, exact COPOD, LOF, Ledoit-Wolf kNN_Mahal, PCA_Recon, multi-scale RFF_KPCA, denoising AutoEncoder), positive-unlabeled tail-downweighted multi-family stacking (CatBoost, XGBoost, LightGBM, CUDA Gorishniy MLP_PLE ResNet) in tail-preserving calibration-standardized log-odds space, and label-free split-conformal SOC alert thresholding. Achieves #1 of 9 unsupervised Mean AUC-ROC (0.7865, Median 0.8398, Friedman Rank 3.80; transparently disclosing standalone IForest leads unsupervised AUC-PR 0.3553 vs 0.2941), unanimous #1 of 8 at 1% (0.8993 ROC / 0.6184 PR / 0.5010 Rec@1%FPR, Friedman p=4.59e-06) and 5% (0.9157 ROC / 0.6903 PR / 0.5597 Rec@1%FPR, Friedman p=1.85e-09) sweeping all 8/8 competitors on both AUC-ROC and AUC-PR, and enforces 2.32% mean empirical test FPR (max 4.84%, 30/30 <= 5.5%) at 55.77% recall under a 5% SOC"
+}

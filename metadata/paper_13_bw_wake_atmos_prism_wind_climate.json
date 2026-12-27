@@ -1,0 +1,16 @@
+{
+  "paper_number": 13,
+  "paper_id": "paper_13_bw_wake_atmos_prism_wind_climate",
+  "title": "`BW-WAKE-PRISM v5` (Solo `#1` Wind) & `BW-ATMOS-PRISM v2.0` (`WeatherBench 2` `16/16`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_13_bw_wake_atmos_prism_wind_climate.pdf",
+  "pdf_bytes": 255808,
+  "pdf_sha256": "03f7bbe5c1b2e961e533c23342bf45368779f7c27facd29b1bf6a58ba654ae4f",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

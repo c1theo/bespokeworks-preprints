@@ -1,0 +1,16 @@
+{
+  "paper_number": 78,
+  "paper_id": "paper_78_bw_mtsc_prism",
+  "title": "BW-MTSC-PRISM: Log-Euclidean SPD Riemannian Geometry, Multi-View Dilated Convolutions, Hydra Dictionaries, and Nested OOF Calibrated Ridge Stacking across All 26 Official UEA Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_78_bw_mtsc_prism.pdf",
+  "pdf_bytes": 788747,
+  "pdf_sha256": "86acecffdb2762765a4523021e19418a3af0a4cd134b06eb6d8ebb1c9047d15d",
+  "repository_url": "https://github.com/c1theo/BW-MTSC-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Preprint #78 presenting BW-MTSC-PRISM, a unified zero-SGD architecture for Multivariate Time-Series Classification (MTSC) evaluated across ALL 26 canonical equal-length official UEA benchmarks (22,688 training + 16,942 test = 39,630 multivariate series, C=2..1,345, L=8..17,984, K=2..39). Fuses Multi-Scale Log-Euclidean SPD Riemannian Tangent Projections (SPD), native C++20/OpenMP 4-pooling Multi-View Dilated Convolutions (MultiConv), Competing-Kernel Hydra Dictionaries (HydraDict), Cross-Channel Spectral Coherence + Log-FFT (Spectral), and exact SVD/Woodbury LOO-CV/CG Ridge with nested OOF calibrated simplex stacking. Achieves 73.06% mean accuracy (76.60% median), 71.24% macro-F1, and Friedman Rank 2.04 (p=1.42e-7), significantly sweeping all 5/5 local baselines (MiniROCKET-Ridge +4.12 pp p=1.92e-3, Stats+LightGBM +4.25 pp p=1.50e-2, 1D-CNN +7.25 pp p=1.63e-3, SPD-Tangent-Only +8.33 pp p=1.72e-3, 1NN-ED +14.39 pp p=5.68e-5). Outperforms verbatim official tsml-eval default-split DTW_D (21W-0T-5L, p=5.91e-4), ResNet (p=4.22e-2), STC (p=2.72e-2), TapNet (p=2.84e-3), ROCKET (+0.63 pp, 13W-3T-10L), Arsenal, HIVE-COTE 1.0, TDE, InceptionTime, and TimesNet (+6.08 pp), while winning 14W-2T"
+}

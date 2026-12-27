@@ -1,0 +1,16 @@
+{
+  "paper_number": 23,
+  "paper_id": "paper_23_ptbxl_ecg_prism",
+  "title": "`BW-ECG-PRISM` Official PhysioNet `PTB-XL v1.0.3` Clinical 12-Lead ECG (`0.9367` 3-Tax Mean, `-72%` ECE)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 3,
+  "pdf_file": "papers/paper_23_ptbxl_ecg_prism.pdf",
+  "pdf_bytes": 946555,
+  "pdf_sha256": "89d008c7f60eeec1c3364923bd8f154ab1944f654398f749022a8914fc88649b",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

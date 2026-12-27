@@ -1,0 +1,16 @@
+{
+  "paper_number": 11,
+  "paper_id": "paper_11_bw_surv_prism_frontiers_clinical",
+  "title": "`BW-SURV-PRISM` Clinical Survival (4 Real Cohorts, `N=20,883`)",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 3,
+  "pdf_file": "papers/paper_11_bw_surv_prism_frontiers_clinical.pdf",
+  "pdf_bytes": 268252,
+  "pdf_sha256": "0370f914fcfb8abc7c141d810d6df2fc92015467570c895dc92478128f003393",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

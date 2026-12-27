@@ -1,0 +1,16 @@
+{
+  "paper_number": 66,
+  "paper_id": "paper_66_bw_cflp_prism",
+  "title": "BW-CFLP-PRISM: Exact Johnson-Potential Min-Cost Flow Transportation, Lagrangian Dual Ascent and Memetic Path-Relinking Across All 120 Official CFLP Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_66_bw_cflp_prism.pdf",
+  "pdf_bytes": 517479,
+  "pdf_sha256": "03606ac20dffcceddbc22012ddf1f673d4fc632d5a6b49472c7e6e21a2e865c3",
+  "repository_url": "https://github.com/c1theo/BW-CFLP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "100% pure clean-room native C++20/OpenMP solver (zero external LP/MIP libraries, strictly blind CLI, zero BKS inputs) for the Multi-Source Capacitated Facility Location Problem (MSCFLP), evaluated across all 120 official benchmarks (49 OR-Library cap41..cap134 + capa/capb/capc up to 100x1,000 with exact capopt.txt optima + 71 Holmberg 1999 p1..p71). Fusing exact Successive Shortest Augmenting Path Min-Cost Flow with Johnson Dual Potentials, Beasley demand-multiplier Lagrangian Dual Ascent, O(n) dual-screened Add/Drop/(1,1)-Swap Tabu Search, and Cooperative OpenMP Multi-Island Symmetric Path-Relinking, deep BW-CFLP-PRISM matches 46/49 (93.88%) exact OR-Library optima (37/37 standard + 9/12 giant 100x1,000; 0.0063% mean gap, 0.0000% median) and achieves 0.3621% certified dual gap across all 71 Holmberg instances (20/71 proved 0.0000% optimal). Equal-time 4-arm 1T ablations (480 runs) sweep all 3 baselines (35W-84T-1L p=3.06e-06 vs Greedy-Drop, 28W-89T-3L p=3.15e-04 vs Lagrangian-Only, 53W-66T-1L p=1.72e-10 vs Tabu No-Lag/No-PR). All 600/600 persisted .cflp.json certificates pass independent zero-tolerance verification (0.00e+00 max demand error, 0.00e+00 max capacity violation)."
+}

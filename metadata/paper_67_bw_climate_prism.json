@@ -1,0 +1,16 @@
+{
+  "paper_number": 67,
+  "paper_id": "paper_67_bw_climate_prism",
+  "title": "BW-CLIMATE-PRISM: Physics-Informed Multi-Timescale Radiative-Forcing State-Space, Additive Empirical-Bayes GP and Periodic Conv-LSTM Emulation on Official Oxford ClimateBench v1.0",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_67_bw_climate_prism.pdf",
+  "pdf_bytes": 952195,
+  "pdf_sha256": "05e180c0db838a32dace1818dff515e01cab2da9db2751eeeaaba7322a4321c2",
+  "repository_url": "https://github.com/c1theo/BW-CLIMATE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "We introduce BW-CLIMATE-PRISM, a strictly causal, physics-informed global climate emulator evaluated on the official Oxford University ClimateBench v1.0 benchmark (Watson-Parris et al., JAMES 2022; Zenodo DOI 10.5281/zenodo.5196512; NorESM2-LM trained strictly on historical, hist-GHG, hist-aer, ssp126, ssp370, and ssp585 and evaluated once on locked ssp245 over 2080-2100). Fusing a multi-timescale causal radiative-forcing state-space with Spherical-EOF Ridge, an exact analytic-gradient Empirical-Bayes Additive Multi-Species Physics GP with shared-kernel SNR-adapted global-mean energy-balance projection, and a longitude-periodic causal Physics Conv-LSTM via strictly inside-train Leave-One-SSP-Out CV, BW-CLIMATE-PRISM achieves #1 overall across all 12 local models and monotonic ablations with a 4-variable mean Total NRMSE of 4.8886 (TAS 0.3362, DTR 12.4670, PR 2.8798, PR90 3.8714). With zero pretraining on local CPU, it beats published ClimaX (5.0098, ICML 2023), ClimateBench-NN (6.1548, -20.6%), ClimateBench-GP (7.9525, -38.5%), and ClimateBench-RF (8.3227, -41.3%), and beats pretrained ClimaX_frozen (4.6338) on PR (-7.4%), PR90 (-11.8%), and TAS Spatial (-16.4%), with verified 0.00"
+}

@@ -1,0 +1,16 @@
+{
+  "paper_number": 136,
+  "paper_id": "paper_136_bw_sleep_prism",
+  "title": "BW-SLEEP-PRISM: Multi-Scale SE-ResNet-BiGRU, Neuro-Spectral Sequence Stacking, and Mondrian Conformal Triage for Automated Polysomnography",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "05_clinical_bio_frontiers",
+  "pages": 2,
+  "pdf_file": "papers/paper_136_bw_sleep_prism.pdf",
+  "pdf_bytes": 921792,
+  "pdf_sha256": "e951f51015e0e6713535f7154cea0a58f2d5ad9709c20515e216d98b120235b6",
+  "repository_url": "https://github.com/c1theo/BW-SLEEP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "BW-SLEEP-PRISM is a strictly subject-disjoint multi-modal 5-stage polysomnography scoring and conformal review triage framework evaluated across all 20 subjects, 39 whole-night recordings, and 42,307 30-second AASM epochs of official PhysioNet Sleep-EDF-20 (78/78 raw .edf files SHA-256 pinned from physionet.org). Ranking unanimous #1 of 8 under 5-fold subject-disjoint CV (Acc 87.69%, Macro-F1 82.93%, Cohen's Kappa 0.8309, NLL 0.3209), BW-SLEEP-PRISM sweeps all 7 rivals across 14/14 paired 20-subject Wilcoxon tests (p <= 0.0094 MF1, p <= 0.0364 Acc) and lifts Macro-F1 by +6.74 pp (+17.4 pp N1 F1) over non-sequence ablation. Mondrian 90% conformal triage attains 88.62% coverage while auto-scoring 89.29% of epochs at 89.39% accuracy (85.49% MF1). Verified with 0.00e+00 cross-subject isolation drift, 5-seed null Kappa 0.00057, and 5/5 OP-16 pytest PASS. Public verification repo: https://github.com/c1theo/BW-SLEEP-PRISM."
+}

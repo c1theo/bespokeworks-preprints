@@ -1,0 +1,16 @@
+{
+  "paper_number": 16,
+  "paper_id": "paper_16_bw_or_prism_combinatorial_suite",
+  "title": "BW-OR-PRISM: Exact-Verified Native C++20 OpenMP Solvers Across Four Canonical NP-Hard Combinatorial Registries",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 3,
+  "pdf_file": "papers/paper_16_bw_or_prism_combinatorial_suite.pdf",
+  "pdf_bytes": 296488,
+  "pdf_sha256": "cdcc30a33e231749811fa1c8256463b162b3e4ed766cb385ac4b7b586f0de634",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Presents BW-OR-PRISM, a clean-room suite of four original native C++20 OpenMP combinatorial optimization engines verified with exact arbitrary-precision zero-float arithmetic across four canonical NP-hard registries at $0.00 cloud spend on a single local 24-core CPU workstation: (1) CVRPLIB XLTW/XTW (100/100 exact isqrt-verified XLTW-Test archive: 416,241 customers, 19,124 routes, 26,894,868 exact distance; 100% LP gap closed on XTW-n957 via 23 SR3 cuts; 0/78 live XTW BKS beats disclosed); (2) Official INRC-II multi-stage online nurse rostering (26/26 official Java validator.jar zero-drift feasible, 50,540 nurse-days; BW-INRC2-CppALNS 117,105 beats Myopic-Greedy -59.29% p=1.49e-8 and Myopic-Exact-CPSAT -22.10% p=2.16e-5; hybrid BW-INRC2-PRISM 120,760 beats 3/3 n005w4 refs and wins n100w8/n120w8); (3) Official QAPLIB (32 Lehigh COR@L instances, n=19..150, 650/650 runs & 42/42 .sln verified 0-drift; #1 on all 7 single-thread metrics at 0.3622% mean gap, beats RoTS p=2.96e-2 & MultiStart-2Opt p=1.38e-6; 21/32 combined exact BKS matched incl. sko81/100a/100b/wil100, tai150b +0.0076%, tho150 +0.0222%); and (4) Official DIMACS Graph Coloring (37 CMU COLOR02 graphs, n=121..2,000, 750/750 "
+}

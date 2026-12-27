@@ -1,0 +1,16 @@
+{
+  "paper_number": 114,
+  "paper_id": "paper_114_bw_sovdebt_prism",
+  "title": "`BW-SOVDEBT-PRISM`: 29-Year Zero-Leakage Global Sovereign Debt Allocation, Eurozone/UK Gilt Crisis Contagion, and Conformal Sovereign-Risk Corridors (`1997-2025`, `252` OOS Months & `1,260` Spread-Months/h)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_114_bw_sovdebt_prism.pdf",
+  "pdf_bytes": 1564587,
+  "pdf_sha256": "76bdd83da4e18297c92736df62bfe910aed64c953b97c740f399ba62881c8fc4",
+  "repository_url": "https://github.com/c1theo/BW-SOVDEBT-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

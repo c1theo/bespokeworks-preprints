@@ -1,0 +1,16 @@
+{
+  "paper_number": 102,
+  "paper_id": "paper_102_bw_realestate_prism",
+  "title": "`BW-REALESTATE-PRISM`: 30-Year Zero-Leakage UK & Global Real Estate, Public REIT Macro-Rate Allocation, and Conformal Lender LTV Stress Corridors (`1971-2025`, `264` OOS Months & `868` BIS Country-Quarters/h)",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "07_timeseries_tabular_graph_ml",
+  "pages": 2,
+  "pdf_file": "papers/paper_102_bw_realestate_prism.pdf",
+  "pdf_bytes": 1718936,
+  "pdf_sha256": "9d737df595f9fa737e4667324541f294e4f5fe04b918f2b32257cfca772603e7",
+  "repository_url": "https://github.com/c1theo/BW-REALESTATE-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": ""
+}

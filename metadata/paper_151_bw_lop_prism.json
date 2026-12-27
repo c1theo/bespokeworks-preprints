@@ -1,0 +1,16 @@
+{
+  "paper_number": 151,
+  "paper_id": "paper_151_bw_lop_prism",
+  "title": "BW-LOP-PRISM: Clean-Room Native C++20/OpenMP Exact Residual Backward-Flow Pruning, Sliding-Window Bitmask Held-Karp DP, and Memetic Rank-Consensus Path-Relinking Across All 75 Official LOLIB Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "02_physical_engineering",
+  "pages": 2,
+  "pdf_file": "papers/paper_151_bw_lop_prism.pdf",
+  "pdf_bytes": 587946,
+  "pdf_sha256": "2dd0c7ae1b8f8fb5e65edce18ac1dca7b7531afcd1c5fe1d64ad0d3b7f3b57ac",
+  "repository_url": "https://github.com/c1theo/BW-LOP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the Linear Ordering Problem (LOP) evaluated across all 75 canonical official LOLIB benchmarks (49 European Input-Output tables + usa79 = 50 IO + 25 Stanford GraphBase SGB-75). Achieves a perfect 75/75 (100.00%) exact published integer optima sweep (0.000000% mean/median/max gap, 0 integer drift, 0 impossible OPT beats) in 56.43s wall time, 75/75 independently verified .lop.json permutation certificates, and unanimous 3-for-3 paired one-sided Wilcoxon dominance in 2,400-run controlled 1T ablations (p <= 5.26e-03)."
+}

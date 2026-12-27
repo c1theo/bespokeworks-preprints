@@ -1,0 +1,16 @@
+{
+  "paper_number": 60,
+  "paper_id": "paper_60_bw_mdp_prism",
+  "title": "BW-MDP-PRISM: Clean-Room Native C++20 O(n) Exact Bounding-Filter Tabu Search, (2,2) Compound Polishing, and Opposition-Based Memetic Crossover on 75 Official MDPLIB 2.0 and UV-Marti Maximum Diversity Instances",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_60_bw_mdp_prism.pdf",
+  "pdf_bytes": 603399,
+  "pdf_sha256": "72665b3b913c2cab6406ca87baaa5d19f4f8d69db6103bfe67d38cd57f7854af",
+  "repository_url": "https://github.com/c1theo/BW-MDP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Milestone Preprint #60 presenting BW-MDP-PRISM, a clean-room native C++20/OpenMP Maximum Diversity Problem (MDP) solver evaluated across 75 official MDPLIB 2.0 and University of Valencia (Marti et al.) instances up to n=3,000, m=600 (4,498,500 pairwise distances per instance; 675 exact-verified runs). Introduces O(n) Zero-Sort Exact Bounding-Filter Constrained-Neighborhood Tabu Search (EBF-CNTS) fused with Candidate-List (2,2) Compound Swap Polishing and Memetic Common-Core and Opposition-Based Complement Crossover across cooperative OpenMP islands. In Part A equal-time (0.80s 1T, 600 runs) ablations, BW-MDP-PRISM achieves 0.04567% mean gap (0.00137% on 55 standard n<=500, 0.16750% on 20 giant n=2,000..3,000), significantly outperforming Greedy-Destructive (63W-12T-0L, p=5.17e-12), Tabu-1Swap (49W-25T-1L, p=2.36e-9; 20W-0T-0L on giants), and BLS-NoPR (44W-27T-4L, p=8.53e-6; 16W-0T-4L on giants). In Part B (deep 8T OpenMP push, 155.9M swaps), all 75/75 persisted disk certificates achieve 0.00000% mean gap across 1,312,064 independently arbitrary-precision Decimal verified distance pairs (max drift 1.0e-9), matching 4/4 exact published OBMA GKD-c BKS and reaching within 0.0005%-0.006"
+}

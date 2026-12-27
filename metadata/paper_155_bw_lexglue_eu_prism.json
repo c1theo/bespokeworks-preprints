@@ -1,0 +1,16 @@
+{
+  "paper_number": 155,
+  "paper_id": "paper_155_bw_lexglue_eu_prism",
+  "title": "BW-LEXGLUE-EU-PRISM: Hierarchical Multi-Window Legal Fusion, Cross-Article Co-Occurrence Label-Graph Stacking, and Distribution-Free Conformal Risk Control Across European Human Rights and EU Legislative Benchmarks",
+  "authors": "Deen Aslam, Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "04_economics_finance_legal",
+  "pages": 2,
+  "pdf_file": "papers/paper_155_bw_lexglue_eu_prism.pdf",
+  "pdf_bytes": 581602,
+  "pdf_sha256": "8c71e2b78afa439fde1b4b4028ff05200173700435c6d32c998e41d577dc0bb8",
+  "repository_url": "https://github.com/c1theo/bespokeworks-preprints",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Open-weight multi-backbone legal AI benchmark study across all 7,000 locked official ACL 2022 LexGLUE European multi-label test documents (ECtHR Task A 1,000, ECtHR Task B 1,000, EUR-LEX 5,000). Introduces row-inductive 3-window Head+Salient-Interior+Tail Attention+Max Pooling, 5-fold cross-fitted Cross-Article Co-Occurrence Label-Graph Residual Stacking, empirical-Bayes OOF per-label thresholds, and Distribution-Free Multi-Label Conformal Risk Control (Angelopoulos et al. ICLR 2024). Ranks unanimous #1/8 across all six macro metrics (Mean Micro-F1 0.7525 beating every published ACL 2022 model, Mean Macro-F1 0.6486, Mean ECE 0.00626, Mean Brier 0.03222, F1@80% 0.7813, Mean AURC 0.14131) and sets a new open-weight benchmark on EUR-LEX (0.7439 Micro / 0.5910 Macro, p=1.23e-70 vs. NoLabelGraph) with 44.7%-52.4% CRC set reduction."
+}

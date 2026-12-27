@@ -1,0 +1,16 @@
+{
+  "paper_number": 127,
+  "paper_id": "paper_127_bw_gtsp_prism",
+  "title": "BW-GTSP-PRISM: Clean-Room Native C++20/OpenMP Exact Cyclic Shortest-Path Cluster Dynamic Programming, Vertex-Aware VND, and Multi-Island ALNS-PR Across All 67 Official Symmetric GTSPLIB Benchmarks",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_127_bw_gtsp_prism.pdf",
+  "pdf_bytes": 852473,
+  "pdf_sha256": "4cb7c059a1ec11eb991182d782e9e4d594a7fab880ab638c0bd4a8c1d91943b4",
+  "repository_url": "https://github.com/c1theo/BW-GTSP-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Clean-room native C++20/OpenMP solver for the Symmetric Generalized Traveling Salesman Problem (GTSP) evaluated across all 67 official University of Nottingham symmetric GTSPLIB benchmarks (11eil51..217vm1084, m=11..217 clusters, n=51..1,084 nodes). Achieves 63/67 (94.03%) exact published integer optima (50/50 = 100.00% on canonical 11eil51..89pcb442 core, 61/61 consecutive OPT through 145u724, plus 200dsj1000 and 217vm1084 OPT), 0.007081% overall mean gap, 67/67 zero-drift independently verified .gtsp.json certificates, and unanimous 3-for-3 paired one-sided Wilcoxon dominance in 536-run controlled equal-time 1T ablations (p <= 4.33e-02)."
+}

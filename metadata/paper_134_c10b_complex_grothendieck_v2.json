@@ -1,0 +1,16 @@
+{
+  "paper_number": 134,
+  "paper_id": "paper_134_c10b_complex_grothendieck_v2",
+  "title": "Certified Upper Bound K_G^C <= 35122407/25000000 = 1.40489628 on the Complex Grothendieck Constant via Dantzig-Wolfe 18-Scale Laguerre-Gaussian Rounding and Dual Zero-Float Verification",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "01_pure_math",
+  "pages": 2,
+  "pdf_file": "papers/paper_134_c10b_complex_grothendieck_v2.pdf",
+  "pdf_bytes": 563513,
+  "pdf_sha256": "74c4d4b20054e7926002abbb84eddb3b310e566b1f0e1913ed1362e6bdc0361f",
+  "repository_url": "https://github.com/c1theo/c10b-complex-grothendieck-certificate-v2",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Rigorous computer-assisted proof establishing C_10b = K_G^C <= 35122407/25000000 = 1.40489628 (-7.0e-8 below [Tir2026-10b-v4] 1.40489635, -3.2e-7 below Palomar-registered [Du2026-10b-v2] 1.4048966) via a 95-branch Dantzig-Wolfe exact rational mixture (92 sparse RealRho + 2 signed DMono + 1 new 18-scale conjugate-symmetrized SmoothZeroQuad Laguerre-Gaussian kernel SZQ18_r9 at R=640), independently certified by two algorithmically orthogonal AST-audited zero-float pure-Python-3-stdlib verifiers (V1 binary 2^112 + Fraction: 1.404896276356535; V2 decimal 10^38 banning fractions: 1.404896276347411; 0 shared non-main defs; 22/22 negative controls rejected; unmodified [Tir2026-10b-v4] positive control replayed to 15-digit parity; 80-digit mpmath cross-check PASS)."
+}

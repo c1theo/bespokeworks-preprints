@@ -1,0 +1,16 @@
+{
+  "paper_number": 112,
+  "paper_id": "paper_112_bw_twin_prism",
+  "title": "BW-TWIN-PRISM: Square-Root Unscented Filtering with Huber-IRLS Fusion, Whitened GLR/CUSUM Fault Isolation, and Causal Conformal Uncertainty Tubes Across Six Nonlinear Digital-Twin Domains",
+  "authors": "Theo Coleman",
+  "affiliation": "BespokeWorks AI Ltd (https://bespokeworks.ai)",
+  "license": "CC-BY-4.0",
+  "discipline": "03_operations_research_logistics",
+  "pages": 2,
+  "pdf_file": "papers/paper_112_bw_twin_prism.pdf",
+  "pdf_bytes": 1012263,
+  "pdf_sha256": "223443fae37ce594c2bf062a48a94db25cd1946fcc42678336ffe0408801e969",
+  "repository_url": "https://github.com/c1theo/BW-TWIN-PRISM",
+  "homepage": "https://bespokeworks.ai",
+  "description": "Introduces BW-TWIN-PRISM, a clean-room physics-constrained nonlinear digital-twin state estimation framework uniting (i) a Square-Root Unscented Kalman Filter (SR-UKF, exact QR/Cholesky SPD covariance propagation), (ii) Exact Online Whitened Directional GLR/CUSUM Fault Isolation and Active-Channel Exclusion preventing faulty sensors from smearing across correlated healthy channels, (iii) 3-Iteration Huber-IRLS Outlier-Robust Measurement Fusion with Joseph-stabilized weighted covariance updates, and (iv) Strictly Causal Innovation-Scaled Split-Conformal 90% State-Uncertainty Tubes calibrated strictly on a disjoint 90-episode split with zero ground-truth feedback at test time. Evaluated across 360 unseen episodes per estimator (6 nonlinear physics domains: CartPole_PartialObs, LithiumIon_Battery_SOC_RC, Quadrotor_Attitude_IMU_Mag, Turbofan_GasPath_Health, CSTR_Thermal_SensorFault, PowerGrid_Sync_PLL x 3 disturbance regimes x 20 unseen episodes x 7 estimators = 2,520 closed-loop filtering runs + 90 strictly disjoint calibration episodes; 500.24s local 6-core CPU, zero cloud spend), BW-TWIN-PRISM ranks #1 of 7 on ALL 6/6 domains with 0.06423 Macro Mean Normalized RMSE (1.93x-2.28x lowe"
+}
